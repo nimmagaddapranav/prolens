@@ -1,0 +1,25 @@
+{
+  "source_video": "IMG_3525.mp4",
+  "source_resolution": [
+    1920,
+    1080
+  ],
+  "fps": 29,
+  "total_frames": 1529,
+  "player_crop_size": 384,
+  "architecture": "multi_view",
+  "views": {
+    "raw_video": "IMG_3525.mp4",
+    "near_video": "IMG_3525_near.mp4",
+    "far_video": "IMG_3525_far.mp4"
+  },
+  "view_purposes": {
+    "raw_video": "rally dynamics, shuttle trajectory, court positioning, cause-and-effect",
+    "near_video": "near player biomechanics, shot type, technique",
+    "far_video": "far player biomechanics, shot type, technique"
+  },
+  "player_detection_rate": {
+    "near": "1529/1529 (100.0%)",
+    "far": "1481/1529 (96.9%)"
+  }
+}

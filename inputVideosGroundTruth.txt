@@ -1,0 +1,57 @@
+
+
+
+results/a30df93d-95e/
+
+
+
+ V1 — IMG_3525
+
+    ┌───────────────────┬────────────────────────────────────────────────────────────────────┐
+    │       File        │                                Path                                │
+    ├───────────────────┼────────────────────────────────────────────────────────────────────┤
+    │ Court config      │ /home/ubuntu/vjepa2/prolens/phase0/court_config.json               │
+    ├───────────────────┼────────────────────────────────────────────────────────────────────┤
+    │ Features (output) │ experiments/exp007_rtmpose/output/IMG_3525_features.npy            │
+    ├───────────────────┼────────────────────────────────────────────────────────────────────┤
+    │ Ground truth      │ (used implicitly via frame labels, not a separate GT file for V1)  │
+    └───────────────────┴────────────────────────────────────────────────────────────────────┘
+
+    ---
+    V2 — match2
+
+    ┌───────────────────┬────────────────────────────────────────────────────────────────────┐
+    │       File        │                                Path                                │
+    ├───────────────────┼────────────────────────────────────────────────────────────────────┤
+    │ Court config      │ /home/ubuntu/vjepa2/prolens/phase0/output/match2/court_config.json │
+    ├───────────────────┼────────────────────────────────────────────────────────────────────┤
+    │ Features (output) │ experiments/exp007_rtmpose/output/match2_features.npy              │
+    ├───────────────────┼────────────────────────────────────────────────────────────────────┤
+    │ Ground truth      │ /home/ubuntu/vjepa2/prolens/inputVideos/match2/ground_truth.json   │
+    └───────────────────┴────────────────────────────────────────────────────────────────────┘
+
+    ---
+    V3 — matchSaiPushkar
+
+    ┌───────────────────┬───────────────────────────────────────────────────────────────────────────┐
+    │       File        │                                   Path                                    │
+    ├───────────────────┼───────────────────────────────────────────────────────────────────────────┤
+    │ RTMPose keypoints │ experiments/exp007_rtmpose/output/matchSaiPushkar_rtmpose_all_frames.json │
+    ├───────────────────┼───────────────────────────────────────────────────────────────────────────┤
+    │ Frame labels      │ experiments/exp007_rtmpose/output/matchSaiPushkar_frame_labels.json       │
+    ├───────────────────┼───────────────────────────────────────────────────────────────────────────┤
+    │ Court config      │ /home/ubuntu/vjepa2/prolens/results/c5112ee1-f25/court_config.json        │
+    ├───────────────────┼───────────────────────────────────────────────────────────────────────────┤
+    │ Features (output) │ experiments/exp007_rtmpose/output/matchSaiPushkar_features.npy            │
+    ├───────────────────┼───────────────────────────────────────────────────────────────────────────┤
+    │ Ground truth      │ /home/ubuntu/vjepa2/prolens/inputVideos/matchSaiPushkar/ground_truth.json │
+    └───────────────────┴───────────────────────────────────────────────────────────────────────────┘
+
+    ---
+    Key notes:
+    - The court configs live in different places for each video — V1 uses phase0/, V2 uses phase0/output/match2/, and V3 uses a specific job result directory (c5112ee1-f25) because matchSaiPushkar never had a dedicated phase0 court config generated
+    - The training script (ms_tcn_hierarchical_merged.py) hardcodes these paths at lines 50–58 via FEAT_V1/V2/V3, LABELS_V1/V2/V3, GT_V2, and GT_V3
+    - The actual video .mp4 files are at /home/ubuntu/vjepa2/prolens/inputVideos/{video}/{video}.mp4 but are not used during feature extraction or training — only the pre-extracted RTMPose JSON files are needed
+
+
+

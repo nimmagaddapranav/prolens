@@ -1,0 +1,27 @@
+cd ~/vjepa2/prolens/phase4/phase4b_shot_detection
+mkdir -p datasets/IMG_3525 runs
+
+# ═══ STEP 1: Prepare training data ═══
+python prepare_shot_data.py \
+    --ground-truth ../../videoPreprocessor/ground_truth.json \
+    --raw-video ../../IMG_3525.mp4 \
+    --near-video ../../videoPreprocessor/output/IMG_3525_near.mp4 \
+    --far-video ../../videoPreprocessor/output/IMG_3525_far.mp4 \
+    --output-dir datasets/IMG_3525/
+
+# ═══ STEP 2: Train ═══
+python train_shot_detector.py \
+    --data datasets/IMG_3525/shot_windows.json \
+    --output-dir runs/shot_det_v1/ \
+    --epochs 30 \
+    --batch-size 8
+
+# ═══ STEP 3: Inference (using Phase 4A rally boundaries) ═══
+python inference_shots.py \
+    --rallies ../phase4a_rally_detection/rallies_ai.json \
+    --raw-video ../../IMG_3525.mp4 \
+    --near-video ../../videoPreprocessor/output/IMG_3525_near.mp4 \
+    --far-video ../../videoPreprocessor/output/IMG_3525_far.mp4 \
+    --model runs/shot_det_v1/best.pt \
+    --ground-truth ../../videoPreprocessor/ground_truth.json \
+    --output shots_ai.json

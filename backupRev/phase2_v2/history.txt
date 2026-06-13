@@ -1,0 +1,1000 @@
+  645  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  646  conda env list
+  647  conda activate sam3
+  648  history
+  649  python -m ipykernel install --user --name=sam3 --display-name "Python (sam3)"
+  650  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  651  cd sam3
+  652  ls -lrt
+  653  cd examples/
+  654  ls -lrt
+  655  cd ..
+  656  ls -lrt
+  657  ls ../
+  658  ls ../output_rgba/
+  659  cp ../Untitled.ipynb promptSegment.ipynb
+  660  ls -lrt
+  661  conda deactivate
+  662  conda activate sam3d
+  663  cd ..
+  664  cd sam-3d-objects/
+  665  ls -lrt
+  666  history
+  667  python -m ipykernel install --user --name=sam3d --display-name "Python (sam3d)"
+  668  pip install omegaconf
+  669  cd notebook/
+  670  ls
+  671  cd images/
+  672  ls 
+  673  mv badminton badminton_bkp
+  674  ls -lrt
+  675  mkdir badminton
+  676  ls badminton_bkp/
+  677  cp badminton_bkp/image.jpg badminton/
+  678  ls ../../../
+  679  ls ../../../sam3/
+  680  ls ../../../sam3/output_rgba/
+  681  cp ../../../sam3/output_rgba/*.png badminton/
+  682  ls badminton/
+  683  cd ..
+  684  ls -lrt
+  685  cd images/
+  686  cd badminton
+  687  ls -lrt
+  688  mv 3.png three.png
+  689  ls -lrt
+  690  mv 4.png 3.png
+  691  ls
+  692  mv 5.png 4.png
+  693  ls -lrt
+  694  mv 7.png 5.png
+  695  ls
+  696  ls -lrt
+  697  cd ../..
+  698  ls -lrt
+  699  ls gaussians/
+  700  cp demo_multi_object.ipynb demo_multi_object_gitCopy.ipynb 
+  701  ls gaussians/
+  702  ls gaussians/badminton__multi_object_posed_git
+  703  ls gaussians/badminton_multi_object_posed_git.ply 
+  704  conda create -n sam2 python=3.10 -y
+  705  conda activate sam2
+  706  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+  707  git clone https://github.com/facebookresearch/sam2.git
+  708  cd sam2
+  709  ls -lrt
+  710  pip install -e ".[notebooks]"
+  711  cd checkpoints/
+  712  ./download_ckpts.sh
+  713  ls
+  714  cd ..
+  715  ls -lrt
+  716  vi test.py
+  717  ls ../sam3/examples/
+  718  cp ../sam3/assets/images/PranavLiftPose.jpg .
+  719  ls -lrt
+  720  vi test.py
+  721  python test.py 
+  722  ls -lrt
+  723  history
+  724  python -m ipykernel install --user --name=sam2 --display-name "Python (sam2)"
+  725  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  726  ls notebooks/images/
+  727  cp PranavLiftPose.jpg notebooks/images/
+  728  ls -lrt
+  729  cd notebooks/
+  730  ls -lrt
+  731  ls PranavLiftPose/
+  732  ls ../../sam-3d-objects/notebook/images/
+  733  ls ../../sam-3d-objects/notebook/images/badminton
+  734  mv ../../sam-3d-objects/notebook/images/badminton ../../sam-3d-objects/notebook/images/badminton_bkp2
+  735  ls ../../sam-3d-objects/notebook/images/badminton_bkp2
+  736  mkdir ../../sam-3d-objects/notebook/images/badminton
+  737  ls ../../sam-3d-objects/notebook/images/badminton
+  738  cp PranavLiftPose/rgba/*.png ../../sam-3d-objects/notebook/images/badminton/
+  739  ls ../../sam-3d-objects/notebook/images/badminton
+  740  ls -lrt ../../sam-3d-objects/notebook/images/badminton
+  741  rm ../../sam-3d-objects/notebook/images/badminton/33.png 
+  742  rm ../../sam-3d-objects/notebook/images/badminton/8.png 
+  743  mv ../../sam-3d-objects/notebook/images/badminton/32.png ../../sam-3d-objects/notebook/images/badminton/8.png
+  744  rm ../../sam-3d-objects/notebook/images/badminton/12.png 
+  745  mv ../../sam-3d-objects/notebook/images/badminton/31.png ../../sam-3d-objects/notebook/images/badminton/12.png
+  746  ls -lrt ../../sam-3d-objects/notebook/images/badminton
+  747  ls -lr ../../sam-3d-objects/notebook/images/badminton
+  748  cd ..
+  749  conda deactivate
+  750  conda activate sam3d
+  751  history
+  752  python -m ipykernel install --user --name=sam3d --display-name "Python (sam3d)"
+  753  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  754  ps aux | grep jupyter
+  755  kill -9 1539
+  756  conda activate sam3d
+  757  history
+  758  python -m ipykernel install --user --name=sam3d --display-name "Python (sam3d)"
+  759  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  760  cd sam-3d-objects/notebook/
+  761  cp images/badminton_bkp/image.jpg images/badminton/
+  762  cp ../../sam2/notebooks/Grip/rgba/*.png images/grip/
+  763  mkdir images/grip
+  764  cp ../../sam2/notebooks/Grip/rgba/*.png images/grip/
+  765  cd images/grip/
+  766  ls
+  767  mv 24.png 8.png 
+  768  mv 23.png 11.png 
+  769  ls
+  770  cp ../../../../sam2/notebooks/images/Grip.PNG .
+  771  ls -lrt
+  772  mv Grip.PNG grip.PNG 
+  773  ls -lrt
+  774  ps aux | grep ipykernel
+  775  kill -9 4338
+  776  kill -9 4466
+  777  python -m ipykernel install --user --name=sam3d --display-name "Python (sam3d)"
+  778  git clone https://github.com/ByteDance-Seed/Depth-Anything-3.git
+  779  ls
+  780  cd Depth-Anything-3/
+  781  conda create -n da3 python=3.10 -y
+  782  conda activate da3
+  783  pip install xformers "torch>=2" torchvision
+  784  pip install -e .
+  785  pip install -e ".[app]"
+  786  pip install --no-build-isolation git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70
+  787  ls -d /usr/local/cuda*
+  788  python -c "import torch; print(torch.version.cuda)"
+  789  conda install -c "nvidia/label/cuda-12.8.0" cuda-toolkit
+  790  echo $CUDA_HOME
+  791  export CUDA_HOME=$CONDA_PREFIX
+  792  vi cudaHomeVariableSetup.txt
+  793  echo $CUDA_HOME
+  794  pip install --no-build-isolation git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70
+  795  python -c "import torch; print(f'{torch.cuda.get_device_capability()[0]}.{torch.cuda.get_device_capability()[1]}')"
+  796  echo $TORCH_CUDA_ARCH_LIST
+  797  export TORCH_CUDA_ARCH_LIST="8.9"
+  798  pip install --no-build-isolation git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70
+  799  pip install -e ".[all]"
+  800  export TORCH_CUDA_ARCH_LIST="8.9"
+  801  pip install -e ".[all]"
+  802  pip install --no-build-isolation -e ".[all]"
+  803  pip install hatchling
+  804  pip install --no-build-isolation -e ".[all]"
+  805  pip install editables ninja
+  806  export TORCH_CUDA_ARCH_LIST="8.9"
+  807  pip install --no-build-isolation -e ".[all]"
+  808  vi test_install.py
+  809  python test_install.py 
+  810  rm test_install.py 
+  811  vi test_install.py
+  812  python test_install.py 
+  813  conda env list
+  814  conda activate da3
+  815  history
+  816  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+  817  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  818  pip install notebook ipykernel
+  819  jupyter notebook
+  820  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+  821  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  822  cd Depth-Anything-3/
+  823  ls -lrt ../sam-3d-objects/notebook/
+  824  ls -lrt
+  825  python test_install.py 
+  826  ls -lrt
+  827  cd notebooks/
+  828  ls -lrt
+  829  mkdir badminton
+  830  ls -lrt ../../sam-3d-objects/notebook/gaussians/
+  831  cp ../../sam-3d-objects/notebook/gaussians/badminton_posed.ply badminton/
+  832  cp ../../sam-3d-objects/notebook/meshes/badminton/3DB_results/human.ply badminton/
+  833  cp ../../sam-3d-objects/notebook/images/badminton/image.jpg badminton/
+  834  ls -lrt
+  835  ls badminton/
+  836  ls ../../sam-3d-objects/notebook/images/badminton
+  837  ls ../../sam-3d-objects/notebook/images/badminton_bkp
+  838  cp ../../sam-3d-objects/notebook/images/badminton_bkp/0.png badminton/racket_mask.png
+  839  cp ../../sam-3d-objects/notebook/meshes/badminton/3DB_results/PranavLiftPose_overlay_000.png badminton/human_mask.png
+  840  cp ../../sam-3d-objects/notebook/meshes/badminton/3DB_results/mask_human.png badminton/human_mask.png
+  841  ls ../../sam-3d-objects/notebook/meshes/badminton/3Dfy_results/
+  842  ls ../../sam-3d-objects/notebook/meshes/badminton/
+  843  ls ../../sam-3d-objects/notebook/meshes/badminton/aligned_meshes/
+  844  cp ../../sam-3d-objects/notebook/meshes/badminton/aligned_meshes/human_aligned.ply badminton/
+  845  ls ../../sam-3d-objects/notebook/meshes/badminton/3Dfy_results/
+  846  cp ../../sam-3d-objects/notebook/meshes/badminton/3Dfy_results/0.ply badminton/racquet_aligned.ply
+  847  ls badminton/
+  848  cp ../../sam-3d-objects/notebook/meshes/badminton/3Dfy_results/mallik_aligned_racket.ply badminton/racquet_aligned.ply
+  849  cp ../../sam-3d-objects/notebook/meshes/badminton/3DB_results/human.ply badminton/human_aligned.ply 
+  850  ls ../../sam-3d-objects/notebook/images/badminton_bkp
+  851  cp ../../sam-3d-objects/notebook/images/badminton_bkp/0.png badminton/
+  852  ls ../../sam3/examples/
+  853  ls ../../sam3/
+  854  ls ../../sam3/output_binary/
+  855  cp ../../sam3/output_binary/0.png badminton/racket_mask.png 
+  856  conda env list
+  857  conda activate da3
+  858  cd Depth-Anything-3/
+  859  cd notebooks/
+  860  cd ../../
+  861  history
+  862  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+  863  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  864  cd Depth-Anything-3/notebooks/
+  865  cd badminton/
+  866  ls -lrt
+  867  cp human_aligned.ply human_mask.ply
+  868  ls -lrt
+  869  cp ../../../sam-3d-objects/notebook/meshes/badminton/3DB_results/human.ply human_mask.ply 
+  870  cp ../../../sam-3d-objects/notebook/meshes/badminton/3DB_results/focal_length.json camera_metadata.json
+  871  ls -lrt
+  872  cp ../../../sam-3d-objects/notebook/meshes/badminton/3DB_results/human.ply human_mask.ply 
+  873  ls -lrt
+  874  ls -lrt *.ply
+  875  cp badminton_posed.ply racquet_mask.ply
+  876  conda env list
+  877  conda activate da3
+  878  cd Depth-Anything-3/
+  879  cd ..
+  880  history
+  881  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+  882  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  883  conda deactivate
+  884  conda create --name hamer python=3.10 -y
+  885  conda activate hamer
+  886  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+  887  git clone --recursive https://github.com/geopavlakos/hamer.git
+  888  cd hamer/
+  889  pip install -e .[all]
+  890  python -c "import torch; print(torch.__version__)"
+  891  pip install ninja packaging
+  892  pwd
+  893  pip install "git+https://github.com/facebookresearch/detectron2.git" --no-build-isolation
+  894  pip install -e .[all]
+  895  pip install "git+https://github.com/facebookresearch/detectron2.git" --no-build-isolation
+  896  pip install -e .[all]
+  897  ls -lrt
+  898  vi setup.py 
+  899  pip install -e .[all]
+  900  pip install "git+https://github.com/mattloper/chumpy.git" --no-build-isolation
+  901  pip install -e .[all]
+  902  vi setup.py 
+  903  pip install -e .[all]
+  904  pip install -v -e third-party/ViTPose
+  905  bash fetch_demo_data.sh
+  906  python demo.py     --img_folder example_data --out_folder demo_out     --batch_size=48 --side_view --save_mesh --full_frame
+  907  pip install "numpy<2"
+  908  pip install "opencv-python<=4.9.0.80"
+  909  python demo.py     --img_folder example_data     --out_folder demo_out     --batch_size=48     --side_view     --save_mesh     --full_frame
+  910  conda env list
+  911  conda activate hamer
+  912  cd hamer/
+  913  ls -lrt
+  914  python -c "import torch; import cv2; import xtcocotools; print('\n✅ INSTALLATION SUCCESSFUL! Libraries are compatible.')"
+  915  ls -lrt
+  916  ls assets/
+  917  history
+  918  cd ..
+  919  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+  920  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  921  pip install ipykernel
+  922  pip install jupyter notebook
+  923  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+  924  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  925  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+  926  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  927  ls /home/ubuntu/hamer/_DATA/data/mano
+  928  ls /home/ubuntu/hamer/_DATA/data/
+  929  pip install gdown
+  930  ls /home/ubuntu/hamer/_DATA/data/mano
+  931  gdown https://drive.google.com/uc?id=THE_ID_HERE -O /home/ubuntu/hamer/_DATA/data/mano/MANO_RIGHT.pkl
+  932  ls -lrt
+  933  cd hamer/
+  934  ls -lrt
+  935  unzip mano_v1_2.zip
+  936  sudo apt install unzip
+  937  ls -lrt
+  938  ls /home/ubuntu/hamer/_DATA/data/
+  939  ls /home/ubuntu/hamer/_DATA/data/mano
+  940  ls ../Depth-Anything-3/
+  941  ls ../Depth-Anything-3/notebooks/badminton/Pranav
+  942  ls ../Depth-Anything-3/
+  943  ls ../Depth-Anything-3/notebooks/badminton/
+  944  cp ../Depth-Anything-3/notebooks/badminton/Pranav_iPhone.jpg example_data/
+  945  ls __MACOSX/mano_v1_2/._.DS_Store
+  946  rm __MACOSX/mano_v1_2/._.DS_Store
+  947  rm __MACOSX/mano_v1_2/.___init__.py
+  948  rm -r __MACOSX/
+  949  ls -lrt
+  950  ls demo_out/
+  951  cd ..
+  952  history
+  953  conda deactivate 
+  954  conda activate da3
+  955  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+  956  cd Depth-Anything-3/
+  957  pip install mediapipe
+  958  conda env list
+  959  conda activate hamer
+  960  history
+  961  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+  962  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  963  cd hamer/
+  964  ls -lrt
+  965  vi demo.py 
+  966  grep "focal_length" ./*
+  967  vi demo.py 
+  968  ls ../Depth-Anything-3/
+  969  ls ../Depth-Anything-3/notebooks/
+  970  ls ../Depth-Anything-3/notebooks/badminton/
+  971  ls ../Depth-Anything-3/notebooks/badminton/Pranav_iPhone_1.obj 
+  972  cp ../Depth-Anything-3/notebooks/badminton/Pranav_iPhone_1.obj ../Depth-Anything-3/notebooks/badminton/Pranav_iPhone_1_old.obj
+  973  cp demo_out/Pranav_iPhone_1.obj ../Depth-Anything-3/notebooks/badminton/
+  974  ls -lrt demo_out/
+  975  cd ..
+  976  conda deactiavte
+  977  conda deactivate
+  978  conda activate da3
+  979  cd Depth-Anything-3/
+  980  ls -lrt
+  981  conda activate da3
+  982  history
+  983  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+  984  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  985  cd Depth-Anything-3/
+  986  ls -lrt
+  987  cd notebooks/
+  988  ls -lrt
+  989  cp da3.ipynb da3_v2.ipynb 
+  990  conda env list
+  991  conda activate sam3d
+  992  history
+  993  python -m ipykernel install --user --name=sam3d --display-name "Python (sam3d)"
+  994  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+  995  conda deactivate sam3d
+  996  conda deactivate
+  997  conda activate sam3
+  998  python -m ipykernel install --user --name=sam3 --display-name "Python (sam3)"
+  999  cd sam3/
+ 1000  ls -lrt
+ 1001  ls output_binary/
+ 1002  cd ..
+ 1003  conda deactivate
+ 1004  conda env list
+ 1005  conda acivate sam3d
+ 1006  conda activate sam3d
+ 1007  cd sam-3d-objects/
+ 1008  cd notebook/
+ 1009  ls -lrt
+ 1010  cd images/
+ 1011  ls -lrt
+ 1012  mv badminton badminton_bkp3
+ 1013  mkdir badminton
+ 1014  ls -lrt
+ 1015  cp ../../../sam3/output_binary/0.png badminton/
+ 1016  cp ../../../sam3/assets/images/Pranav_iPhone_verified.jpg badminton/
+ 1017  ls -lrt
+ 1018  cd ..
+ 1019  ls -lrt
+ 1020  vi mesh_alignment.py 
+ 1021  vi iphone_focal_length.json
+ 1022  vi readmeFocalLength.txt
+ 1023  cp ../../sam3/output_binary/2.png meshes/badminton/3DB_results/0.png
+ 1024  cp ../../sam3/output_binary/2.png meshes/badminton/3DB_results/mask_human.png 
+ 1025  cd ~
+ 1026  conda deactivate
+ 1027  conda activate da3
+ 1028  cd Depth-Anything-3/
+ 1029  ls -lrt
+ 1030  cd notebooks/
+ 1031  ls -lrt
+ 1032  cd ~
+ 1033  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1034  cd Depth-Anything-3/notebooks/
+ 1035  ls badminton/
+ 1036  history
+ 1037  conda activate da3
+ 1038  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1039  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1040  cd Depth-Anything-3/
+ 1041  cd notebooks/
+ 1042  ls -lrt
+ 1043  cp da3.ipynb da3SaveDepth.ipynb
+ 1044  cp ../../sam-3d-objects/notebook/images/badminton/0.png badminton/racquet_mask.png
+ 1045  conda env list
+ 1046  conda activate sam3
+ 1047  history
+ 1048  python -m ipykernel install --user --name=sam3 --display-name "Python (sam3)"
+ 1049  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1050  conda deactivate
+ 1051  conda env list
+ 1052  conda activate sam2
+ 1053  conda env list
+ 1054  conda activate sam3d
+ 1055  history
+ 1056  python -m ipykernel install --user --name=sam3d --display-name "Python (sam3d)"
+ 1057  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1058  cd sam-3d-objects/notebook/
+ 1059  ls -lrt
+ 1060  cp {
+ 1061  ls -lrt
+ 1062  cp visualize_MoGe_pointCloud.txt visualize_MoGe_pointCloud.ipyb
+ 1063  cp visualize_MoGe_pointCloud.txt visualize_MoGe_pointCloud.ipynb
+ 1064  ls -lrt
+ 1065  rm visualize_MoGe_pointCloud.ipyb 
+ 1066  rm visualize_moge_pointcloud.ipynb 
+ 1067  cp ../../sam3/output_binary/5.png images/badminton/
+ 1068  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1069  conda activate sam3
+ 1070  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1071  conda env list
+ 1072  conda activate hamer
+ 1073  ls -lrt
+ 1074  cd hamer/
+ 1075  ls -lrt
+ 1076  history
+ 1077  cd ..
+ 1078  python -m ipykernel install --user --name=hamer -display-name "Python (hamer)"
+ 1079  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+ 1080  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1081  cd hamer/
+ 1082  ls -lrt
+ 1083  ls demo_out/
+ 1084  ls assets/
+ 1085  ls 
+ 1086  ls -lrt
+ 1087  ls assets/
+ 1088  ls example_data/
+ 1089  ls hamer
+ 1090  ls demo_out/
+ 1091  ls -lrt demo_out/
+ 1092  conda env list
+ 1093  conda activate hamer
+ 1094  history
+ 1095  python -m ipykernel install --user --name=hamer -display-name "Python (hamer)"
+ 1096  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1097  cd hamer/
+ 1098  ls -lrt
+ 1099  cp HaMeR.ipynb HaMeR_Rig.ipynb 
+ 1100  conda env list
+ 1101  conda activate hamer
+ 1102  cd hamer/
+ 1103  ls -lrt
+ 1104  cd ..
+ 1105  history
+ 1106  python -m ipykernel install --user --name=hamer -display-name "Python (hamer)"
+ 1107  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+ 1108  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1109  cd hamer/
+ 1110  vi demo.py 
+ 1111  ls demo_out/
+ 1112  conda env list
+ 1113  conda activate hamer
+ 1114  history
+ 1115  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+ 1116  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1117  cd hamer/
+ 1118  ls -lrt
+ 1119  cp demo.py demoWithFocalLengthRig.py 
+ 1120  vi demo.py 
+ 1121  ls -lrt
+ 1122  cp HaMeR_Rig.ipynb HaMeR-NoFocalLength.ipynb
+ 1123  conda env list
+ 1124  conda activate hamer
+ 1125  history
+ 1126  python -m ipykernel install --user --name=hamer --display-name "Python (hamer)"
+ 1127  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1128  cd hamer/
+ 1129  vi demo.py 
+ 1130  ls demo_out/
+ 1131  conda activate da3
+ 1132  history
+ 1133  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1134  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1135  history
+ 1136  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1137  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1138  conda activate da3
+ 1139  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1140  conda activate da3
+ 1141  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1142  conda activate da3
+ 1143  history
+ 1144  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1145  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1146  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1147  conda activate da3
+ 1148  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1149  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1150  conda activate da3
+ 1151  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1152  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1153  sudo apt-get update
+ 1154  sudo apt-get install -y libgl1 libgl1-mesa-glx libglib2.0-0 git
+ 1155  conda create -n vjepa2 python=3.12 -y
+ 1156  conda activate vjepa2
+ 1157  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+ 1158  git clone https://github.com/facebookresearch/vjepa2.git
+ 1159  cd vjepa2/
+ 1160  pip install -e .
+ 1161  pip install -U "git+https://github.com/huggingface/transformers"
+ 1162  pip install timm einops opencv-python submitit pandas ipykernel scikit-learn
+ 1163  pip install decord
+ 1164  vi verify_vjepa.py
+ 1165  python verify_vjepa.py
+ 1166  sudo growpart /dev/nvme0n1 1
+ 1167  sudo resize2fs /dev/nvme0n1p1
+ 1168  df -h
+ 1169  python verify_vjepa.py
+ 1170  vi verify_vjepa.py 
+ 1171  python verify_vjepa.py
+ 1172  history
+ 1173  python -m ipykernel install --user --name=vjepa2 --display-name "Python (vjepa2)"
+ 1174  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1175  ls notebooks/
+ 1176  ls -lrt
+ 1177  vi verify_vjepa.py 
+ 1178  ls -lrt
+ 1179  vi README.md 
+ 1180  ls -lrt
+ 1181  ls app/
+ 1182  ls /home/ubuntu/.cache/torch/hub/checkpoints/vitg-384.pt
+ 1183  conda env list
+ 1184  conda activate vjepa2
+ 1185  cd vjepa2/
+ 1186  mkdir probe
+ 1187  ls -lrt
+ 1188  mv probe probe_checkpoints
+ 1189  wget https://dl.fbaipublicfiles.com/vjepa2/evals/ssv2-vitg-384-64x2x3.pt -P probe_checkpoints/
+ 1190  history
+ 1191  python -m ipykernel install --user --name=vjepa2 --display-name "Python (vjepa2)"
+ 1192  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1193  ls probe_checkpoints/
+ 1194  ls probe_checkpoints/ssv2-vitg-384-64x2x3.pt 
+ 1195  pip install matplotlib
+ 1196  conda env list
+ 1197  conda activate sam2
+ 1198  ls -lrt
+ 1199  cd sam2
+ 1200  python -m ipykernel install --user --name=sam2 --display-name "Python (sam2)"
+ 1201  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1202  ls
+ 1203  ls -lrt
+ 1204  cd notebooks/
+ 1205  ls -lrt
+ 1206  cd ../..
+ 1207  ls
+ 1208  conda deactivate
+ 1209  conda env list
+ 1210  conda activate sam2
+ 1211  cd sam2/
+ 1212  ls
+ 1213  pip install ultralytics
+ 1214  vi testYoloV11.py
+ 1215  python testYoloV11.py 
+ 1216  cd notebooks/
+ 1217  ls ../
+ 1218  ls ../checkpoints/
+ 1219  cd ..
+ 1220  find . name "sam2_hiera_l.yaml"
+ 1221  find . -name "sam2_hiera_l.yaml"
+ 1222  ls ./checkpoints/sam2_hiera_large.pt
+ 1223  ls ./checkpoints/sam2.1_hiera_
+ 1224  ls checkpoints/sam2.1_hiera_large.pt
+ 1225  ls sam2/
+ 1226  ls sam2/configs/
+ 1227  ls sam2/configs/sam2.1
+ 1228  ls sam2/configs/sam2.1/sam2.1_hiera_l.yaml
+ 1229  cd notebooks/
+ 1230  ls
+ 1231  ls 01_Cross\ Court\ Flight/2022-0
+ 1232  ls 01_Cross\ Court\ Flight/
+ 1233  ls 01_Cross\ Court\ Flight/2022-08-30_18-00-09_dataset_set1_032_002727_002745_B_01.mp4
+ 1234  conda env list
+ 1235  conda activate vjepa2
+ 1236  ls -lrt
+ 1237  cd vjepa2/
+ 1238  ls -lrt
+ 1239  cd dataset/
+ 1240  cd labels/
+ 1241  ls -lrt
+ 1242  rm rally_01.xlsx 
+ 1243  ls
+ 1244  cd ..
+ 1245  mkdir datasetScripts
+ 1246  cd datasetScripts/
+ 1247  vi generate_labels.py
+ 1248  python generate_labels.py 
+ 1249  ls import pandas as pd
+ 1250  import cv2
+ 1251  import numpy as np
+ 1252  import os
+ 1253  def time_to_seconds(time_str):
+ 1254  def process_video_labels(video_path, csv_path, output_path):
+ 1255  # --- Run it ---
+ 1256  if __name__ == "__main__":
+ 1257      video_dir = "dataset/videos";     label_dir = "dataset/labels"    
+ 1258      for vid_file in os.listdir(video_dir):
+ 1259  vi generate_labels.py 
+ 1260  vi ../dataset/labels/rally_01.csv 
+ 1261  python generate_labels.py 
+ 1262  cd ../../
+ 1263  pwd
+ 1264  history
+ 1265  python -m ipykernel install --user --name=vjepa2 --display-name "Python (vjepa2)"
+ 1266  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1267  cd vjepa2/notebooks/
+ 1268  s -lrt
+ 1269  ls -lrt
+ 1270  cd ..
+ 1271  ls -lrt
+ 1272  ls assets/
+ 1273  ls app/
+ 1274  ls tests/
+ 1275  ls tests/datasets/
+ 1276  ls tests/models/
+ 1277  ls -lrt
+ 1278  ls evals/
+ 1279  cd notebooks/
+ 1280  ls -lrt
+ 1281  cd ..
+ 1282  ls -lrt
+ 1283  pwd
+ 1284  pip install ultralytics
+ 1285  cd notebooks/
+ 1286  ls -lrt
+ 1287  cp player1_dynamic.mp4 ../dataset/tubes/
+ 1288  cp player2_dynamic.mp4 ../dataset/tubes/
+ 1289  cd ../dataset/tubes/
+ 1290  ls -lrt
+ 1291  mv player1_dynamic.mp4 player1_rally_01.mp4 
+ 1292  mv player2_dynamic.mp4 player2_rally_01.mp4 
+ 1293  ls -lrt
+ 1294  cd ../
+ 1295  cd ..
+ 1296  ls -lrt
+ 1297  ls datasetScripts/
+ 1298  cd notebooks/
+ 1299  python vjepa2_demo.py 
+ 1300  cd ..
+ 1301  python notebooks/vjepa2_demo.py 
+ 1302  PYTHONPATH=. python notebooks/vjepa2_demo.py
+ 1303  ls 
+ 1304  ls -lrt
+ 1305  mkdir -p checkpoints
+ 1306  wget https://dl.fbaipublicfiles.com/vjepa/vjepa2/vjepa2_vit_g_16_384.pt -P checkpoints/
+ 1307  wget https://dl.fbaipublicfiles.com/vjepa2/vitg-384.pt -P checkpoints/
+ 1308  PYTHONPATH=. python notebooks/vjepa2_demo.py
+ 1309  wget https://dl.fbaipublicfiles.com/vjepa2/evals/ssv2-vitg-384-64x2x3.pt -P checkpoints/
+ 1310  PYTHONPATH=. python notebooks/vjepa2_demo.py
+ 1311  coda env list
+ 1312  cnoda env list
+ 1313  coda env list
+ 1314  conda env list
+ 1315  ls -lrt
+ 1316  cd Depth-Anything-3/
+ 1317  conda activate da3
+ 1318  clear
+ 1319  ls -lrt
+ 1320  history
+ 1321  python -m ipykernel install --user --name=da3 --display-name "Python (da3)"
+ 1322  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1323  ls -lrt
+ 1324  ls src/
+ 1325  ls src/depth_anything_3/
+ 1326  cd notebooks/
+ 1327  ls -lrt
+ 1328  conda env list
+ 1329  conda create -n pose_tracker python=3.10 -y
+ 1330  conda activate pose_tracker
+ 1331  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+ 1332  pip install ultralytics mediapipe opencv-python pandas matplotlib
+ 1333  python -c "import torch; print('GPU Available:', torch.cuda.is_available()); print('Device Name:', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'None')"
+ 1334  history
+ 1335  python -m ipykernel install --user --name=pose_tracker --display-name "Python (pose_tracker)"
+ 1336  pip install ipykernel
+ 1337  python -m ipykernel install --user --name=pose_tracker --display-name "Python (pose_tracker)"
+ 1338  history
+ 1339  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1340  pip install jupyter-notebook
+ 1341  pip install jupyter
+ 1342  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1343  pwd
+ 1344  ls -lrt
+ 1345  mkdir pose_tracker
+ 1346  cd pose_tracker/
+ 1347  conda env list
+ 1348  conda activate pose_tracker
+ 1349  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1350  conda env list
+ 1351  conda activate pose_tracker
+ 1352  cd pose_tracker/
+ 1353  python -m ipykernel install --user --name=pose_tracker --display-name "Python (pose_tracker)"
+ 1354  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1355  conda activate pose_tracker
+ 1356  cd pose_tracker/
+ 1357  cd ..
+ 1358  python -m ipykernel install --user --name=pose_tracker --display-name "Python (pose_tracker)"
+ 1359  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1360  conda activate pose_tracker
+ 1361  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1362  conda env list
+ 1363  ls -lrt
+ 1364  ls -lrt vjepa2/
+ 1365  ls -lrt
+ 1366  conda env list
+ 1367  conda activate vjepa2
+ 1368  history
+ 1369  jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root&
+ 1370  cd vjepa2/
+ 1371  ls -lrt
+ 1372  cd serveDataset/
+ 1373  ls -lrt
+ 1374  ls
+ 1375  ls -lrt
+ 1376  pwd
+ 1377  ls -lrt
+ 1378  cd ..
+ 1379  ls -lrt
+ 1380  python verify_vjepa.py 
+ 1381  vi verify_vjepa.py 
+ 1382  ls /home/ubuntu/vjepa2/serveDataset/ | head -20
+ 1383  for dir in /home/ubuntu/vjepa2/serveDataset/*/; do   count=$(ls "$dir"*.mp4 2>/dev/null | wc -l);   echo "$(basename $dir): $count clips"; done
+ 1384  vi prepare_dataset.py
+ 1385  python prepare_dataset.py 
+ 1386  ls serveDataset/
+ 1387  vi serveDataset/train.csv 
+ 1388  ls -lrt
+ 1389  vi verify_setup.py
+ 1390  python verify_setup.py
+ 1391  ls checkpoints/
+ 1392  realpath checkpoints/
+ 1393  wget https://dl.fbaipublicfiles.com/vjepa2/vitl.pt -P /home/ubuntu/vjepa2/checkpoints/
+ 1394  python verify_setup.py
+ 1395  sed -i 's/vit_large_xformers_rope/vit_large_rope/g' verify_setup.py
+ 1396  python verify_setup.py
+ 1397  vi train_probe.py
+ 1398  python train_probe.py 
+ 1399  sed -i 's/vtf.RandomHorizontalFlip(p=0.5)/vtf.RandomHorizontalFlip()/' train_probe.py
+ 1400  python train_probe.py 
+ 1401  vi inference.py
+ 1402  python inference.py
+ 1403  python inference.py --input /home/ubuntu/vjepa2/serveDataset/top_odd_bh_low_serve/clip1.mp4
+ 1404  sed -i 's/probs = F.softmax(logits, dim=1)\[0\].cpu().numpy()/probs = F.softmax(logits, dim=1)[0].float().cpu().numpy()/' inference.py
+ 1405  python inference.py --input /home/ubuntu/vjepa2/serveDataset/top_odd_bh_low_serve/clip1.mp4
+ 1406  python inference.py --input /home/ubuntu/vjepa2/serveDataset/top_odd_bh_low_serve/
+ 1407  vi detect_serves.py
+ 1408  python detect_serves.py --input serveDataset/top_odd_bh_high_serve/clip3.mp4 
+ 1409  python detect_serves.py --input serveDataset/top_odd_bh_high_serve/clip1.mp4 
+ 1410  ls -lrt
+ 1411  python detect_serves.py --input IMG_3524.mp4 
+ 1412  vi IMG_3524_serves.json 
+ 1413  python detect_serves.py   --input IMG_3524.mp4   --confidence-threshold 0.0   --entropy-threshold 1.0   --output-json match_debug.json
+ 1414  sed -i 's/result\["is_serve"\] = is_serve/result["is_serve"] = bool(is_serve)/' detect_serves.py
+ 1415  python3 -c "
+ 1416  import json
+ 1417  with open('match_debug.json') as f:
+ 1418      data = json.load(f)
+ 1419  # The merged_serves has all the summary we need
+ 1420  # But we need per-window stats. Re-run with the fix instead.
+ 1421  print('JSON fix applied. Re-run the detection.')
+ 1422  "
+ 1423  python detect_serves.py   --input IMG_3524.mp4   --confidence-threshold 0.0   --entropy-threshold 1.0   --output-json match_debug.json
+ 1424  python3 -c "
+ 1425  import json
+ 1426  import numpy as np
+ 1427  with open('match_debug_raw.json') as f:
+ 1428      data = json.load(f)
+ 1429  confs = [d['confidence'] for d in data]
+ 1430  ents = [d['entropy'] for d in data]
+ 1431  print(f'Total windows: {len(data)}')
+ 1432  print()
+ 1433  print('Confidence:')
+ 1434  print(f'  min={min(confs):.3f}  max={max(confs):.3f}  mean={np.mean(confs):.3f}  median={np.median(confs):.3f}')
+ 1435  for lo in [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]:
+ 1436      hi = lo + 0.1
+ 1437      count = sum(1 for c in confs if lo <= c < hi)
+ 1438      bar = '#' * (count * 50 // len(data)) if data else ''
+ 1439      print(f'    {lo:.1f}-{hi:.1f}: {count:4d} {bar}')
+ 1440  print()
+ 1441  print('Entropy:')
+ 1442  print(f'  min={min(ents):.3f}  max={max(ents):.3f}  mean={np.mean(ents):.3f}  median={np.median(ents):.3f}')
+ 1443  for lo in [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]:
+ 1444      hi = lo + 0.1
+ 1445      count = sum(1 for e in ents if lo <= e < hi)
+ 1446      bar = '#' * (count * 50 // len(data)) if data else ''
+ 1447      print(f'    {lo:.1f}-{hi:.1f}: {count:4d} {bar}')
+ 1448  "
+ 1449  for dir in /home/ubuntu/vjepa2/serveDataset/*/; do   for f in "$dir"*.mp4; do     dur=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$f" 2>/dev/null);     echo "$(basename $dir)/$(basename $f): ${dur}s";   done; done
+ 1450  python detect_serves.py   --input IMG_3524.mp4   --window_sec 4 --confidence-threshold 0.0   --entropy-threshold 1.0   --output-json match_debug.json
+ 1451  python detect_serves.py   --input IMG_3524.mp4   --window-sec 4 --confidence-threshold 0.0   --entropy-threshold 1.0   --output-json match_debug.json
+ 1452  conda env list
+ 1453  conda activate vjepa2
+ 1454  cd vjepa2/
+ 1455  detect_serves_multiscale.py
+ 1456  vi detect_serves_multiscale.py
+ 1457  conda activate vjepa2
+ 1458  cd vjepa2/
+ 1459  vi detect_serves_multiscale.py 
+ 1460  python detect_serves_multiscale.py --input IMG_3524.mp4
+ 1461  sed -i 's/"top_odd_fh_low_serve",/&\n    "not_a_serve",/' prepare_dataset.py
+ 1462  python prepare_dataset.py 
+ 1463  vi serveDataset/class_mapping.json 
+ 1464  sed -i 's/NUM_CLASSES = 16/NUM_CLASSES = 17/' train_probe.py
+ 1465  ls -lrt
+ 1466  ls -lrt runs/
+ 1467  ls -lrt runs/serve_v1/
+ 1468  sed -i 's|runs/serve_v1
+ 1469  exit
+ 1470  sed -i 's|runs/serve_v1
+ 1471  sed -i 's|runs/serve_v1|runs/serve_v2|' train_probe.py
+ 1472  python train_probe.py
+ 1473  sed -i 's/NUM_CLASSES = 16/NUM_CLASSES = 17/' inference.py
+ 1474  sed -i 's|runs/serve_v1|runs/serve_v2|' inference.py
+ 1475  python inference.py --input /home/ubuntu/vjepa2/serveDataset/top_odd_bh_low_serve/clip1.mp4
+ 1476  python inference.py --input /home/ubuntu/vjepa2/serveDataset/top_odd_bh_low_serve/
+ 1477  vi detect_serves_v2.py
+ 1478  python detect_serves_v2.py IMG_3524
+ 1479  python detect_serves_v2.py IMG_3524.mp4 
+ 1480  python detect_serves_v2.py --input IMG_3524.mp4
+ 1481  for dir in /home/ubuntu/vjepa2/serveDataset/*/; do   clip=$(ls "$dir"*.mp4 2>/dev/null | head -1);   if [ -n "$clip" ]; then     dur=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$clip" 2>/dev/null);     echo "$(basename $dir): ${dur}s";   fi; done
+ 1482  for dir in /home/ubuntu/vjepa2/serveDataset/*/; do   clip=$(ls "$dir"*.mp4 2>/dev/null | head -1);   if [ -n "$clip" ]; then     dur=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of default=noprint_wrappers=1:nokey=1 "$clip" 2>/dev/null);     if [ -z "$dur" ]; then
+ 1483        dur=$(python3 -c "from decord import VideoReader, cpu; vr=VideoReader('$clip',ctx=cpu(0)); print(f'{len(vr)/vr.get_avg_fps():.2f}')" 2>/dev/null);     fi;     echo "$(basename $dir): ${dur}s  ($clip)";   fi; done
+ 1484  python detect_serves_v2.py --input IMG_3524.mp4 --window-sec 5.0 --stride-sec 1.0
+ 1485  [200~python3 -c "
+ 1486  import torch
+ 1487  import sys
+ 1488  sys.path.insert(0, '.')
+ 1489  from src.models.vision_transformer import vit_large_rope
+ 1490  for nf in [16, 32, 48, 64]:
+ 1491      torch.cuda.empty_cache()
+ 1492      torch.cuda.reset_peak_memory_stats()
+ 1493      model = vit_large_rope(img_size=(256,256), num_frames=nf).cuda().eval()
+ 1494      dummy = torch.randn(1, 3, nf, 256, 256).cuda()
+ 1495      with torch.no_grad(), torch.amp.autocast('cuda', dtype=torch.bfloat16):
+ 1496          out = model(dummy)
+ 1497      peak = torch.cuda.max_memory_allocated() / 1e9
+ 1498      print(f'  num_frames={nf:2d} → output={out.shape} → peak VRAM: {peak:.1f} GB')
+ 1499      del model, dummy, out
+ 1500      torch.cuda.empty_cache()
+ 1501  "
+ 1502  This tells us exactly how many fr~
+ 1503  python3 -c "
+ 1504  import torch
+ 1505  import sys
+ 1506  sys.path.insert(0, '.')
+ 1507  from src.models.vision_transformer import vit_large_rope
+ 1508  for nf in [16, 32, 48, 64]:
+ 1509      torch.cuda.empty_cache()
+ 1510      torch.cuda.reset_peak_memory_stats()
+ 1511      model = vit_large_rope(img_size=(256,256), num_frames=nf).cuda().eval()
+ 1512      dummy = torch.randn(1, 3, nf, 256, 256).cuda()
+ 1513      with torch.no_grad(), torch.amp.autocast('cuda', dtype=torch.bfloat16):
+ 1514          out = model(dummy)
+ 1515      peak = torch.cuda.max_memory_allocated() / 1e9
+ 1516      print(f'  num_frames={nf:2d} → output={out.shape} → peak VRAM: {peak:.1f} GB')
+ 1517      del model, dummy, out
+ 1518      torch.cuda.empty_cache()
+ 1519  "
+ 1520  This tells us exactly how many fr
+ 1521  sed -i 's/FRAMES_PER_CLIP = 16/FRAMES_PER_CLIP = 64/' train_probe.py
+ 1522  sed -i 's|runs/serve_v2|runs/serve_v3|' train_probe.py
+ 1523  python train_probe.py
+ 1524  sed -i 's/FRAMES_PER_CLIP = 16/FRAMES_PER_CLIP = 64/' inference.py
+ 1525  sed -i 's|runs/serve_v2|runs/serve_v3|' inference.py
+ 1526  sed -i 's/FRAMES_PER_CLIP = 16/FRAMES_PER_CLIP = 64/' detect_serves_v2.py
+ 1527  sed -i 's|runs/serve_v2|runs/serve_v3|' detect_serves_v2.py
+ 1528  python inference.py --input /home/ubuntu/vjepa2/serveDataset/top_odd_bh_low_serve/clip1.mp4
+ 1529  python detect_serves_v2.py --input IMG_3524.mp4 --window-sec 3.0
+ 1530  conda activate vjepa2
+ 1531  cd vjepa2/
+ 1532  ls -lrt
+ 1533  sed -i 's/FRAMES_PER_CLIP = 64/FRAMES_PER_CLIP = 32/' train_probe.py
+ 1534  sed -i 's|runs/serve_v3|runs/serve_v4|' train_probe.py
+ 1535  python train_probe.py 
+ 1536  history > a.txt
+ 1537  vi a.txt 
+ 1538  python inference.py --input /home/ubuntu/vjepa2/serveDataset/top_odd_bh_low_serve/clip1.mp4
+ 1539  vi a.txt 
+ 1540  python detect_serves_v2.py --input IMG_3524.mp4
+ 1541  conda activate vjepa2
+ 1542  cd vjepa2/
+ 1543  mkdir prolens
+ 1544  cd prolens/
+ 1545  mkdir phase0
+ 1546  cd phase0/
+ 1547  vi court_callibration.jso
+ 1548  mv court_callibration.jso court_callibration.json
+ 1549  ls -lrt
+ 1550  mv court_callibration.json court_calibration.json 
+ 1551  vi court_calibration.json 
+ 1552  vi court_calibration.py
+ 1553  cp ../../IMG_3524.mp4 .
+ 1554  python court_calibration.py --input court_calibration.json --video IMG_3524.mp4
+ 1555  ls -lrt
+ 1556  ls ../../*.mp4
+ 1557  vi readme.txt
+ 1558  more readme.txt 
+ 1559  ffmpeg -i IMG_3524.mp4 -vf "select=eq(n\,100)" -vframes 1 frame.jpg
+ 1560  sudo apt  install ffmpeg
+ 1561  ffmpeg -i IMG_3524.mp4 -vf "select=eq(n\,100)" -vframes 1 frame.jpg
+ 1562  ls -lrt
+ 1563  ffmpeg -i IMG_3525.mp4 -vf "select=eq(n\,100)" -vframes 1 frame.jpg
+ 1564  mv court_calibration.json court_calibration_3524-mp4.json 
+ 1565  vi court_calibration.json
+ 1566  more readme.txt 
+ 1567  python court_calibration.py --input court_calibration.json --video IMG_3525.mp4
+ 1568  conda activate vjepa2
+ 1569  cd vjepa2/
+ 1570  cd prolens/
+ 1571  ls phase0/
+ 1572  mkdir phase1
+ 1573  cd phase1
+ 1574  ls ../phase0/*.json
+ 1575  cp ../phase0/court_config.json .
+ 1576  vi court_config.json 
+ 1577  pip install ultralytics==8.3.0 supervision==0.25.0 lapx==0.5.10 --break-system-packages
+ 1578  python validate.py --video match.mp4 --court court_config.json --n 5
+ 1579  ls -lrt
+ 1580  ls -lrt output/
+ 1581  ls -lrt output/validation/
+ 1582  cp ../phase0/IMG_3525.mp4 .
+ 1583  python validate.py --video IMG_3525.mp4 --court court_config.json --n 5
+ 1584  pip show ultralytics | grep Version
+ 1585  python validate.py --video IMG_3525.mp4 --court court_config.json --n 5
+ 1586  python run_tracking.py --video match.mp4 --court court_config.json
+ 1587  python run_tracking.py --video IMG_3525.mp4 --court court_config.json
+ 1588  ls output/
+ 1589  ls -lrt
+ 1590  ls -lrt output/
+ 1591  ls -lrt output/validation/
+ 1592  conda activate vjepa2
+ 1593  cd vjepa2/
+ 1594  cd prolens/phase1
+ 1595  ls -lrt
+ 1596  vi player_config.json
+ 1597  python player_filter.py --config player_config.json --tracks output/IMG_3525_tracks.json
+ 1598  vi player_config.json
+ 1599  python player_filter.py --config player_config.json --tracks output/IMG_3525_tracks.json
+ 1600  vi output/IMG_3525_tracks_players.json 
+ 1601  conda activate vjepa2
+ 1602  cd vjepa2/
+ 1603  cd prolens/phase1/
+ 1604  ls -lrt
+ 1605  vi visualizer.py 
+ 1606  pip install mediapipe==0.10.18 --break-system-packages
+ 1607  python validate.py --video IMG_3525.mp4 --court court_config.json --n 5
+ 1608  python run_tracking.py --video IMG_3525.mp4 --court court_config.json
+ 1609  python run_dashboard.py --video IMG_3525.mp4 --court court_config.json --player-config player_config.json
+ 1610  cd ..
+ 1611  mkdir phase2
+ 1612  cd phase2
+ 1613  pip install matplotlib --break-system-packages
+ 1614  cd ..
+ 1615  ls -lrt
+ 1616  cp Phase2/* phase2
+ 1617  ls -lrt phase2
+ 1618  ls -lrt Phase2
+ 1619  rm -rf Phase2/
+ 1620  ls -lrt
+ 1621  cd phase2
+ 1622  python run_rally_segmentation.py --tracks ../phase1/output/IMG_3525_tracks_players.json
+ 1623  python run_rally_segmentation.py     --tracks ../phase1/output/IMG_3525_tracks_players.json     --video ../phase1/IMG_3525.mp4
+ 1624  conda activate vjepa2
+ 1625  cd vjepa2/
+ 1626  cd prolens/
+ 1627  mv phase2 phase2_v0
+ 1628  mkdir phase2
+ 1629  cd phase2
+ 1630  ls 
+ 1631  python run_rally_segmentation.py     --tracks ../phase1/output/IMG_3525_tracks_players.json     --court ../phase0/court_config.json     --video ../phase1/IMG_3525.mp4     --court-mask ../phase0/court_mask.png 
+ 1632  conda activate vjepa2
+ 1633  cd vjepa2/
+ 1634  cd prolens/
+ 1635  ls -lrt
+ 1636  mv phase2 phase2_v1
+ 1637  mkdir phase2
+ 1638  cd phase2
+ 1639  ls -lrt
+ 1640  python run_rally_segmentation.py     --tracks ../phase1/output/IMG_3525_tracks_players.json     --court ../phase0/court_config.json     --video ../phase1/IMG_3525.mp4
+ 1641  python run_rally_segmentation.py     --tracks ../phase1/output/IMG_3525_tracks_players.json     --court ../phase0/court_config.json     --video ../phase1/IMG_3525.mp4     --court-mask ../phase0/court_mask.png
+ 1642  conda activate vjepa2
+ 1643  cd vjepa2/prolens/phase2
+ 1644  history > history.txt

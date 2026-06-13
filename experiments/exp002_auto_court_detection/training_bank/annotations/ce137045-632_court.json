@@ -1,0 +1,56 @@
+{
+  "job_id": "ce137045-632",
+  "image_file": "ce137045-632_median.jpg",
+  "image_size": [
+    640,
+    360
+  ],
+  "pixel_points": {
+    "short_near_right": [
+      488.0,
+      232.0
+    ],
+    "short_near_left": [
+      121.0,
+      223.0
+    ],
+    "short_near_center": [
+      306.0,
+      228.0
+    ],
+    "long_near_center": [
+      308.0,
+      337.0
+    ],
+    "short_far_singles_r": [
+      409.0,
+      196.0
+    ],
+    "short_far_center": [
+      306.0,
+      193.0
+    ]
+  },
+  "court_points_meters": {
+    "short_near_right": [
+      6.1,
+      4.72
+    ],
+    "short_near_left": [
+      0.0,
+      4.72
+    ],
+    "short_near_center": [
+      3.05,
+      4.72
+    ],
+    "short_far_center": [
+      3.05,
+      8.68
+    ]
+  },
+  "reprojection_error_m": 2.3001,
+  "mode": "manual",
+  "source": "webapp_user_correction",
+  "timestamp": "2026-03-29T16:14:57.018793+00:00"
+}

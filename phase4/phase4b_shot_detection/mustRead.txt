@@ -1,0 +1,84 @@
+Let me walk through a real rally from your ground truth:
+Rally 3 (frames 622-878, 8.5 seconds, 5 shots):
+
+TIME →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
+
+Shot 1: NEAR player serves (flick serve)
+  Near player swings racket, contacts shuttle
+  [clip: frames 622-680]
+  
+  ↓ shuttle flies from near → far (0.3-0.5 seconds in air)
+  
+Shot 2: FAR player returns (smash)
+  Far player swings racket, contacts shuttle
+  [clip: frames 690-740]
+  
+  ↓ shuttle flies from far → near
+  
+Shot 3: NEAR player defends (lift)
+  Near player swings racket, contacts shuttle
+  [clip: frames 750-800]
+  
+  ↓ shuttle flies from near → far
+  
+Shot 4: FAR player attacks (drop)
+  [clip: frames 810-845]
+  
+  ↓ shuttle flies from far → near
+  
+Shot 5: NEAR player reaches (net_shot)
+  [clip: frames 850-878]
+  
+  Rally ends (shuttle hits floor or net)
+So in simple terms:
+"NEAR HIT"      = near player's racket touches the shuttle
+                   (the SWING motion: preparation → contact → follow-through)
+                   This is what V-JEPA 2 sees as "near_shot"
+
+"FAR HIT"       = far player's racket touches the shuttle
+                   This is what V-JEPA 2 sees as "far_shot"
+
+"SHUTTLE FLIES"  = shuttle is traveling through the air
+                   Nobody is swinging, both players are MOVING to position
+                   This is what V-JEPA 2 sees as "no_shot"
+The key visual difference V-JEPA 2 must learn:
+SHOT (near or far):              NO SHOT (shuttle in flight):
+─────────────────────            ──────────────────────────
+- One player's arm is SWINGING   • Both players are REPOSITIONING
+- Racket moving fast             • No racket swing
+- Body lunging/rotating          • Players shuffling feet
+- ~20-30 frames of action        • ~10-15 frames between shots
+The "no_shot" windows are just those brief in-between moments when the shuttle is traveling and nobody is hitting.
+
+**************************************************************
+
+The model outputs a probability for each window:
+Window at frame 700:
+  P(no_shot)   = 0.15
+  P(near_shot) = 0.72
+  P(far_shot)  = 0.13
+  
+  Shot probability = P(near) + P(far) = 0.72 + 0.13 = 0.85
+The threshold decides: is this probability high enough to call it a shot?
+THRESHOLD = 0.5 (current):
+  Frame 700: shot_prob=0.85 > 0.5 → YES, shot detected
+  Frame 720: shot_prob=0.55 > 0.5 → YES, shot detected  ← borderline, probably false
+  Frame 740: shot_prob=0.30 < 0.5 → NO
+
+THRESHOLD = 0.7 (higher, stricter):
+  Frame 700: shot_prob=0.85 > 0.7 → YES, shot detected
+  Frame 720: shot_prob=0.55 < 0.7 → NO  ← filtered out
+  Frame 740: shot_prob=0.30 < 0.7 → NO
+
+THRESHOLD = 0.9 (very strict):
+  Frame 700: shot_prob=0.85 < 0.9 → NO  ← might miss real shots!
+The tradeoff:
+LOW threshold (0.5):  catches everything, but lots of false alarms
+                      Recall ↑↑  Precision ↓↓
+                      Your result: 16/16 found, but 26 extra
+
+HIGH threshold (0.8): only catches confident shots, might miss some
+                      Recall ↓   Precision ↑↑
+
+SWEET SPOT:           find threshold where we keep all 16 real shots
+                      but eliminate most of the 26 false ones

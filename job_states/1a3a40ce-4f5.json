@@ -1,0 +1,95 @@
+{
+  "job_id": "1a3a40ce-4f5",
+  "status": "completed",
+  "current_phase": "tactical_fusion",
+  "phase_progress": {
+    "court_detection": 1.0,
+    "player_tracking": 1.0,
+    "rally_segmentation": 1.0,
+    "vjepa2_classification": 1.0,
+    "shot_analysis": 1.0,
+    "tactical_fusion": 1.0
+  },
+  "video_path": "/home/ubuntu/vjepa2/prolens/uploads/1a3a40ce-4f5/source.mp4",
+  "video_meta": {
+    "filename": "source.mp4",
+    "duration_s": 89.42,
+    "fps": 29.97,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "size_mb": 48.1
+  },
+  "court": {
+    "keypoints": [
+      {
+        "x": 156.0,
+        "y": 921.0,
+        "confidence": 1.0,
+        "group": "corners",
+        "label": "near_center"
+      },
+      {
+        "x": 187.0,
+        "y": 729.0,
+        "confidence": 1.0,
+        "group": "long_svc_near",
+        "label": "long_near_left"
+      },
+      {
+        "x": 1484.0,
+        "y": 760.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_right"
+      },
+      {
+        "x": 1464.0,
+        "y": 666.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_singles_r"
+      },
+      {
+        "x": 431.0,
+        "y": 844.0,
+        "confidence": 1.0,
+        "group": "long_svc_near",
+        "label": "long_near_center"
+      }
+    ],
+    "homography": [
+      [
+        -0.0016770958528785403,
+        -0.01248228204580827,
+        9.412841943599817
+      ],
+      [
+        -0.0013307141308477528,
+        0.0013682587612084082,
+        -1.0483300924444048
+      ],
+      [
+        0.00002622730113385761,
+        -0.001919885716168037,
+        1.0
+      ]
+    ],
+    "reprojection_error_m": 0.0094,
+    "bbox": null,
+    "auto_detected": false
+  },
+  "players": [
+    {
+      "track_id": 0,
+      "name": "Pranav",
+      "court_position": "near"
+    },
+    {
+      "track_id": 1,
+      "name": "Mihir",
+      "court_position": "far"
+    }
+  ],
+  "error": null
+}

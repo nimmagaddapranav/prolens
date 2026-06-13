@@ -1,0 +1,6 @@
+{
+	"player_assignments": {
+		"near_player": { "track_id": 1 },
+		"far_player": { "track_id": 2 }
+	}
+}

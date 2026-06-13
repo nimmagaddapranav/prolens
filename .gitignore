@@ -1,0 +1,55 @@
+# Videos
+*.mp4
+*.MOV
+*.avi
+
+# Models
+*.pt
+*.pth
+*.pth.tar
+*.onnx
+*.engine
+*.ckpt
+
+# Archives
+*.zip
+
+# Generated outputs
+results/
+uploads/
+output/
+inputVideos/
+videos/
+
+# Training artifacts
+runs/
+checkpoints/
+probe_checkpoints/
+
+# Experiment outputs
+experiments/**/weights/
+experiments/**/ckpt/
+
+# Python cache
+__pycache__/
+*.pyc
+
+experiments/*.zip
+experiments/**/*.onnx
+phase1/*.engine
+phase1/*.onnx
+
+experiments/BadmintonCourtDetectionOffical.v1i.yolov8.zip
+experiments/exp007_rtmpose/models/rtmpose-l_body8_256x192.onnx
+phase1/rtdetr-x.engine
+phase1/rtdetr-x.onnx
+
+phase1/rtdetr-x.engine
+phase1/rtdetr-x.onnx
+
+experiments/BadmintonCourtDetectionOffical.v1i.yolov8.zip
+experiments/exp007_rtmpose/models/rtmpose-l_body8_256x192.onnx
+
+*.onnx
+*.engine
+*.zip

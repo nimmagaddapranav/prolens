@@ -1,0 +1,1937 @@
+{
+  "database": {
+    "IMG_3525": {
+      "subset": "training",
+      "fps": 29.987,
+      "duration": 50.9888,
+      "annotations": [
+        {
+          "segment": [
+            0.0,
+            1.9342
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            3.6349,
+            5.6024
+          ],
+          "label": "flick_serve",
+          "label_id": 8
+        },
+        {
+          "segment": [
+            5.6024,
+            6.4695
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            8.3369,
+            12.5721
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            12.8722,
+            15.0399
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            15.0399,
+            16.2404
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            16.2404,
+            20.7423
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            22.0429,
+            24.1438
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            24.1438,
+            25.0442
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            25.0442,
+            26.4114
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            26.4114,
+            27.6787
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            27.6787,
+            28.3123
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            29.2794,
+            37.3162
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            38.35,
+            40.9511
+          ],
+          "label": "flick_serve",
+          "label_id": 8
+        },
+        {
+          "segment": [
+            40.9511,
+            42.0849
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            42.0849,
+            43.1854
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            43.1854,
+            44.1191
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            44.1191,
+            45.4197
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            45.4197,
+            46.1533
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            46.1533,
+            47.6206
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            49.0212,
+            50.9888
+          ],
+          "label": "break",
+          "label_id": 0
+        }
+      ]
+    },
+    "match2": {
+      "subset": "training",
+      "fps": 29.97002997002997,
+      "duration": 89.4227,
+      "annotations": [
+        {
+          "segment": [
+            0.0,
+            1.6683
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            3.9373,
+            5.5722
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            5.5722,
+            6.7067
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            6.7067,
+            7.2739
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            8.7087,
+            13.3467
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            14.381,
+            15.6156
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            15.6156,
+            16.7501
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            16.7501,
+            17.6176
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            17.7177,
+            18.5852
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            18.5852,
+            19.5195
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            19.5195,
+            20.1868
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            20.1868,
+            20.9209
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            22.7227,
+            29.9633
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            29.9966,
+            30.9976
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            30.9976,
+            31.9319
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            33.5335,
+            43.2432
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            45.6122,
+            47.9813
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            47.9813,
+            49.049
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            50.0166,
+            58.4918
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            59.426,
+            60.427
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            60.427,
+            61.8618
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            61.8618,
+            63.063
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            63.063,
+            63.8638
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            63.8638,
+            65.065
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            67.8678,
+            75.9092
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            76.5098,
+            77.8778
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            77.8778,
+            78.7453
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            78.7453,
+            80.2135
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            80.2135,
+            81.6482
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            81.6482,
+            82.5158
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            82.5158,
+            83.717
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            83.717,
+            84.6512
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            86.72,
+            89.4227
+          ],
+          "label": "break",
+          "label_id": 0
+        }
+      ]
+    },
+    "matchSaiPushkar": {
+      "subset": "validation",
+      "fps": 29.97,
+      "duration": 531.5315,
+      "annotations": [
+        {
+          "segment": [
+            0.0,
+            0.8675
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            0.8675,
+            1.9353
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            1.9353,
+            2.9363
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            2.9363,
+            3.5702
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            3.5702,
+            4.6046
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            4.6046,
+            5.5722
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            5.5722,
+            6.4398
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            7.9079,
+            13.9139
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            15.649,
+            18.3183
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            18.3183,
+            19.4528
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            19.4528,
+            20.2536
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            20.2536,
+            22.3557
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            22.3557,
+            25.0918
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            27.8612,
+            37.3373
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            39.039,
+            41.9086
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            41.9086,
+            42.4758
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            42.4758,
+            43.4101
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            43.4101,
+            44.1108
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            44.1108,
+            44.8448
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            44.8448,
+            46.8135
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            46.8135,
+            48.0147
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            48.0147,
+            49.0157
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            49.0157,
+            50.0501
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            50.0501,
+            52.3524
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            52.3524,
+            52.8862
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            52.8862,
+            54.2209
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            54.2209,
+            55.3554
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            57.2239,
+            64.7648
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            67.8011,
+            70.8375
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            70.8375,
+            71.9386
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            71.9386,
+            73.1064
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            73.1064,
+            73.5068
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            73.5068,
+            74.3744
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            74.3744,
+            75.4421
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            77.8111,
+            82.6159
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            84.4178,
+            86.5532
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            86.5532,
+            87.5542
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            87.5542,
+            89.4228
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            89.4228,
+            91.6583
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            91.6583,
+            92.1588
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            92.1588,
+            92.6593
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            92.6593,
+            94.5612
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            94.5612,
+            95.2619
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            95.2619,
+            96.7634
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            96.7634,
+            97.7311
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            97.7311,
+            98.2649
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            98.2649,
+            98.999
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            101.635,
+            109.0424
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            110.7774,
+            113.5135
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            113.5135,
+            114.8148
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            119.1525,
+            124.5579
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            126.293,
+            128.1615
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            128.1615,
+            129.2626
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            129.2626,
+            130.297
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            133.9673,
+            136.4031
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            138.2382,
+            141.041
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            141.041,
+            142.0754
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            142.0754,
+            143.043
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            143.043,
+            143.7104
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            143.7104,
+            144.311
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            144.311,
+            145.2452
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            145.2452,
+            145.9793
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            145.9793,
+            146.4798
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            146.4798,
+            147.2139
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            148.4484,
+            155.4555
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            157.4575,
+            160.4605
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            160.4605,
+            161.3614
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            161.3614,
+            162.5959
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            162.5959,
+            163.5969
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            163.5969,
+            164.5312
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            164.5312,
+            165.8992
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            168.4685,
+            180.5806
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            184.0507,
+            184.8849
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            184.8849,
+            186.6867
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            186.6867,
+            188.3217
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            188.3217,
+            189.4895
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            189.4895,
+            190.2236
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            190.2236,
+            190.8242
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            190.8242,
+            191.4248
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            191.4248,
+            192.3257
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            192.3257,
+            193.3934
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            193.3934,
+            194.7948
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            194.7948,
+            197.1305
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            199.3994,
+            209.4094
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            213.647,
+            215.6156
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            215.6156,
+            216.6166
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            216.6166,
+            218.1515
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            218.1515,
+            220.5539
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            221.9553,
+            227.7611
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            229.4628,
+            232.1321
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            232.1321,
+            234.8348
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            234.8348,
+            235.669
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            235.669,
+            236.2696
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            236.2696,
+            239.1725
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            240.9076,
+            245.3453
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            247.4808,
+            249.6496
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            249.6496,
+            250.5839
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            250.5839,
+            251.3847
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            251.3847,
+            252.0521
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            252.0521,
+            253.0197
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            253.0197,
+            254.1875
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            254.1875,
+            255.956
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            255.956,
+            260.0934
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            261.1612,
+            270.4705
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            272.706,
+            274.8749
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            274.8749,
+            275.6757
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            275.6757,
+            276.8435
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            276.8435,
+            277.7444
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            277.7444,
+            278.7788
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            278.7788,
+            279.7798
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            279.7798,
+            281.0143
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            281.0143,
+            281.8819
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            283.6503,
+            289.1892
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            291.5249,
+            294.4945
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            294.4945,
+            295.7291
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            295.7291,
+            296.4298
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            296.4298,
+            297.2639
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            297.2639,
+            298.0314
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            298.0314,
+            301.7351
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            301.7351,
+            308.4084
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            309.8765,
+            312.7794
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            312.7794,
+            313.6136
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            313.6136,
+            314.3477
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            314.3477,
+            315.0817
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            315.0817,
+            316.0827
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            316.0827,
+            316.9169
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            316.9169,
+            317.9847
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            317.9847,
+            321.1879
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            321.1879,
+            323.6904
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            323.6904,
+            324.291
+          ],
+          "label": "net_kill",
+          "label_id": 11
+        },
+        {
+          "segment": [
+            327.4942,
+            384.5512
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            387.5876,
+            390.4238
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            390.4238,
+            391.5916
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            391.5916,
+            392.6593
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            392.6593,
+            394.7614
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            397.631,
+            401.2346
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            403.8038,
+            406.7401
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            406.7401,
+            407.4741
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            407.4741,
+            408.3417
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            408.3417,
+            409.1091
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            411.011,
+            416.4498
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            417.8178,
+            419.1525
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            419.1525,
+            420.02
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            420.02,
+            421.288
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            421.288,
+            422.6226
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            422.6226,
+            423.657
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            423.657,
+            424.5579
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            424.6914,
+            426.026
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            426.5599,
+            432.9663
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            435.1018,
+            437.3373
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            437.3373,
+            441.2746
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            442.1088,
+            444.044
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            446.7801,
+            448.7487
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            448.7487,
+            450.4505
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            450.4505,
+            452.2189
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            452.2189,
+            453.1198
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            456.0561,
+            461.9953
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            464.2309,
+            465.5656
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            465.5656,
+            466.1995
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            466.1995,
+            467.4007
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            467.4007,
+            468.0681
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            468.0681,
+            468.9022
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            468.9022,
+            469.8031
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            469.8031,
+            470.9042
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            470.9042,
+            472.3724
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            472.3724,
+            473.6737
+          ],
+          "label": "drop",
+          "label_id": 2
+        },
+        {
+          "segment": [
+            473.6737,
+            475.342
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            475.342,
+            476.2429
+          ],
+          "label": "net_kill",
+          "label_id": 11
+        },
+        {
+          "segment": [
+            481.8485,
+            484.1508
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            485.7858,
+            487.4875
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            487.4875,
+            489.2893
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            491.4915,
+            500.5005
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            505.1385,
+            505.2719
+          ],
+          "label": "low_serve",
+          "label_id": 7
+        },
+        {
+          "segment": [
+            505.2719,
+            506.373
+          ],
+          "label": "net_shot",
+          "label_id": 5
+        },
+        {
+          "segment": [
+            506.373,
+            507.8078
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            507.8078,
+            508.8422
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            508.8422,
+            509.5762
+          ],
+          "label": "block",
+          "label_id": 6
+        },
+        {
+          "segment": [
+            509.5762,
+            511.0444
+          ],
+          "label": "drive",
+          "label_id": 10
+        },
+        {
+          "segment": [
+            511.0444,
+            511.7117
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            511.7117,
+            512.4791
+          ],
+          "label": "lift",
+          "label_id": 4
+        },
+        {
+          "segment": [
+            512.4791,
+            513.7804
+          ],
+          "label": "smash",
+          "label_id": 1
+        },
+        {
+          "segment": [
+            515.7491,
+            523.023
+          ],
+          "label": "break",
+          "label_id": 0
+        },
+        {
+          "segment": [
+            525.025,
+            526.6266
+          ],
+          "label": "high_serve",
+          "label_id": 9
+        },
+        {
+          "segment": [
+            526.6266,
+            528.2616
+          ],
+          "label": "clear",
+          "label_id": 3
+        },
+        {
+          "segment": [
+            531.4314,
+            531.5315
+          ],
+          "label": "break",
+          "label_id": 0
+        }
+      ]
+    }
+  }
+}

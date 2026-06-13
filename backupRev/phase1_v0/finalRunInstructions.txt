@@ -1,0 +1,27 @@
+# Step 1: Validate
+python validate.py --video IMG_3525.mp4 --court court_config.json --n 5
+
+# Step 2: Run tracking + pose (generates tracks JSON + simple annotated video)
+python run_tracking.py --video IMG_3525.mp4 --court court_config.json --compact
+
+# Step 3: Assign player IDs (in this chat's PlayerSelector UI)
+# → export player_config.json
+
+# Step 4: Filter tracks
+python player_filter.py --config player_config.json --tracks output/IMG_3525_tracks.json
+
+# Step 5: Generate dashboard video
+python run_dashboard.py --video IMG_3525.mp4 --court court_config.json --player-config player_config.json
+
+4 videos as output
+python run_dashboard.py --video IMG_3525.mp4 --court court_config.json --player-config player_config.json
+output/
+├── IMG_3525_dashboard.mp4   ← composite (all panels combined)
+├── IMG_3525_birdeye.mp4     ← bird's-eye court map at full resolution
+├── IMG_3525_annotated.mp4   ← original frame + bounding boxes at full 1920×1080
+└── IMG_3525_masked.mp4      ← masked court + skeletons + angles at full 1920×1080
+
+1 video as output
+python run_dashboard.py --video IMG_3525.mp4 --court court_config.json --player-config player_config.json --composite-only
+output/
+├── IMG_3525_dashboard.mp4   ← composite (all panels combined)

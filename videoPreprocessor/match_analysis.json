@@ -1,0 +1,1246 @@
+{
+  "metadata": {
+    "model": "runs/shot_v1/best.pt",
+    "total_shots": 16,
+    "label_heads": [
+      "shot_type",
+      "technique",
+      "direction",
+      "width",
+      "court_side"
+    ],
+    "taxonomy_version": "v3_final"
+  },
+  "shots": [
+    {
+      "global_idx": 1,
+      "rally_idx": 1,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "clip_start_frame": 104,
+      "clip_end_frame": 173,
+      "predictions": {
+        "shot_type": {
+          "prediction": "flick_serve",
+          "confidence": 0.6628,
+          "ground_truth": "flick_serve",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.5434,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8694,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.8711,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "even",
+          "confidence": 0.9795,
+          "ground_truth": "even",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.1046,
+          "high_serve": 0.0,
+          "flick_serve": 0.6628,
+          "drive_serve": 0.0,
+          "clear": 0.001,
+          "smash": 0.1769,
+          "drop": 0.0238,
+          "net_shot": 0.0038,
+          "net_kill": 0.0,
+          "lift": 0.0262,
+          "drive": 0.0,
+          "block": 0.0009
+        },
+        "technique": {
+          "forehand": 0.4566,
+          "backhand": 0.5434
+        },
+        "direction": {
+          "straight": 0.8694,
+          "cross": 0.1303,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.8711,
+          "wide": 0.1289
+        },
+        "court_side": {
+          "even": 0.9795,
+          "odd": 0.0205
+        }
+      }
+    },
+    {
+      "global_idx": 2,
+      "rally_idx": 1,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "clip_start_frame": 163,
+      "clip_end_frame": 199,
+      "predictions": {
+        "shot_type": {
+          "prediction": "smash",
+          "confidence": 0.9617,
+          "ground_truth": "smash",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "forehand",
+          "confidence": 0.6726,
+          "ground_truth": "forehand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8722,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "wide",
+          "confidence": 0.9768,
+          "ground_truth": "wide",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "even",
+          "confidence": 1.0,
+          "ground_truth": "even",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0038,
+          "high_serve": 0.0,
+          "flick_serve": 0.0111,
+          "drive_serve": 0.0,
+          "clear": 0.0016,
+          "smash": 0.9617,
+          "drop": 0.0086,
+          "net_shot": 0.0059,
+          "net_kill": 0.0,
+          "lift": 0.0067,
+          "drive": 0.0,
+          "block": 0.0007
+        },
+        "technique": {
+          "forehand": 0.6726,
+          "backhand": 0.3274
+        },
+        "direction": {
+          "straight": 0.8722,
+          "cross": 0.1276,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.0232,
+          "wide": 0.9768
+        },
+        "court_side": {
+          "even": 1.0,
+          "odd": 0.0
+        }
+      }
+    },
+    {
+      "global_idx": 3,
+      "rally_idx": 2,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "clip_start_frame": 381,
+      "clip_end_frame": 456,
+      "predictions": {
+        "shot_type": {
+          "prediction": "low_serve",
+          "confidence": 0.9071,
+          "ground_truth": "low_serve",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.6563,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.872,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9894,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 1.0,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.9071,
+          "high_serve": 0.0,
+          "flick_serve": 0.0808,
+          "drive_serve": 0.0,
+          "clear": 0.0003,
+          "smash": 0.0043,
+          "drop": 0.0017,
+          "net_shot": 0.0041,
+          "net_kill": 0.0,
+          "lift": 0.0011,
+          "drive": 0.0,
+          "block": 0.0006
+        },
+        "technique": {
+          "forehand": 0.3437,
+          "backhand": 0.6563
+        },
+        "direction": {
+          "straight": 0.872,
+          "cross": 0.1277,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9894,
+          "wide": 0.0106
+        },
+        "court_side": {
+          "even": 0.0,
+          "odd": 1.0
+        }
+      }
+    },
+    {
+      "global_idx": 4,
+      "rally_idx": 2,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "clip_start_frame": 446,
+      "clip_end_frame": 492,
+      "predictions": {
+        "shot_type": {
+          "prediction": "lift",
+          "confidence": 0.9347,
+          "ground_truth": "lift",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.6307,
+          "ground_truth": "forehand",
+          "correct": false
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8682,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.988,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 1.0,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0003,
+          "high_serve": 0.0,
+          "flick_serve": 0.0012,
+          "drive_serve": 0.0,
+          "clear": 0.0043,
+          "smash": 0.0353,
+          "drop": 0.0231,
+          "net_shot": 0.0009,
+          "net_kill": 0.0,
+          "lift": 0.9347,
+          "drive": 0.0,
+          "block": 0.0003
+        },
+        "technique": {
+          "forehand": 0.3693,
+          "backhand": 0.6307
+        },
+        "direction": {
+          "straight": 0.8682,
+          "cross": 0.1315,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.988,
+          "wide": 0.012
+        },
+        "court_side": {
+          "even": 0.0,
+          "odd": 1.0
+        }
+      }
+    },
+    {
+      "global_idx": 5,
+      "rally_idx": 3,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "clip_start_frame": 656,
+      "clip_end_frame": 729,
+      "predictions": {
+        "shot_type": {
+          "prediction": "flick_serve",
+          "confidence": 0.6448,
+          "ground_truth": "low_serve",
+          "correct": false
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.5636,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8673,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9851,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "even",
+          "confidence": 0.9071,
+          "ground_truth": "even",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.229,
+          "high_serve": 0.0,
+          "flick_serve": 0.6448,
+          "drive_serve": 0.0,
+          "clear": 0.0006,
+          "smash": 0.079,
+          "drop": 0.0183,
+          "net_shot": 0.0136,
+          "net_kill": 0.0,
+          "lift": 0.0136,
+          "drive": 0.0,
+          "block": 0.0011
+        },
+        "technique": {
+          "forehand": 0.4364,
+          "backhand": 0.5636
+        },
+        "direction": {
+          "straight": 0.8673,
+          "cross": 0.1324,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9851,
+          "wide": 0.0149
+        },
+        "court_side": {
+          "even": 0.9071,
+          "odd": 0.0929
+        }
+      }
+    },
+    {
+      "global_idx": 6,
+      "rally_idx": 3,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "clip_start_frame": 719,
+      "clip_end_frame": 756,
+      "predictions": {
+        "shot_type": {
+          "prediction": "net_shot",
+          "confidence": 0.9882,
+          "ground_truth": "net_shot",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.6582,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8704,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.987,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "even",
+          "confidence": 0.9999,
+          "ground_truth": "even",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0019,
+          "high_serve": 0.0,
+          "flick_serve": 0.0016,
+          "drive_serve": 0.0,
+          "clear": 0.0012,
+          "smash": 0.0021,
+          "drop": 0.0014,
+          "net_shot": 0.9882,
+          "net_kill": 0.0,
+          "lift": 0.0009,
+          "drive": 0.0,
+          "block": 0.0026
+        },
+        "technique": {
+          "forehand": 0.3418,
+          "backhand": 0.6582
+        },
+        "direction": {
+          "straight": 0.8704,
+          "cross": 0.1294,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.987,
+          "wide": 0.013
+        },
+        "court_side": {
+          "even": 0.9999,
+          "odd": 0.0001
+        }
+      }
+    },
+    {
+      "global_idx": 7,
+      "rally_idx": 3,
+      "shot_idx": 3,
+      "player": "near",
+      "is_serve": false,
+      "clip_start_frame": 746,
+      "clip_end_frame": 797,
+      "predictions": {
+        "shot_type": {
+          "prediction": "lift",
+          "confidence": 0.9855,
+          "ground_truth": "lift",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.6459,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8592,
+          "ground_truth": "cross",
+          "correct": false
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9887,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 1.0,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0003,
+          "high_serve": 0.0,
+          "flick_serve": 0.0007,
+          "drive_serve": 0.0,
+          "clear": 0.0018,
+          "smash": 0.0051,
+          "drop": 0.0061,
+          "net_shot": 0.0003,
+          "net_kill": 0.0,
+          "lift": 0.9855,
+          "drive": 0.0,
+          "block": 0.0001
+        },
+        "technique": {
+          "forehand": 0.3541,
+          "backhand": 0.6459
+        },
+        "direction": {
+          "straight": 0.8592,
+          "cross": 0.1405,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9887,
+          "wide": 0.0113
+        },
+        "court_side": {
+          "even": 0.0,
+          "odd": 1.0
+        }
+      }
+    },
+    {
+      "global_idx": 8,
+      "rally_idx": 3,
+      "shot_idx": 4,
+      "player": "far",
+      "is_serve": false,
+      "clip_start_frame": 787,
+      "clip_end_frame": 835,
+      "predictions": {
+        "shot_type": {
+          "prediction": "drop",
+          "confidence": 0.9979,
+          "ground_truth": "drop",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.6587,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8708,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9904,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 1.0,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0001,
+          "high_serve": 0.0,
+          "flick_serve": 0.0002,
+          "drive_serve": 0.0,
+          "clear": 0.0002,
+          "smash": 0.0002,
+          "drop": 0.9979,
+          "net_shot": 0.0,
+          "net_kill": 0.0,
+          "lift": 0.0014,
+          "drive": 0.0,
+          "block": 0.0
+        },
+        "technique": {
+          "forehand": 0.3413,
+          "backhand": 0.6587
+        },
+        "direction": {
+          "straight": 0.8708,
+          "cross": 0.1289,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9904,
+          "wide": 0.0096
+        },
+        "court_side": {
+          "even": 0.0,
+          "odd": 1.0
+        }
+      }
+    },
+    {
+      "global_idx": 9,
+      "rally_idx": 3,
+      "shot_idx": 5,
+      "player": "near",
+      "is_serve": false,
+      "clip_start_frame": 825,
+      "clip_end_frame": 854,
+      "predictions": {
+        "shot_type": {
+          "prediction": "smash",
+          "confidence": 0.9808,
+          "ground_truth": "smash",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "forehand",
+          "confidence": 0.6188,
+          "ground_truth": "forehand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8736,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "wide",
+          "confidence": 0.9776,
+          "ground_truth": "wide",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "even",
+          "confidence": 1.0,
+          "ground_truth": "even",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.003,
+          "high_serve": 0.0,
+          "flick_serve": 0.0046,
+          "drive_serve": 0.0,
+          "clear": 0.0013,
+          "smash": 0.9808,
+          "drop": 0.0039,
+          "net_shot": 0.0041,
+          "net_kill": 0.0,
+          "lift": 0.002,
+          "drive": 0.0,
+          "block": 0.0004
+        },
+        "technique": {
+          "forehand": 0.6188,
+          "backhand": 0.3812
+        },
+        "direction": {
+          "straight": 0.8736,
+          "cross": 0.1261,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.0224,
+          "wide": 0.9776
+        },
+        "court_side": {
+          "even": 1.0,
+          "odd": 0.0
+        }
+      }
+    },
+    {
+      "global_idx": 10,
+      "rally_idx": 4,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "clip_start_frame": 1145,
+      "clip_end_frame": 1233,
+      "predictions": {
+        "shot_type": {
+          "prediction": "flick_serve",
+          "confidence": 0.8737,
+          "ground_truth": "flick_serve",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.6576,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8698,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.989,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 1.0,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0735,
+          "high_serve": 0.0,
+          "flick_serve": 0.8737,
+          "drive_serve": 0.0,
+          "clear": 0.0003,
+          "smash": 0.0272,
+          "drop": 0.0113,
+          "net_shot": 0.0033,
+          "net_kill": 0.0,
+          "lift": 0.0097,
+          "drive": 0.0,
+          "block": 0.0008
+        },
+        "technique": {
+          "forehand": 0.3424,
+          "backhand": 0.6576
+        },
+        "direction": {
+          "straight": 0.8698,
+          "cross": 0.1299,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.989,
+          "wide": 0.011
+        },
+        "court_side": {
+          "even": 0.0,
+          "odd": 1.0
+        }
+      }
+    },
+    {
+      "global_idx": 11,
+      "rally_idx": 4,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "clip_start_frame": 1223,
+      "clip_end_frame": 1267,
+      "predictions": {
+        "shot_type": {
+          "prediction": "drop",
+          "confidence": 0.9987,
+          "ground_truth": "drop",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "forehand",
+          "confidence": 0.6009,
+          "ground_truth": "forehand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8642,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9893,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 1.0,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0001,
+          "high_serve": 0.0,
+          "flick_serve": 0.0001,
+          "drive_serve": 0.0,
+          "clear": 0.0003,
+          "smash": 0.0001,
+          "drop": 0.9987,
+          "net_shot": 0.0001,
+          "net_kill": 0.0,
+          "lift": 0.0006,
+          "drive": 0.0,
+          "block": 0.0
+        },
+        "technique": {
+          "forehand": 0.6009,
+          "backhand": 0.3991
+        },
+        "direction": {
+          "straight": 0.8642,
+          "cross": 0.1355,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9893,
+          "wide": 0.0107
+        },
+        "court_side": {
+          "even": 0.0,
+          "odd": 1.0
+        }
+      }
+    },
+    {
+      "global_idx": 12,
+      "rally_idx": 4,
+      "shot_idx": 3,
+      "player": "near",
+      "is_serve": false,
+      "clip_start_frame": 1257,
+      "clip_end_frame": 1300,
+      "predictions": {
+        "shot_type": {
+          "prediction": "smash",
+          "confidence": 0.6403,
+          "ground_truth": "net_shot",
+          "correct": false
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.5641,
+          "ground_truth": "forehand",
+          "correct": false
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8684,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9877,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 0.9799,
+          "ground_truth": "even",
+          "correct": false
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0059,
+          "high_serve": 0.0,
+          "flick_serve": 0.0085,
+          "drive_serve": 0.0,
+          "clear": 0.0208,
+          "smash": 0.6403,
+          "drop": 0.1685,
+          "net_shot": 0.0046,
+          "net_kill": 0.0,
+          "lift": 0.1504,
+          "drive": 0.0,
+          "block": 0.001
+        },
+        "technique": {
+          "forehand": 0.4359,
+          "backhand": 0.5641
+        },
+        "direction": {
+          "straight": 0.8684,
+          "cross": 0.1313,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9877,
+          "wide": 0.0123
+        },
+        "court_side": {
+          "even": 0.0201,
+          "odd": 0.9799
+        }
+      }
+    },
+    {
+      "global_idx": 13,
+      "rally_idx": 4,
+      "shot_idx": 4,
+      "player": "far",
+      "is_serve": false,
+      "clip_start_frame": 1290,
+      "clip_end_frame": 1328,
+      "predictions": {
+        "shot_type": {
+          "prediction": "lift",
+          "confidence": 0.9916,
+          "ground_truth": "lift",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "backhand",
+          "confidence": 0.624,
+          "ground_truth": "backhand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.867,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9883,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 1.0,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0001,
+          "high_serve": 0.0,
+          "flick_serve": 0.0004,
+          "drive_serve": 0.0,
+          "clear": 0.0014,
+          "smash": 0.0028,
+          "drop": 0.0035,
+          "net_shot": 0.0002,
+          "net_kill": 0.0,
+          "lift": 0.9916,
+          "drive": 0.0,
+          "block": 0.0001
+        },
+        "technique": {
+          "forehand": 0.376,
+          "backhand": 0.624
+        },
+        "direction": {
+          "straight": 0.867,
+          "cross": 0.1327,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9883,
+          "wide": 0.0117
+        },
+        "court_side": {
+          "even": 0.0,
+          "odd": 1.0
+        }
+      }
+    },
+    {
+      "global_idx": 14,
+      "rally_idx": 4,
+      "shot_idx": 5,
+      "player": "near",
+      "is_serve": false,
+      "clip_start_frame": 1318,
+      "clip_end_frame": 1367,
+      "predictions": {
+        "shot_type": {
+          "prediction": "clear",
+          "confidence": 0.964,
+          "ground_truth": "clear",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "forehand",
+          "confidence": 0.6617,
+          "ground_truth": "forehand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.86,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "normal",
+          "confidence": 0.9878,
+          "ground_truth": "normal",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "even",
+          "confidence": 0.9999,
+          "ground_truth": "even",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0002,
+          "high_serve": 0.0,
+          "flick_serve": 0.0002,
+          "drive_serve": 0.0001,
+          "clear": 0.964,
+          "smash": 0.0027,
+          "drop": 0.0025,
+          "net_shot": 0.0011,
+          "net_kill": 0.0,
+          "lift": 0.0055,
+          "drive": 0.0,
+          "block": 0.0235
+        },
+        "technique": {
+          "forehand": 0.6617,
+          "backhand": 0.3383
+        },
+        "direction": {
+          "straight": 0.86,
+          "cross": 0.1397,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.9878,
+          "wide": 0.0122
+        },
+        "court_side": {
+          "even": 0.9999,
+          "odd": 0.0001
+        }
+      }
+    },
+    {
+      "global_idx": 15,
+      "rally_idx": 4,
+      "shot_idx": 6,
+      "player": "far",
+      "is_serve": false,
+      "clip_start_frame": 1357,
+      "clip_end_frame": 1389,
+      "predictions": {
+        "shot_type": {
+          "prediction": "smash",
+          "confidence": 0.9816,
+          "ground_truth": "smash",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "forehand",
+          "confidence": 0.6558,
+          "ground_truth": "forehand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.866,
+          "ground_truth": "straight",
+          "correct": true
+        },
+        "width": {
+          "prediction": "wide",
+          "confidence": 0.9776,
+          "ground_truth": "wide",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "odd",
+          "confidence": 0.9999,
+          "ground_truth": "odd",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0024,
+          "high_serve": 0.0,
+          "flick_serve": 0.0043,
+          "drive_serve": 0.0,
+          "clear": 0.0014,
+          "smash": 0.9816,
+          "drop": 0.0028,
+          "net_shot": 0.0056,
+          "net_kill": 0.0,
+          "lift": 0.0013,
+          "drive": 0.0,
+          "block": 0.0006
+        },
+        "technique": {
+          "forehand": 0.6558,
+          "backhand": 0.3442
+        },
+        "direction": {
+          "straight": 0.866,
+          "cross": 0.1337,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.0224,
+          "wide": 0.9776
+        },
+        "court_side": {
+          "even": 0.0001,
+          "odd": 0.9999
+        }
+      }
+    },
+    {
+      "global_idx": 16,
+      "rally_idx": 4,
+      "shot_idx": 7,
+      "player": "near",
+      "is_serve": false,
+      "clip_start_frame": 1379,
+      "clip_end_frame": 1433,
+      "predictions": {
+        "shot_type": {
+          "prediction": "block",
+          "confidence": 0.9407,
+          "ground_truth": "block",
+          "correct": true
+        },
+        "technique": {
+          "prediction": "forehand",
+          "confidence": 0.6898,
+          "ground_truth": "forehand",
+          "correct": true
+        },
+        "direction": {
+          "prediction": "straight",
+          "confidence": 0.8537,
+          "ground_truth": "cross",
+          "correct": false
+        },
+        "width": {
+          "prediction": "wide",
+          "confidence": 0.9771,
+          "ground_truth": "wide",
+          "correct": true
+        },
+        "court_side": {
+          "prediction": "even",
+          "confidence": 1.0,
+          "ground_truth": "even",
+          "correct": true
+        }
+      },
+      "full_probabilities": {
+        "shot_type": {
+          "low_serve": 0.0027,
+          "high_serve": 0.0,
+          "flick_serve": 0.0406,
+          "drive_serve": 0.0,
+          "clear": 0.0103,
+          "smash": 0.0018,
+          "drop": 0.001,
+          "net_shot": 0.0023,
+          "net_kill": 0.0,
+          "lift": 0.0004,
+          "drive": 0.0,
+          "block": 0.9407
+        },
+        "technique": {
+          "forehand": 0.6898,
+          "backhand": 0.3102
+        },
+        "direction": {
+          "straight": 0.8537,
+          "cross": 0.146,
+          "body": 0.0003
+        },
+        "width": {
+          "normal": 0.0229,
+          "wide": 0.9771
+        },
+        "court_side": {
+          "even": 1.0,
+          "odd": 0.0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_shots": 16,
+    "by_type": {
+      "flick_serve": 3,
+      "smash": 4,
+      "low_serve": 1,
+      "lift": 3,
+      "net_shot": 1,
+      "drop": 2,
+      "clear": 1,
+      "block": 1
+    },
+    "by_technique": {
+      "backhand": 10,
+      "forehand": 6
+    },
+    "by_direction": {
+      "straight": 16
+    },
+    "by_width": {
+      "normal": 12,
+      "wide": 4
+    },
+    "by_court_side": {
+      "even": 7,
+      "odd": 9
+    },
+    "by_player": {
+      "near": 9,
+      "far": 7
+    },
+    "avg_confidence": {
+      "shot_type": 0.9034,
+      "technique": 0.6314,
+      "direction": 0.867,
+      "width": 0.9782,
+      "court_side": 0.9916
+    },
+    "accuracy_vs_gt": {
+      "shot_type": 0.875,
+      "technique": 0.875,
+      "direction": 0.875,
+      "width": 1.0,
+      "court_side": 0.9375
+    }
+  }
+}

@@ -1,0 +1,8 @@
+train: /home/ubuntu/vjepa2/prolens/experiments/exp002_auto_court_detection/merged_dataset_v6/train/images
+val: /home/ubuntu/vjepa2/prolens/experiments/exp002_auto_court_detection/merged_dataset_v6/val/images
+
+kpt_shape: [22, 3]
+flip_idx: [4, 3, 2, 1, 0, 6, 5, 9, 8, 7, 11, 10, 14, 13, 12, 16, 15, 21, 20, 19, 18, 17]
+
+nc: 1
+names: ['court']

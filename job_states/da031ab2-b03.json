@@ -1,0 +1,95 @@
+{
+  "job_id": "da031ab2-b03",
+  "status": "completed",
+  "current_phase": "tactical_fusion",
+  "phase_progress": {
+    "court_detection": 1.0,
+    "player_tracking": 1.0,
+    "rally_segmentation": 1.0,
+    "vjepa2_classification": 1.0,
+    "shot_analysis": 1.0,
+    "tactical_fusion": 1.0
+  },
+  "video_path": "/home/ubuntu/vjepa2/prolens/uploads/da031ab2-b03/source.mp4",
+  "video_meta": {
+    "filename": "source.mp4",
+    "duration_s": 531.55,
+    "fps": 29.97,
+    "width": 640,
+    "height": 360,
+    "codec": "h264",
+    "size_mb": 49.1
+  },
+  "court": {
+    "keypoints": [
+      {
+        "x": 308.0,
+        "y": 337.0,
+        "confidence": 1.0,
+        "group": "long_svc_near",
+        "label": "long_near_center"
+      },
+      {
+        "x": 487.0,
+        "y": 233.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_right"
+      },
+      {
+        "x": 147.0,
+        "y": 225.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_singles_l"
+      },
+      {
+        "x": 182.0,
+        "y": 190.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_left"
+      },
+      {
+        "x": 410.0,
+        "y": 196.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_singles_r"
+      }
+    ],
+    "homography": [
+      [
+        -0.014646009701213691,
+        -0.02706185783471841,
+        7.807864602687191
+      ],
+      [
+        -0.00020807205062338627,
+        0.02779893274263934,
+        -10.742297915165905
+      ],
+      [
+        0.0002971981527534485,
+        -0.008884462628315853,
+        1.0
+      ]
+    ],
+    "reprojection_error_m": 0.0114,
+    "bbox": null,
+    "auto_detected": false
+  },
+  "players": [
+    {
+      "track_id": 0,
+      "name": "Sai",
+      "court_position": "near"
+    },
+    {
+      "track_id": 1,
+      "name": "Dyan",
+      "court_position": "far"
+    }
+  ],
+  "error": null
+}

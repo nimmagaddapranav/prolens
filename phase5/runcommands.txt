@@ -1,0 +1,98 @@
+cd ~/vjepa2/prolens/phase5
+
+# ═══ TEST 1: Fuse AI rallies + AI shots (what we have) ═══
+python fuse_results.py \
+    --ai-rallies ../phase4/phase4a_rally_detection/rallies_ai.json \
+    --ai-shots ../phase4/phase4b_shot_detection/shots_ai.json \
+    --vjepa-classification ../videoPreprocessor/match_analysis.json \
+    --ground-truth ../videoPreprocessor/ground_truth.json \
+    --fps 30 \
+    --output output/match_analysis_final.json
+
+
+
+
+
+python fuse_results.py \
+    --rule-rallies ../phase2/output/IMG_3525_rallies.json \
+    --ai-rallies ../phase4/phase4a_rally_detection/rallies_ai.json \
+    --rule-shots ../phase3/output/IMG_3525_shots.json \
+    --ai-shots ../phase4/phase4b_shot_detection/shots_ai.json \
+    --vjepa-classification ../videoPreprocessor/match_analysis.json \
+    --ground-truth ../videoPreprocessor/ground_truth.json \
+    --fps 30 \
+    --output output/match_analysis_final.json
+
+
+
+
+
+
+
+
+
+
+# ═══ TEST 2: Match summary ═══
+python match_summary.py --input output/match_analysis_final.json
+```
+
+**What the fusion does:**
+```
+                    RULE-BASED              AI (V-JEPA 2)
+                    ──────────              ─────────────
+Rallies:           Phase 2 rallies    +    Phase 4A rallies
+                         │                      │
+                         └──────┬───────────────┘
+                                ▼
+                    Rally IoU matching → CONFIRMED / PROBABLE
+                    
+Shots:             Phase 3 shots      +    Phase 4B shots
+                         │                      │
+                         └──────┬───────────────┘
+                                ▼
+                    Frame tolerance matching:
+                      Both agree → CONFIRMED (highest trust)
+                      Rule only  → PROBABLE (medium)
+                      AI only    → PROBABLE (medium)
+                      
+Classification:    Phase 4C predictions attached to each fused shot
+
+
+****************************************************************************************
+
+cd ~/vjepa2/prolens/phase5
+
+# All shots (51 total)
+python generate_video.py \
+    --input output/match_analysis_final.json \
+    --video ../../IMG_3525.mp4 \
+    --output output/IMG_3525_annotated.mp4
+
+# Only confirmed shots (11 — highest confidence)
+python generate_video.py \
+    --input output/match_analysis_final.json \
+    --video ../../IMG_3525.mp4 \
+    --output output/IMG_3525_confirmed_only.mp4 \
+    --confidence confirmed
+```
+
+**What the video shows:**
+```
+┌──────────────────────────────────────────────────────┐
+│ ██ RALLY 3 ██████████████████████  Near: 5  Far: 4   │  ← green=rally, gray=break
+│                                                       │
+│                                                       │
+│                                                       │
+│                    [match video]                       │
+│                                                       │
+│                                                       │
+│  ┌──────────────────────┐                            │
+│  │ NEAR: Smash          │                            │  ← shot indicator (fades in/out)
+│  │ FH (87%) [✓✓]        │                            │     ✓✓ = confirmed by both systems
+│  └──────────────────────┘                            │
+│                                                       │
+│  ▓▓▓▓░░▓▓▓░░▓▓▓▓▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓░░  4.2s/51.0s   │  ← timeline (green=rallies)
+└──────────────────────────────────────────────────────┘
+
+
+

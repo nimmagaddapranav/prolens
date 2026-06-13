@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProLens.ai — Dev</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',system-ui,sans-serif;background:#0A0E1A;color:#E2E8F0;min-height:100vh}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:0.6}50%{opacity:1}}
+.spinner{width:48px;height:48px;border:3px solid rgba(0,229,255,0.2);border-top:3px solid #00E5FF;border-radius:50%;animation:spin 1s linear infinite;margin:0 auto 20px}
+.tab-btn{flex:1;padding:10px 16px;border-radius:8px;background:transparent;color:#64748B;border:none;cursor:pointer;font-size:13px;font-weight:600;transition:all 0.2s;font-family:inherit}
+.tab-btn.active{background:rgba(0,229,255,0.12);color:#00E5FF}
+.group-item{display:flex;align-items:center;gap:8px;padding:6px 12px;cursor:pointer;transition:background 0.15s;border-left:3px solid transparent;font-size:12px}
+.group-item:hover{background:rgba(255,255,255,0.03)}
+.group-item.active{background:rgba(30,111,235,0.12);border-left-color:var(--gc)}
+.group-item.placed{opacity:0.5;cursor:default}
+.group-item .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;border:2px solid var(--gc)}
+.group-item.placed .dot{background:var(--gc)}
+.group-header{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:8px 12px 4px;color:var(--gc)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.24.7/babel.min.js"></script>
+<script type="text/babel">
+const {useState,useRef,useEffect,useCallback,useMemo}=React;
+
+let API_IP=localStorage.getItem("prolens_ip")||"3.84.173.70";
+function getAPI(){return"http://"+API_IP+":8000"}
+let API=getAPI();
+
+// ━━ COURT GEOMETRY (from v6 annotator — EXACT) ━━━━━━━━━━━━━━━━━━━━━━
+const C={length:13.40,widthD:6.10,widthS:5.18,sOff:0.46,net:6.70,shortSvcNear:4.72,shortSvcFar:8.68,longSvcNear:0.76,longSvcFar:12.64,cx:3.05};
+
+const ALL_POINTS=[
+  {id:"near_left",label:"Near Baseline × Left Dbl",court:[0,0],g:"corners"},
+  {id:"near_right",label:"Near Baseline × Right Dbl",court:[C.widthD,0],g:"corners"},
+  {id:"near_center",label:"Near Baseline × Center",court:[C.cx,0],g:"corners"},
+  {id:"far_left",label:"Far Baseline × Left Dbl",court:[0,C.length],g:"corners"},
+  {id:"far_right",label:"Far Baseline × Right Dbl",court:[C.widthD,C.length],g:"corners"},
+  {id:"far_center",label:"Far Baseline × Center",court:[C.cx,C.length],g:"corners"},
+  {id:"net_pole_left",label:"Net Pole Left",court:[0,C.net],g:"net_poles"},
+  {id:"net_pole_right",label:"Net Pole Right",court:[C.widthD,C.net],g:"net_poles"},
+  {id:"long_near_left",label:"Long Svc Near × Left Dbl",court:[0,C.longSvcNear],g:"long_svc_near"},
+  {id:"long_near_right",label:"Long Svc Near × Right Dbl",court:[C.widthD,C.longSvcNear],g:"long_svc_near"},
+  {id:"long_near_center",label:"Long Svc Near × Center",court:[C.cx,C.longSvcNear],g:"long_svc_near"},
+  {id:"long_near_singles_l",label:"Long Svc Near × Left Sgl",court:[C.sOff,C.longSvcNear],g:"long_svc_near"},
+  {id:"long_near_singles_r",label:"Long Svc Near × Right Sgl",court:[C.widthD-C.sOff,C.longSvcNear],g:"long_svc_near"},
+  {id:"short_near_left",label:"Short Svc Near × Left Dbl",court:[0,C.shortSvcNear],g:"short_svc_near"},
+  {id:"short_near_right",label:"Short Svc Near × Right Dbl",court:[C.widthD,C.shortSvcNear],g:"short_svc_near"},
+  {id:"short_near_center",label:"Short Svc Near × Center",court:[C.cx,C.shortSvcNear],g:"short_svc_near"},
+  {id:"short_near_singles_l",label:"Short Svc Near × Left Sgl",court:[C.sOff,C.shortSvcNear],g:"short_svc_near"},
+  {id:"short_near_singles_r",label:"Short Svc Near × Right Sgl",court:[C.widthD-C.sOff,C.shortSvcNear],g:"short_svc_near"},
+  {id:"short_far_left",label:"Short Svc Far × Left Dbl",court:[0,C.shortSvcFar],g:"short_svc_far"},
+  {id:"short_far_right",label:"Short Svc Far × Right Dbl",court:[C.widthD,C.shortSvcFar],g:"short_svc_far"},
+  {id:"short_far_center",label:"Short Svc Far × Center",court:[C.cx,C.shortSvcFar],g:"short_svc_far"},
+  {id:"short_far_singles_l",label:"Short Svc Far × Left Sgl",court:[C.sOff,C.shortSvcFar],g:"short_svc_far"},
+  {id:"short_far_singles_r",label:"Short Svc Far × Right Sgl",court:[C.widthD-C.sOff,C.shortSvcFar],g:"short_svc_far"},
+  {id:"long_far_left",label:"Long Svc Far × Left Dbl",court:[0,C.longSvcFar],g:"long_svc_far"},
+  {id:"long_far_right",label:"Long Svc Far × Right Dbl",court:[C.widthD,C.longSvcFar],g:"long_svc_far"},
+  {id:"long_far_center",label:"Long Svc Far × Center",court:[C.cx,C.longSvcFar],g:"long_svc_far"},
+  {id:"long_far_singles_l",label:"Long Svc Far × Left Sgl",court:[C.sOff,C.longSvcFar],g:"long_svc_far"},
+  {id:"long_far_singles_r",label:"Long Svc Far × Right Sgl",court:[C.widthD-C.sOff,C.longSvcFar],g:"long_svc_far"},
+  {id:"near_singles_l",label:"Near Baseline × Left Sgl",court:[C.sOff,0],g:"singles"},
+  {id:"near_singles_r",label:"Near Baseline × Right Sgl",court:[C.widthD-C.sOff,0],g:"singles"},
+  {id:"far_singles_l",label:"Far Baseline × Left Sgl",court:[C.sOff,C.length],g:"singles"},
+  {id:"far_singles_r",label:"Far Baseline × Right Sgl",court:[C.widthD-C.sOff,C.length],g:"singles"},
+];
+
+const GROUP_ORDER=["corners","net_poles","long_svc_near","short_svc_near","short_svc_far","long_svc_far","singles"];
+const GC={corners:"#FF3366",net_poles:"#FFCC00",long_svc_near:"#FF8833",short_svc_near:"#33CCFF",short_svc_far:"#33FF99",long_svc_far:"#FF8833",singles:"#CC66FF"};
+const GL={corners:"Baselines & Corners",net_poles:"Net Poles (Physical)",long_svc_near:"Long Service (Near)",short_svc_near:"Short Service (Near)",short_svc_far:"Short Service (Far)",long_svc_far:"Long Service (Far)",singles:"Singles Sidelines"};
+
+const courtMap={};ALL_POINTS.forEach(p=>{courtMap[p.id]=p.court});
+const IMG_LINES=[["near_left","near_right"],["far_left","far_right"],["near_left","far_left"],["near_right","far_right"],["net_pole_left","net_pole_right"],["short_near_left","short_near_right"],["short_far_left","short_far_right"],["long_near_left","long_near_right"],["long_far_left","long_far_right"],["near_center","short_near_center"],["short_far_center","far_center"]];
+
+const COURT_LINES=[
+  [[0,0],[C.widthD,0]],[[C.widthD,0],[C.widthD,C.length]],[[C.widthD,C.length],[0,C.length]],[[0,C.length],[0,0]],
+  [[C.sOff,0],[C.sOff,C.length]],[[C.widthD-C.sOff,0],[C.widthD-C.sOff,C.length]],
+  [[0,C.longSvcNear],[C.widthD,C.longSvcNear]],[[0,C.longSvcFar],[C.widthD,C.longSvcFar]],
+  [[0,C.shortSvcNear],[C.widthD,C.shortSvcNear]],[[0,C.shortSvcFar],[C.widthD,C.shortSvcFar]],
+  [[C.cx,0],[C.cx,C.shortSvcNear]],[[C.cx,C.shortSvcFar],[C.cx,C.length]],
+];
+
+// ━━ HOMOGRAPHY MATH — EXACT COPY from court_annotator_dataset_v6.html ━━
+function computeHomography(srcPts,dstPts){
+  const n=srcPts.length;if(n<4)return null;
+  const A=[];
+  for(let i=0;i<n;i++){
+    const[x,y]=srcPts[i],[u,v]=dstPts[i];
+    A.push([-x,-y,-1,0,0,0,x*u,y*u,u]);
+    A.push([0,0,0,-x,-y,-1,x*v,y*v,v]);
+  }
+  const ATA=Array(9).fill(null).map(()=>Array(9).fill(0));
+  for(let i=0;i<A.length;i++)for(let j=0;j<9;j++)for(let k=0;k<9;k++)ATA[j][k]+=A[i][j]*A[i][k];
+  const inv=invertMatrix9(ATA);if(!inv)return null;
+  let v2=[1,0,0,0,1,0,0,0,1];
+  for(let it=0;it<100;it++){
+    const nv=matVecMul9(inv,v2);
+    const nm=Math.sqrt(nv.reduce((s,x)=>s+x*x,0));
+    if(nm<1e-15)return null;
+    v2=nv.map(x=>x/nm);
+  }
+  return v2;
+}
+function invertMatrix9(m){
+  const n=9;
+  const aug=m.map((row,i)=>{const r=[...row];for(let j=0;j<n;j++)r.push(i===j?1:0);return r});
+  for(let col=0;col<n;col++){
+    let mx=Math.abs(aug[col][col]),mr=col;
+    for(let row=col+1;row<n;row++)if(Math.abs(aug[row][col])>mx){mx=Math.abs(aug[row][col]);mr=row}
+    if(mx<1e-12)return null;
+    [aug[col],aug[mr]]=[aug[mr],aug[col]];
+    const pv=aug[col][col];for(let j=0;j<2*n;j++)aug[col][j]/=pv;
+    for(let row=0;row<n;row++){if(row===col)continue;const f=aug[row][col];for(let j=0;j<2*n;j++)aug[row][j]-=f*aug[col][j]}
+  }
+  return aug.map(row=>row.slice(n));
+}
+function matVecMul9(m,v){return m.map(row=>row.reduce((s,val,j)=>s+val*v[j],0))}
+function projectCourtToPixel(H,courtPt){
+  const mm=[[H[0],H[1],H[2]],[H[3],H[4],H[5]],[H[6],H[7],H[8]]];
+  const det=mm[0][0]*(mm[1][1]*mm[2][2]-mm[1][2]*mm[2][1])-mm[0][1]*(mm[1][0]*mm[2][2]-mm[1][2]*mm[2][0])+mm[0][2]*(mm[1][0]*mm[2][1]-mm[1][1]*mm[2][0]);
+  if(Math.abs(det)<1e-12)return null;
+  const iv=[
+    [(mm[1][1]*mm[2][2]-mm[1][2]*mm[2][1])/det,(mm[0][2]*mm[2][1]-mm[0][1]*mm[2][2])/det,(mm[0][1]*mm[1][2]-mm[0][2]*mm[1][1])/det],
+    [(mm[1][2]*mm[2][0]-mm[1][0]*mm[2][2])/det,(mm[0][0]*mm[2][2]-mm[0][2]*mm[2][0])/det,(mm[0][2]*mm[1][0]-mm[0][0]*mm[1][2])/det],
+    [(mm[1][0]*mm[2][1]-mm[1][1]*mm[2][0])/det,(mm[0][1]*mm[2][0]-mm[0][0]*mm[2][1])/det,(mm[0][0]*mm[1][1]-mm[0][1]*mm[1][0])/det]
+  ];
+  const[cx,cy]=courtPt;
+  const w=iv[2][0]*cx+iv[2][1]*cy+iv[2][2];
+  if(Math.abs(w)<1e-12)return null;
+  return[(iv[0][0]*cx+iv[0][1]*cy+iv[0][2])/w,(iv[1][0]*cx+iv[1][1]*cy+iv[1][2])/w];
+}
+function computeHomographyBbox(pts,imgW,imgH){
+  const srcPts=[],dstPts=[];
+  for(const[id,px]of Object.entries(pts)){if(courtMap[id]){srcPts.push(px);dstPts.push(courtMap[id])}}
+  if(srcPts.length<4)return null;
+  const H=computeHomography(srcPts,dstPts);if(!H)return null;
+  const corners=[[0,0],[C.widthD,0],[C.widthD,C.length],[0,C.length]];
+  const proj=[];
+  for(const cn of corners){const px=projectCourtToPixel(H,cn);if(!px)return null;proj.push(px)}
+  const allX=proj.map(p=>p[0]),allY=proj.map(p=>p[1]);
+  const x1=Math.max(0,Math.min(...allX)),y1=Math.max(0,Math.min(...allY));
+  const x2=Math.min(imgW,Math.max(...allX)),y2=Math.min(imgH,Math.max(...allY));
+  const mg=Math.max(x2-x1,y2-y1)*0.02;
+  const bx1=Math.max(0,x1-mg),by1=Math.max(0,y1-mg),bx2=Math.min(imgW,x2+mg),by2=Math.min(imgH,y2+mg);
+  return{cx:((bx1+bx2)/2)/imgW,cy:((by1+by2)/2)/imgH,w:(bx2-bx1)/imgW,h:(by2-by1)/imgH,corners:proj,clipped:[bx1,by1,bx2,by2]};
+}
+
+const STEPS=["Upload","Court Detection","Players","Processing","Results"];
+const PHASES=[
+  {id:"player_tracking",num:1,label:"Player Tracking",icon:"👤",desc:"RT-DETR + BoT-SORT"},
+  {id:"rally_segmentation",num:2,label:"Rally Segmentation",icon:"📊",desc:"State machine + TrackNetV3"},
+  {id:"shot_analysis",num:3,label:"Shot Detection",icon:"🎯",desc:"Per-shot contact detection"},
+  {id:"vjepa2_classification",num:4,label:"V-JEPA 2",icon:"🧠",desc:"3-view classification"},
+  {id:"tactical_fusion",num:5,label:"Fusion + Annotated Video",icon:"⚡",desc:"Rule + AI fusion"},
+];
+
+// ━━ STYLES ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+const S={
+  header:{display:"flex",alignItems:"center",justifyContent:"space-between",padding:"16px 32px",borderBottom:"1px solid rgba(0,229,255,0.08)",background:"rgba(10,14,26,0.95)"},
+  logo:{display:"flex",alignItems:"center",gap:10},
+  logoMark:{width:32,height:32,borderRadius:8,background:"linear-gradient(135deg,#00E5FF,#7B61FF)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:16,fontWeight:800,color:"#0A0E1A"},
+  logoText:{fontSize:20,fontWeight:700,background:"linear-gradient(135deg,#00E5FF,#E2E8F0)",WebkitBackgroundClip:"text",WebkitTextFillColor:"transparent"},
+  main:{maxWidth:1280,margin:"0 auto",padding:"32px 24px"},
+  card:{background:"rgba(30,41,59,0.4)",border:"1px solid rgba(0,229,255,0.15)",borderRadius:16,padding:32,marginBottom:20,boxShadow:"0 0 40px rgba(0,229,255,0.05)"},
+  btn:{background:"linear-gradient(135deg,#00E5FF,#00B8D4)",color:"#0A0E1A",border:"none",borderRadius:10,padding:"12px 28px",fontSize:14,fontWeight:600,cursor:"pointer",fontFamily:"inherit"},
+  btnDanger:{background:"rgba(255,64,129,0.15)",color:"#FF4081",border:"1px solid rgba(255,64,129,0.3)",borderRadius:10,padding:"10px 20px",fontSize:13,cursor:"pointer",fontFamily:"inherit"},
+  btnSec:{background:"transparent",color:"#94A3B8",border:"1px solid rgba(100,116,139,0.3)",borderRadius:10,padding:"10px 20px",fontSize:13,cursor:"pointer",fontFamily:"inherit"},
+  input:{background:"rgba(15,23,42,0.8)",border:"1px solid rgba(100,116,139,0.3)",borderRadius:8,padding:"10px 14px",color:"#E2E8F0",fontSize:14,outline:"none",width:"100%",fontFamily:"inherit"},
+  tag:(c)=>({display:"inline-flex",alignItems:"center",gap:4,background:c+"15",color:c,border:"1px solid "+c+"30",borderRadius:6,padding:"4px 10px",fontSize:11,fontWeight:600}),
+  err:{background:"rgba(255,64,129,0.1)",border:"1px solid rgba(255,64,129,0.3)",borderRadius:10,padding:"16px",marginBottom:16,fontSize:13,color:"#FF4081",fontFamily:"'JetBrains Mono',monospace",whiteSpace:"pre-wrap",wordBreak:"break-all"},
+  title:{fontSize:24,fontWeight:700,marginBottom:8},
+  desc:{fontSize:14,color:"#64748B",lineHeight:1.6,marginBottom:24},
+  mono:{fontFamily:"'JetBrains Mono',monospace"},
+};
+
+// ━━ HELPERS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+function extractFirstFrame(file){
+  return new Promise(r=>{
+    const v=document.createElement("video");v.preload="auto";v.muted=true;v.playsInline=true;
+    const u=URL.createObjectURL(file);v.src=u;
+    v.addEventListener("loadeddata",()=>{v.currentTime=0.5});
+    v.addEventListener("seeked",()=>{const c=document.createElement("canvas");c.width=v.videoWidth;c.height=v.videoHeight;c.getContext("2d").drawImage(v,0,0);URL.revokeObjectURL(u);r(c.toDataURL("image/jpeg",0.92))},{once:true});
+    v.addEventListener("error",()=>{URL.revokeObjectURL(u);r(null)});
+  });
+}
+
+// ━━ CONNECTION BADGE ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+function ConnectionBadge(){
+  const[st,setSt]=useState("checking");const[gpu,setGpu]=useState(null);const[ip,setIp]=useState(API_IP);const[editing,setEditing]=useState(false);
+  const check=useCallback(async()=>{setSt("checking");try{const r=await fetch(API+"/api/health",{signal:AbortSignal.timeout(5000)});const d=await r.json();setSt("connected");setGpu(d.gpu)}catch{setSt("disconnected");setGpu(null)}},[]);
+  useEffect(()=>{check();const i=setInterval(check,30000);return()=>clearInterval(i)},[]);
+  const applyIp=(newIp)=>{const trimmed=newIp.trim();if(!trimmed)return;API_IP=trimmed;API=getAPI();localStorage.setItem("prolens_ip",trimmed);setIp(trimmed);setEditing(false);check()};
+  const c={checking:"#FFD600",connected:"#00E676",disconnected:"#FF4081"};
+  const l={checking:"Connecting...",connected:"Connected",disconnected:"Unreachable"};
+  return <div style={{display:"flex",alignItems:"center",gap:10}}>
+    {gpu&&<span style={{fontSize:11,color:"#475569",...S.mono}}>{gpu.name} · {gpu.mem_used}/{gpu.mem_total}</span>}
+    <div style={{display:"flex",alignItems:"center",gap:0,background:"rgba(15,23,42,0.8)",border:"1px solid rgba(100,116,139,0.2)",borderRadius:8,padding:"0 2px",height:32}}>
+      {editing
+        ?<input autoFocus value={ip} onChange={e=>setIp(e.target.value)}
+          onKeyDown={e=>{if(e.key==="Enter")applyIp(ip);if(e.key==="Escape"){setIp(API_IP);setEditing(false)}}}
+          onBlur={()=>applyIp(ip)}
+          style={{background:"transparent",border:"none",outline:"none",color:"#E2E8F0",fontSize:12,width:130,padding:"0 8px",...S.mono}}/>
+        :<div onClick={()=>setEditing(true)} style={{cursor:"pointer",padding:"0 8px",fontSize:12,color:"#94A3B8",...S.mono}} title="Click to change IP">{ip}</div>}
+      <span style={{fontSize:10,color:"#475569",paddingRight:6,...S.mono}}>:8000</span>
+    </div>
+    <div style={S.tag(c[st])}><div style={{width:6,height:6,borderRadius:"50%",background:c[st],boxShadow:st==="connected"?"0 0 6px "+c[st]:"none"}}/>{l[st]}</div>
+  </div>;
+}
+
+function Stepper({step}){
+  return <div style={{display:"flex",gap:4,marginBottom:40,padding:"0 20px"}}>
+    {STEPS.map((label,i)=><div key={label} style={{display:"flex",flex:1,alignItems:"center"}}>
+      <div style={{flex:0,display:"flex",flexDirection:"column",alignItems:"center",gap:6,opacity:i<step?0.7:i===step?1:0.3}}>
+        <div style={{width:10,height:10,borderRadius:"50%",background:i<step?"#00E676":i===step?"#00E5FF":"#1E293B",boxShadow:i===step?"0 0 12px #00E5FF":"none"}}/>
+        <div style={{fontSize:11,fontWeight:500,letterSpacing:"0.05em",textTransform:"uppercase",color:"#94A3B8"}}>{label}</div>
+      </div>
+      {i<STEPS.length-1&&<div style={{flex:1,height:2,marginTop:-20,background:i<step?"#00E676":"#1E293B"}}/>}
+    </div>)}
+  </div>;
+}
+
+// ━━ STEP 1: UPLOAD ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+function UploadStep({onDone}){
+  const[dragging,setDragging]=useState(false);const[uploading,setUploading]=useState(false);const[progress,setProgress]=useState(0);const[error,setError]=useState(null);const ref=useRef(null);
+  const handleFile=async(file)=>{if(!file)return;const ext=file.name.split('.').pop().toLowerCase();if(!["mp4","mov","avi","mkv","webm"].includes(ext)){setError("Unsupported format");return;}setUploading(true);setError(null);setProgress(10);
+    try{const fp=extractFirstFrame(file);const form=new FormData();form.append("file",file);setProgress(20);const res=await fetch(API+"/api/upload/video",{method:"POST",body:form});setProgress(80);if(!res.ok)throw new Error("Upload failed ("+res.status+"): "+await res.text());const data=await res.json();const thumb=await fp;setProgress(100);onDone({...data,thumbnailUrl:thumb})}catch(e){setError(e.message);setUploading(false)}};
+  if(uploading&&!error)return <div style={S.card}><div style={{textAlign:"center"}}><div style={{fontSize:48,marginBottom:16}}>🏸</div><div style={S.title}>Uploading to EC2...</div><div style={{fontSize:13,color:"#64748B"}}>{API}</div><div style={{marginTop:24,background:"#0F172A",borderRadius:8,height:6,overflow:"hidden"}}><div style={{width:progress+"%",height:"100%",background:"linear-gradient(90deg,#00E5FF,#7B61FF)",borderRadius:8,transition:"width 0.3s"}}/></div></div></div>;
+  return <div style={S.card}><div style={S.title}>Upload Match Video</div><div style={S.desc}>Uploads to EC2 at {API}. Court detection runs on the L40S GPU.</div>
+    {error&&<div style={S.err}>{error}</div>}
+    <div style={{border:"2px dashed "+(dragging?"#00E5FF":"rgba(100,116,139,0.3)"),borderRadius:16,padding:"64px 32px",textAlign:"center",cursor:"pointer",background:dragging?"rgba(0,229,255,0.03)":"transparent"}} onDragOver={e=>{e.preventDefault();setDragging(true)}} onDragLeave={()=>setDragging(false)} onDrop={e=>{e.preventDefault();setDragging(false);handleFile(e.dataTransfer.files[0])}} onClick={()=>ref.current?.click()}>
+      <input ref={ref} type="file" accept="video/*" style={{display:"none"}} onChange={e=>handleFile(e.target.files[0])}/>
+      <div style={{fontSize:56,marginBottom:16,opacity:0.6}}>📹</div>
+      <div style={{fontSize:16,fontWeight:600}}>{dragging?"Drop it here!":"Drop your match video here"}</div>
+      <div style={{fontSize:13,color:"#64748B",marginTop:8}}>or click to browse</div>
+    </div></div>;
+}
+
+// ━━ AUTO OVERLAY — v6 style rendering for auto-detected keypoints ━━━━
+// A keypoint is valid only if confidence meets threshold AND coords are not (0,0)
+const isValidKp=(kp,minConf=0.3)=>kp.confidence>minConf&&(kp.x!==0||kp.y!==0);
+
+function AutoOverlay({frameUrl,dims,autoKps,autoRaw}){
+  const imgRef=useRef(null);const svgRef=useRef(null);const dotsRef=useRef(null);
+  const[imgLoaded,setImgLoaded]=useState(0);
+
+  // Force re-render after image loads to get correct getBoundingClientRect
+  const onImgLoad=useCallback(()=>{setImgLoaded(n=>n+1)},[]);
+
+  useEffect(()=>{
+    const el=imgRef.current,ov=svgRef.current,dots=dotsRef.current;
+    if(!el||!ov||!dots||!dims)return;
+    const r=el.getBoundingClientRect();
+    if(r.width===0)return;
+    const dp=(px,py)=>({x:px*r.width/dims.w,y:py*r.height/dims.h});
+
+    // Build label→point map from auto-detected keypoints
+    const kpMap={};
+    autoKps.forEach(kp=>{if(isValidKp(kp)&&kp.label)kpMap[kp.label]=[kp.x,kp.y]});
+
+    let s='';
+
+    // ── Yellow trapezoid: use BACKEND's homography (mirror-completed + RANSAC) ──
+    if(autoRaw?.homography){
+      // Backend sends H_pixel_to_court as 3x3 nested array — flatten to 9-element for projectCourtToPixel
+      const Hraw=autoRaw.homography;
+      const H=[Hraw[0][0],Hraw[0][1],Hraw[0][2],Hraw[1][0],Hraw[1][1],Hraw[1][2],Hraw[2][0],Hraw[2][1],Hraw[2][2]];
+      const corners=[[0,0],[C.widthD,0],[C.widthD,C.length],[0,C.length]];
+      const proj=[];let ok=true;
+      for(const cn of corners){const px=projectCourtToPixel(H,cn);if(!px){ok=false;break}proj.push(px)}
+      if(ok){
+        const pathPts=proj.map(([px,py])=>{const d=dp(px,py);return`${d.x},${d.y}`});
+        s+=`<polygon points="${pathPts.join(' ')}" fill="none" stroke="#ffcc0088" stroke-width="2.5" stroke-dasharray="8,4"/>`;
+        // Also project all court lines for full overlay
+        COURT_LINES.forEach(([a,b])=>{
+          const pa=projectCourtToPixel(H,a),pb=projectCourtToPixel(H,b);
+          if(pa&&pb){const d1=dp(pa[0],pa[1]),d2=dp(pb[0],pb[1]);
+            s+=`<line x1="${d1.x}" y1="${d1.y}" x2="${d2.x}" y2="${d2.y}" stroke="#ffffff22" stroke-width="1.2"/>`}
+        });
+        // Net line
+        const nL=projectCourtToPixel(H,[0,C.net]),nR=projectCourtToPixel(H,[C.widthD,C.net]);
+        if(nL&&nR){const d1=dp(nL[0],nL[1]),d2=dp(nR[0],nR[1]);
+          s+=`<line x1="${d1.x}" y1="${d1.y}" x2="${d2.x}" y2="${d2.y}" stroke="#FFCC00AA" stroke-width="3" stroke-dasharray="8,5"/>`}
+      }
+    }
+
+    // ── Connection lines between known keypoint pairs ──
+    IMG_LINES.forEach(([a,b])=>{
+      if(!kpMap[a]||!kpMap[b])return;
+      const p1=dp(kpMap[a][0],kpMap[a][1]),p2=dp(kpMap[b][0],kpMap[b][1]);
+      // Color by group of first point
+      const kpDef=ALL_POINTS.find(p=>p.id===a);
+      const col=GC[kpDef?.g]||"#58a6ff";
+      s+=`<line x1="${p1.x}" y1="${p1.y}" x2="${p2.x}" y2="${p2.y}" stroke="${col}66" stroke-width="2" stroke-dasharray="5,4"/>`;
+    });
+
+    // ── Bounding box from API ──
+    if(autoRaw?.bbox){
+      const[bx1,by1,bx2,by2]=autoRaw.bbox;
+      const tl=dp(bx1,by1),br=dp(bx2,by2);
+      s+=`<rect x="${tl.x}" y="${tl.y}" width="${br.x-tl.x}" height="${br.y-tl.y}" fill="none" stroke="#7B61FF55" stroke-width="1.5" stroke-dasharray="6,4"/>`;
+      s+=`<text x="${tl.x+4}" y="${tl.y+12}" fill="#7B61FF99" font-size="9" font-family="monospace">YOLO bbox</text>`;
+    }
+
+    ov.innerHTML=s;
+
+    // ── Dots (v6 style) — colored by group ──
+    let dh='';
+    autoKps.forEach((kp,i)=>{
+      if(!isValidKp(kp))return;
+      const d=dp(kp.x,kp.y);
+      const kpDef=ALL_POINTS.find(p=>p.id===kp.label);
+      const col=kpDef?GC[kpDef.g]:"#00E5FF";
+      const isNP=kpDef?.g==="net_poles";
+      dh+=`<div style="position:absolute;left:${d.x-7}px;top:${d.y-7}px;pointer-events:none">
+        <div style="width:14px;height:14px;border-radius:${isNP?'2px':'50%'};border:2px solid ${col};background:${col}44;box-shadow:0 0 6px ${col}66"></div>
+        <div style="position:absolute;left:18px;top:-3px;background:#0d1117dd;padding:1px 6px;border-radius:3px;font-size:10px;color:${col};white-space:nowrap;border:1px solid ${col}33">${kp.label} <span style="color:#475569">${(kp.confidence*100).toFixed(0)}%</span></div>
+      </div>`;
+    });
+    dots.innerHTML=dh;
+  },[autoKps,dims,autoRaw,imgLoaded]);
+
+  return <div style={{position:"relative",borderRadius:12,overflow:"hidden",border:"1px solid rgba(100,116,139,0.2)"}}>
+    {frameUrl&&<img ref={imgRef} src={frameUrl} onLoad={onImgLoad} style={{display:"block",width:"100%"}} draggable="false"/>}
+    <svg ref={svgRef} style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",pointerEvents:"none"}}/>
+    <div ref={dotsRef} style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",pointerEvents:"none"}}/>
+    <div style={{position:"absolute",top:12,left:12,display:"flex",gap:8}}>
+      <div style={S.tag("#7B61FF")}>{autoKps.filter(k=>isValidKp(k)).length} keypoints</div>
+    </div>
+  </div>;
+}
+
+// ━━ STEP 2: COURT DETECTION ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+function CourtStep({jobData,onDone}){
+  const[tab,setTab]=useState("auto");
+  const[autoKps,setAutoKps]=useState([]);
+  const[autoErr,setAutoErr]=useState(null);
+  const[autoReproErr,setAutoReproErr]=useState(null);
+  const[autoRaw,setAutoRaw]=useState(null);
+  const[detecting,setDetecting]=useState(true);
+  const[manualPts,setManualPts]=useState({});
+  const[activePt,setActivePt]=useState(null);
+  const[hoverPos,setHoverPos]=useState(null);
+  const[frameUrl,setFrameUrl]=useState(null);
+  const[dims,setDims]=useState(null);
+
+  // Refs for v6-style overlay rendering
+  const imgRef=useRef(null);
+  const svgRef=useRef(null);
+  const dotsRef=useRef(null);
+
+  // Load frame
+  useEffect(()=>{
+    if(jobData.thumbnailUrl){
+      const img=new Image();
+      img.onload=()=>{setDims({w:img.naturalWidth,h:img.naturalHeight});setFrameUrl(jobData.thumbnailUrl)};
+      img.src=jobData.thumbnailUrl;
+    } else {
+      const url=API+"/api/upload/"+jobData.job_id+"/thumbnail";
+      const img=new Image();img.crossOrigin="anonymous";
+      img.onload=()=>{setDims({w:img.naturalWidth,h:img.naturalHeight});setFrameUrl(url)};
+      img.onerror=()=>{setDims({w:jobData.video_meta?.width||1920,h:jobData.video_meta?.height||1080})};
+      img.src=url;
+    }
+  },[jobData]);
+
+  const detectRan=useRef(false);
+
+  // Auto-detect (runs once after dims are available)
+  useEffect(()=>{
+    if(!dims||detectRan.current)return;
+    detectRan.current=true;
+    (async()=>{setDetecting(true);setAutoErr(null);
+      try{
+        const res=await fetch(API+"/api/court/"+jobData.job_id+"/detect",{method:"POST"});
+        if(!res.ok)throw new Error(await res.text());
+        const data=await res.json();
+        setAutoRaw(data);setAutoKps(data.keypoints||[]);setAutoReproErr(data.reprojection_error_m);
+        // Swap to median frame (clean, players removed) — this is what YOLO actually ran on
+        const medUrl=API+"/api/court/"+jobData.job_id+"/median_frame";
+        const medImg=new Image();medImg.crossOrigin="anonymous";
+        medImg.onload=()=>{setFrameUrl(medUrl)};
+        medImg.onerror=()=>{};// keep existing thumbnail if median not available
+        medImg.src=medUrl;
+      }catch(e){setAutoErr(e.message)}
+      setDetecting(false)})();
+  },[jobData,dims]);
+
+  // ━━ v6-style drawOverlays for MANUAL tab ━━
+  useEffect(()=>{
+    if(tab!=="manual")return;
+    const el=imgRef.current,ov=svgRef.current,dots=dotsRef.current;
+    if(!el||!ov||!dots||!dims)return;
+    const r=el.getBoundingClientRect();
+    if(r.width===0){requestAnimationFrame(()=>{/* retry */});return}
+    const dp=(px,py)=>({x:px*r.width/dims.w,y:py*r.height/dims.h});
+    const pts=manualPts;
+    const np=Object.keys(pts).length;
+
+    // ── SVG overlay ──
+    let s='';
+    // Yellow trapezoid + projected court lines when 4+ points
+    if(np>=4){
+      const bbox=computeHomographyBbox(pts,dims.w,dims.h);
+      if(bbox&&bbox.corners){
+        // Yellow dashed trapezoid
+        const pathPts=bbox.corners.map(([px,py])=>{const d=dp(px,py);return`${d.x},${d.y}`});
+        s+=`<polygon points="${pathPts.join(' ')}" fill="none" stroke="#ffcc0088" stroke-width="2.5" stroke-dasharray="8,4"/>`;
+        // Cyan YOLO bbox
+        const[bx1,by1,bx2,by2]=bbox.clipped;
+        const tl=dp(bx1,by1),br=dp(bx2,by2);
+        s+=`<rect x="${tl.x}" y="${tl.y}" width="${br.x-tl.x}" height="${br.y-tl.y}" fill="none" stroke="#00FFFF55" stroke-width="1.5" stroke-dasharray="6,4"/>`;
+      }
+    }
+    // Connection lines between placed points
+    IMG_LINES.forEach(([a,b])=>{
+      if(!pts[a]||!pts[b])return;
+      const p1=dp(pts[a][0],pts[a][1]),p2=dp(pts[b][0],pts[b][1]);
+      s+=`<line x1="${p1.x}" y1="${p1.y}" x2="${p2.x}" y2="${p2.y}" stroke="#58a6ff33" stroke-width="1.5" stroke-dasharray="5,4"/>`;
+    });
+    // Crosshair when placing
+    if(activePt&&hoverPos){
+      const d=dp(hoverPos.x,hoverPos.y);
+      const kp=ALL_POINTS.find(p=>p.id===activePt);const col=GC[kp?.g]||"#fff";
+      s+=`<line x1="0" y1="${d.y}" x2="100%" y2="${d.y}" stroke="${col}33" stroke-width="1"/>`;
+      s+=`<line x1="${d.x}" y1="0" x2="${d.x}" y2="100%" stroke="${col}33" stroke-width="1"/>`;
+    }
+    ov.innerHTML=s;
+
+    // ── Dots (absolute-positioned divs, exactly like v6) ──
+    let dh='';
+    Object.entries(pts).forEach(([id,[px,py]])=>{
+      const kp=ALL_POINTS.find(p=>p.id===id);if(!kp)return;
+      const d=dp(px,py),col=GC[kp.g],isNP=kp.g==="net_poles";
+      dh+=`<div style="position:absolute;left:${d.x-7}px;top:${d.y-7}px;pointer-events:none">
+        <div style="width:14px;height:14px;border-radius:${isNP?'2px':'50%'};border:2px solid ${col};background:${col}44;box-shadow:0 0 6px ${col}66"></div>
+        <div style="position:absolute;left:18px;top:-3px;background:#0d1117dd;padding:1px 6px;border-radius:3px;font-size:10px;color:${col};white-space:nowrap;border:1px solid ${col}33">${kp.label}</div>
+      </div>`;
+    });
+    dots.innerHTML=dh;
+  },[tab,manualPts,activePt,hoverPos,dims]);
+
+  // Click handler (v6 style)
+  const handleImgClick=useCallback((e)=>{
+    if(!activePt||!dims)return;
+    const el=imgRef.current;if(!el)return;
+    const r=el.getBoundingClientRect();
+    const px=Math.round((e.clientX-r.left)*dims.w/r.width);
+    const py=Math.round((e.clientY-r.top)*dims.h/r.height);
+    setManualPts(prev=>({...prev,[activePt]:[px,py]}));
+    // Auto-advance
+    const kp=ALL_POINTS.find(p=>p.id===activePt);
+    const sameGroup=ALL_POINTS.filter(p=>p.g===kp?.g);
+    const next=sameGroup.find(p=>!manualPts[p.id]&&p.id!==activePt);
+    setActivePt(next?next.id:null);
+  },[activePt,dims,manualPts]);
+
+  const handleImgMove=useCallback((e)=>{
+    if(!dims)return;
+    const el=imgRef.current;if(!el)return;
+    const r=el.getBoundingClientRect();
+    setHoverPos({x:Math.round((e.clientX-r.left)*dims.w/r.width),y:Math.round((e.clientY-r.top)*dims.h/r.height)});
+  },[dims]);
+
+  const removePt=(id)=>{setManualPts(prev=>{const n={...prev};delete n[id];return n})};
+  const numManual=Object.keys(manualPts).length;
+
+  // Keyboard
+  useEffect(()=>{
+    const h=(e)=>{if(e.key==="Escape"){setActivePt(null)}};
+    document.addEventListener("keydown",h);return()=>document.removeEventListener("keydown",h);
+  },[]);
+
+  // SVG Court Diagram — v6 EXACT port
+  const SVG_W=360,SVG_H=620,PX=65,PY=35,DW=SVG_W-PX*2,DH=SVG_H-PY*2;
+  const c2s=(cx,cy)=>[PX+(cx/C.widthD)*DW,PY+((C.length-cy)/C.length)*DH];
+  const getOff=(kp)=>{
+    let anchor="start",dx=7,dy=-4;
+    if(kp.court[0]===0){anchor="end";dx=-7}
+    if(kp.court[0]===C.widthD){anchor="start";dx=7}
+    if(kp.court[0]===C.cx&&kp.court[1]<C.net){dx=7}
+    if(kp.court[0]===C.cx&&kp.court[1]>=C.net){dx=7}
+    if(kp.court[0]===C.sOff){dx=7;anchor="start"}
+    if(kp.court[0]===C.widthD-C.sOff){dx=-7;anchor="end"}
+    if(kp.court[1]===0)dy=12;
+    if(kp.court[1]===C.length)dy=-4;
+    return{anchor,dx,dy};
+  };
+  const diagramLines=[
+    {p:[[0,0],[C.widthD,0]],s:"dbl"},{p:[[C.widthD,0],[C.widthD,C.length]],s:"dbl"},
+    {p:[[C.widthD,C.length],[0,C.length]],s:"dbl"},{p:[[0,C.length],[0,0]],s:"dbl"},
+    {p:[[C.sOff,0],[C.sOff,C.length]],s:"sgl"},{p:[[C.widthD-C.sOff,0],[C.widthD-C.sOff,C.length]],s:"sgl"},
+    {p:[[0,C.longSvcNear],[C.widthD,C.longSvcNear]],s:"long"},{p:[[0,C.longSvcFar],[C.widthD,C.longSvcFar]],s:"long"},
+    {p:[[0,C.shortSvcNear],[C.widthD,C.shortSvcNear]],s:"short_n"},{p:[[0,C.shortSvcFar],[C.widthD,C.shortSvcFar]],s:"short_f"},
+    {p:[[C.cx,0],[C.cx,C.shortSvcNear]],s:"center"},{p:[[C.cx,C.shortSvcFar],[C.cx,C.length]],s:"center"},
+  ];
+  const lineStyle=(s)=>{
+    if(s==="dbl")return{stroke:"#ffffff55",strokeWidth:1.2};
+    if(s==="sgl")return{stroke:"#CC66FF33",strokeWidth:0.8,strokeDasharray:"3,3"};
+    if(s==="long")return{stroke:"#FF883355",strokeWidth:1};
+    if(s==="short_n")return{stroke:"#33CCFF55",strokeWidth:1.2};
+    if(s==="short_f")return{stroke:"#33FF9955",strokeWidth:1.2};
+    if(s==="center")return{stroke:"#ffffff44",strokeWidth:0.8};
+    return{stroke:"#ffffff33",strokeWidth:0.8};
+  };
+  const zoneLabels=[[C.cx,(C.longSvcNear+C.shortSvcNear)/2,"REAR COURT"],[C.cx*0.5,(C.shortSvcNear+C.net)/2,"FRONT SVC"],[C.cx*1.5,(C.shortSvcNear+C.net)/2,"FRONT SVC"],[C.cx*0.5,(C.net+C.shortSvcFar)/2,"FRONT SVC"],[C.cx*1.5,(C.net+C.shortSvcFar)/2,"FRONT SVC"],[C.cx,(C.shortSvcFar+C.longSvcFar)/2,"REAR COURT"]];
+  const sideLabels=[[0,"Near Baseline","#FF3366"],[C.longSvcNear,"Long Svc","#FF8833"],[C.shortSvcNear,"Short Svc","#33CCFF"],[C.net,"NET","#FFCC00"],[C.shortSvcFar,"Short Svc","#33FF99"],[C.longSvcFar,"Long Svc","#FF8833"],[C.length,"Far Baseline","#FF3366"]];
+
+  const CourtDiagram=useMemo(()=>{
+    const[sbn1,sbn2]=c2s(0,C.shortSvcNear);const[sbn3,sbn4]=c2s(C.widthD,C.net);
+    const[sbf1,sbf2]=c2s(0,C.net);const[sbf3,sbf4]=c2s(C.widthD,C.shortSvcFar);
+    const[nx1,ny1]=c2s(0,C.net);const[nx2,ny2]=c2s(C.widthD,C.net);
+    return <svg viewBox={`0 0 ${SVG_W} ${SVG_H}`} style={{width:"100%",background:"#0f1318",borderRadius:6,border:"1px solid #21262d"}}>
+      {/* Court surface */}
+      <rect x={PX} y={PY} width={DW} height={DH} fill="#1a3a2a" rx="2"/>
+      {/* Service box shading */}
+      <rect x={sbn1} y={sbn4} width={sbn3-sbn1} height={sbn2-sbn4} fill="#33CCFF06"/>
+      <rect x={sbf1} y={sbf2} width={sbf3-sbf1} height={sbf4-sbf2} fill="#33FF9906"/>
+      {/* Painted lines with proper colors */}
+      {diagramLines.map((l,i)=>{const[x1,y1]=c2s(l.p[0][0],l.p[0][1]);const[x2,y2]=c2s(l.p[1][0],l.p[1][1]);return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} {...lineStyle(l.s)}/>})}
+      {/* Net */}
+      <line x1={nx1} y1={ny1} x2={nx2} y2={ny2} stroke="#FFCC0066" strokeWidth="2.5" strokeDasharray="6,4"/>
+      {/* Net poles (rectangles, not circles) */}
+      {[0,C.widthD].map((x,i)=>{const[sx,sy]=c2s(x,C.net);return <rect key={i} x={sx-3} y={sy-6} width="6" height="12" fill="#FFCC0044" stroke="#FFCC00" strokeWidth="1" rx="1"/>})}
+      {/* Zone labels */}
+      {zoneLabels.map(([cx,cy,lb],i)=>{const[sx,sy]=c2s(cx,cy);return <text key={i} x={sx} y={sy+3} fill="#ffffff12" fontSize="9" textAnchor="middle" fontWeight="bold">{lb}</text>})}
+      {/* Side labels */}
+      {sideLabels.map(([y,lb,col],i)=>{const[,sy]=c2s(0,y);return <text key={i} x={PX-5} y={sy+3} fill={col+"77"} fontSize="7" textAnchor="end">{lb}</text>})}
+      {/* FAR / NEAR */}
+      <text x={SVG_W/2} y={16} fill="#8b949e" fontSize="10" textAnchor="middle" fontWeight="bold">FAR SIDE</text>
+      <text x={SVG_W/2} y={SVG_H-6} fill="#8b949e" fontSize="10" textAnchor="middle" fontWeight="bold">NEAR SIDE (camera)</text>
+      {/* All points with proper label offsets */}
+      {ALL_POINTS.map(kp=>{const[sx,sy]=c2s(kp.court[0],kp.court[1]);const isP=!!manualPts[kp.id];const isA=activePt===kp.id;const col=GC[kp.g];const off=getOff(kp);const isNP=kp.g==="net_poles";
+        return <g key={kp.id} style={{cursor:isP?"default":"pointer"}} onClick={()=>{if(!isP)setActivePt(kp.id)}}>
+          {isA&&<circle cx={sx} cy={sy} r="9" fill="none" stroke={col} strokeWidth="1.5" opacity="0.5"><animate attributeName="r" values="7;11;7" dur="1.5s" repeatCount="indefinite"/></circle>}
+          {isNP
+            ? <rect x={sx-4} y={sy-4} width="8" height="8" rx="1" fill={isP?col:"#21262d"} stroke={col} strokeWidth={isP?0:1.5} opacity={isP?1:0.6}/>
+            : <circle cx={sx} cy={sy} r={isP?4:3.5} fill={isP?col:"#21262d"} stroke={col} strokeWidth={isP?0:1.5} opacity={isP?1:0.6}/>
+          }
+          <text x={sx+off.dx} y={sy+off.dy} fill={isP?col:isA?"#e0e0e0":"#6e7681"} fontSize="6.5" textAnchor={off.anchor} fontWeight={isA?"bold":"normal"} style={{pointerEvents:"none"}}>{kp.label}</text>
+        </g>})}
+    </svg>;
+  },[manualPts,activePt]);
+
+  // Confirm
+  const handleConfirm=async()=>{
+    if(tab==="manual"&&numManual>=4){
+      // Convert {point_id:[x,y]} → CourtKeypoint[] for /correct endpoint
+      const keypoints=Object.entries(manualPts).map(([id,[x,y]])=>{
+        const def=ALL_POINTS.find(p=>p.id===id);
+        return{label:id,x,y,confidence:1.0,group:def?.g||"unknown"};
+      });
+      // POST to /correct — recomputes homography + saves as training data
+      try{await fetch(API+"/api/court/"+jobData.job_id+"/correct",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({keypoints})})}catch{}
+      onDone({manualPoints:manualPts,numPoints:numManual,mode:"manual"});
+    } else {
+      try{await fetch(API+"/api/court/"+jobData.job_id+"/confirm",{method:"POST"})}catch{}
+      onDone({keypoints:autoKps,reprojection_error_m:autoReproErr,raw:autoRaw,mode:"auto"});
+    }
+  };
+
+  // Detecting state
+  if(detecting)return <div style={S.card}><div style={{textAlign:"center",padding:"48px 0"}}><div className="spinner"/><div style={S.title}>Detecting Court Lines...</div><div style={{fontSize:13,color:"#64748B",marginTop:8}}>Running YOLO keypoint model on L40S</div>{frameUrl&&<div style={{marginTop:20,borderRadius:10,overflow:"hidden",opacity:0.5}}><img src={frameUrl} style={{display:"block",width:"100%",maxWidth:600,margin:"0 auto"}}/></div>}</div></div>;
+
+  const ec=autoReproErr!=null?(autoReproErr<0.05?"#00E676":autoReproErr<0.1?"#FFD600":"#FF4081"):"#64748B";
+  const canConfirm=tab==="auto"?(autoKps.length>0||autoErr):numManual>=4;
+
+  return <div>
+    <div style={S.card}>
+      <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",marginBottom:20}}>
+        <div><div style={S.title}>Court Detection</div><div style={{...S.desc,marginBottom:12}}>{autoKps.filter(k=>isValidKp(k)).length} of {autoKps.length} keypoints valid.{dims&&<span style={{marginLeft:8,fontSize:11,color:"#475569",...S.mono}}>{dims.w}×{dims.h}</span>}</div></div>
+        {tab==="auto"&&autoReproErr!=null&&<div style={{textAlign:"right"}}><div style={{fontSize:11,color:"#64748B"}}>REPROJECTION ERROR</div><div style={{fontSize:28,fontWeight:700,color:ec,...S.mono}}>{autoReproErr.toFixed(3)}<span style={{fontSize:13,fontWeight:400,marginLeft:4}}>m</span></div></div>}
+        {tab==="manual"&&<div style={{textAlign:"right"}}><div style={{fontSize:11,color:"#64748B"}}>MANUAL POINTS</div><div style={{fontSize:28,fontWeight:700,color:numManual>=4?"#00E676":"#FFD600",...S.mono}}>{numManual}<span style={{fontSize:13,fontWeight:400,marginLeft:4}}>/ {ALL_POINTS.length}</span></div>{numManual>=4&&<div style={{fontSize:10,color:"#3fb950",...S.mono}}>✓ Homography ready</div>}</div>}
+      </div>
+
+      {/* Tab bar */}
+      <div style={{display:"flex",gap:4,marginBottom:20,background:"rgba(15,23,42,0.6)",borderRadius:10,padding:3}}>
+        <button className={"tab-btn"+(tab==="auto"?" active":"")} onClick={()=>setTab("auto")}>🤖 Auto Detect{autoKps.length>0&&` (${autoKps.length} kps)`}</button>
+        <button className={"tab-btn"+(tab==="manual"?" active":"")} onClick={()=>setTab("manual")}>✋ Manual Annotate{numManual>0&&` (${numManual} pts)`}</button>
+      </div>
+
+      {autoErr&&tab==="auto"&&<div style={S.err}>{autoErr}</div>}
+
+      {/* ━━ AUTO TAB — v6 style: SVG overlay + dots ━━ */}
+      {tab==="auto"&&<div>
+        {autoRaw&&<details style={{marginBottom:12}}><summary style={{fontSize:12,color:"#475569",cursor:"pointer"}}>Debug: raw API response</summary><pre style={{fontSize:10,color:"#64748B",background:"rgba(15,23,42,0.6)",padding:12,borderRadius:8,maxHeight:200,overflow:"auto",marginTop:8}}>{JSON.stringify(autoRaw,null,2)}</pre></details>}
+        <AutoOverlay frameUrl={frameUrl} dims={dims} autoKps={autoKps} autoRaw={autoRaw}/>
+      </div>}
+
+      {/* ━━ MANUAL TAB — v6 annotator approach ━━ */}
+      {tab==="manual"&&<div style={{display:"flex",gap:16}}>
+        {/* Left: Image with SVG overlay + dots (v6 exact pattern) */}
+        <div style={{flex:1}}>
+          {/* Instruction bar */}
+          <div style={{padding:"6px 12px",background:"#161b22",border:"1px solid #21262d",borderRadius:"8px 8px 0 0",fontSize:11,color:"#8b949e",lineHeight:1.5}}>
+            {activePt
+              ? <span style={{color:"#58a6ff"}}>Click on the <strong>image</strong> to place: <strong style={{color:GC[ALL_POINTS.find(p=>p.id===activePt)?.g]||"#fff"}}>{ALL_POINTS.find(p=>p.id===activePt)?.label}</strong></span>
+              : <span>Click a point on the <strong>diagram</strong> or <strong>list</strong>, then click matching spot on image. <strong style={{color:"#d29922"}}>Min 4 pts.</strong></span>
+            }
+          </div>
+          {/* Image container — v6 pattern: relative div > img + svg overlay + dots div */}
+          <div style={{position:"relative",display:"inline-block",cursor:activePt?"crosshair":"default",borderRadius:"0 0 8px 8px",overflow:"hidden",border:"1px solid #21262d",borderTop:"none"}}>
+            {frameUrl&&<img ref={imgRef} src={frameUrl}
+              onClick={handleImgClick} onMouseMove={handleImgMove}
+              style={{display:"block",maxWidth:"100%",maxHeight:"calc(100vh - 200px)"}} draggable="false"/>}
+            <svg ref={svgRef} style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",pointerEvents:"none"}}/>
+            <div ref={dotsRef} style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",pointerEvents:"none"}}/>
+            {/* Status badge */}
+            <div style={{position:"absolute",top:12,left:12,display:"flex",gap:8}}>
+              <div style={S.tag(numManual>=4?"#00E676":"#FFD600")}>{numManual} placed{numManual>=4?" ✓":""}</div>
+              {activePt&&<div style={{...S.tag("#00E5FF"),animation:"pulse 1.5s infinite"}}>Placing...</div>}
+            </div>
+            {hoverPos&&<div style={{position:"absolute",bottom:8,right:8,background:"#0d1117dd",padding:"2px 8px",borderRadius:4,fontSize:10,color:"#475569",...S.mono}}>{hoverPos.x}, {hoverPos.y}</div>}
+          </div>
+
+          {/* Seed from auto */}
+          {autoKps.length>0&&numManual===0&&<button style={{...S.btnSec,marginTop:8,width:"100%"}} onClick={()=>{
+            const seeded={};
+            autoKps.forEach((kp)=>{
+              if(!isValidKp(kp,0.5))return;
+              const byLabel=ALL_POINTS.find(p=>p.id===kp.label);
+              if(byLabel)seeded[byLabel.id]=[Math.round(kp.x),Math.round(kp.y)];
+            });
+            if(Object.keys(seeded).length>0)setManualPts(seeded);
+          }}>Seed from auto-detect ({autoKps.filter(k=>isValidKp(k,0.5)).length} pts) — then adjust</button>}
+        </div>
+
+        {/* Right: Diagram + Point groups (v6 layout) */}
+        <div style={{width:480,flexShrink:0,display:"flex",flexDirection:"column",gap:0,background:"#0d1117",borderRadius:8,border:"1px solid #21262d",overflow:"hidden"}}>
+          {/* Diagram */}
+          <div style={{padding:"6px 10px",borderBottom:"1px solid #21262d"}}>{CourtDiagram}</div>
+          {/* Point groups — scrollable */}
+          <div style={{flex:1,overflowY:"auto",padding:"0 0 8px"}}>
+            {GROUP_ORDER.map(gid=>{
+              const pts=ALL_POINTS.filter(p=>p.g===gid);const col=GC[gid];
+              return <div key={gid}>
+                <div className="group-header" style={{"--gc":col}}>{GL[gid]} ({pts.filter(p=>manualPts[p.id]).length}/{pts.length})</div>
+                {pts.map(kp=>{const isP=!!manualPts[kp.id];const isA=activePt===kp.id;
+                  return <div key={kp.id} className={"group-item"+(isA?" active":"")+(isP?" placed":"")} style={{"--gc":col}} onClick={()=>{if(!isP)setActivePt(kp.id)}}>
+                    <div className="dot" style={{borderRadius:kp.g==="net_poles"?"2px":"50%"}}/>
+                    <span style={{flex:1,fontSize:11,textDecoration:isP?"line-through":"none",color:isP?"#6e7681":isA?"#e0e0e0":"#94A3B8"}}>{kp.label}</span>
+                    {isP&&<span style={{fontSize:9,color:"#475569",...S.mono}}>{manualPts[kp.id][0]},{manualPts[kp.id][1]}</span>}
+                    {isP&&<button onClick={(e)=>{e.stopPropagation();removePt(kp.id)}} style={{background:"none",border:"none",color:"#f85149",cursor:"pointer",fontSize:13,padding:"0 2px",fontFamily:"inherit"}}>×</button>}
+                  </div>})}
+              </div>})}
+          </div>
+          {/* Bottom status (v6 style) */}
+          <div style={{padding:"10px 12px",borderTop:"1px solid #21262d",background:"#161b22",flexShrink:0}}>
+            {numManual>=4
+              ? <div style={{fontSize:10,color:"#3fb950",fontWeight:700}}>✓ READY — {numManual} points · Homography ✓</div>
+              : numManual>0
+                ? <div style={{fontSize:10,color:"#d29922"}}>Need {4-numManual} more point{4-numManual>1?"s":""}</div>
+                : <div style={{fontSize:10,color:"#484f58"}}>No points placed yet</div>
+            }
+            <div style={{fontSize:9,color:"#484f58",marginTop:2}}>Esc to cancel · Click × to remove</div>
+          </div>
+        </div>
+      </div>}
+    </div>
+
+    {/* Actions */}
+    <div style={{display:"flex",gap:12,justifyContent:"flex-end",alignItems:"center"}}>
+      {tab==="manual"&&numManual>0&&<button style={{...S.btnSec,fontSize:11}} onClick={()=>{setManualPts({});setActivePt(null)}}>Clear All</button>}
+      {tab==="auto"&&<button style={S.btnDanger} onClick={()=>setTab("manual")}>Not happy? Try Manual →</button>}
+      {tab==="manual"&&<button style={{...S.btnSec,fontSize:11}} onClick={()=>setTab("auto")}>← Back to Auto</button>}
+      <button style={{...S.btn,opacity:canConfirm?1:0.4,pointerEvents:canConfirm?"auto":"none"}} onClick={handleConfirm}>
+        Confirm Court →
+      </button>
+    </div>
+  </div>;
+}
+
+// ━━ STEP 3: PLAYERS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+function PlayerStep({jobData,onDone}){
+  const[players,setPlayers]=useState([]);const[loading,setLoading]=useState(true);const[error,setError]=useState(null);
+  useEffect(()=>{(async()=>{setLoading(true);try{const r=await fetch(API+"/api/court/"+jobData.job_id+"/players");if(!r.ok)throw new Error(await r.text());const d=await r.json();setPlayers(d.map((p,i)=>({...p,name:"",color:i===0?"#00E5FF":"#FF6B35"})))}catch(e){setError(e.message);setPlayers([{track_id:0,name:"",court_position:"near",color:"#00E5FF"},{track_id:1,name:"",court_position:"far",color:"#FF6B35"}])}setLoading(false)})()},[jobData]);
+  const handleSubmit=async()=>{try{await fetch(API+"/api/players/"+jobData.job_id+"/name",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({job_id:jobData.job_id,players:players.map(p=>({track_id:p.track_id,name:p.name,court_position:p.court_position}))})})}catch{}onDone(players)};
+  if(loading)return <div style={S.card}><div style={{textAlign:"center",padding:32}}><div className="spinner"/><div style={{fontSize:16,fontWeight:600}}>Detecting players...</div></div></div>;
+  return <div style={S.card}><div style={S.title}>Name the Players</div><div style={S.desc}>{error?"Detection failed. Enter manually.":"Detected "+players.length+" players."}</div>
+    <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:20}}>
+      {players.map((p,i)=><div key={p.track_id} style={{padding:24,borderRadius:12,border:"1px solid "+p.color+"30",background:p.color+"08"}}>
+        {p.thumbnail_url?<img src={API+p.thumbnail_url} style={{width:80,height:100,borderRadius:10,objectFit:"cover",marginBottom:16}} onError={e=>{e.target.style.display="none"}}/>:<div style={{width:80,height:100,borderRadius:10,background:"linear-gradient(135deg,"+p.color+"30,"+p.color+"10)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:36,marginBottom:16}}>🏃</div>}
+        <div style={{...S.tag(p.color),marginBottom:12}}>{p.court_position==="near"?"Near Court":"Far Court"}</div>
+        <input type="text" placeholder={"Player "+(i+1)+" name"} value={p.name} onChange={e=>setPlayers(prev=>prev.map((x,j)=>j===i?{...x,name:e.target.value}:x))} style={S.input} autoFocus={i===0}/>
+      </div>)}
+    </div>
+    <div style={{display:"flex",justifyContent:"flex-end",marginTop:24}}><button style={{...S.btn,opacity:players.every(p=>p.name.trim())?1:0.4,pointerEvents:players.every(p=>p.name.trim())?"auto":"none"}} onClick={handleSubmit}>Start Analysis →</button></div>
+  </div>;
+}
+
+// ━━ STEP 4: PROCESSING ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// Phase summary formatters — one per phase ID
+const SUMMARY_FMT={
+  player_tracking:s=>s?`Found ${s.total_tracks} tracks → filtered to ${s.filtered_players} players · ${s.total_frames} frames`:null,
+  rally_segmentation:s=>s?`${s.rally_count} rallies detected · ${s.shuttle_detections} shuttle detections`:null,
+  shot_analysis:s=>s?`${s.total_shots} shots across ${s.rally_count} rallies`:null,
+  vjepa2_classification:s=>{if(!s)return null;if(s.skipped)return`Skipped — ${s.reason}`;return`${s.classifications} shots classified`},
+  tactical_fusion:s=>s?`${s.rally_count} rallies · ${s.total_shots} shots fused${s.has_annotated_video?" · annotated video ready":""}`:null,
+};
+
+function ProcessingStep({jobData,onDone}){
+  const[pp,setPP]=useState({});const[cp,setCP]=useState(null);const[elapsed,setElapsed]=useState(0);const[error,setError]=useState(null);const[status,setStatus]=useState("starting");
+  const[summaries,setSummaries]=useState({});
+
+  useEffect(()=>{
+    fetch(API+"/api/pipeline/"+jobData.job_id+"/start",{method:"POST"}).catch(e=>setError(e.message));
+    const es=new EventSource(API+"/api/pipeline/"+jobData.job_id+"/stream");
+    es.onmessage=e=>{try{
+      const d=JSON.parse(e.data);
+      setPP(d.phase_progress||{});
+      setCP(d.current_phase);
+      setStatus(d.status);
+      if(d.phase_summaries)setSummaries(prev=>({...prev,...Object.fromEntries(Object.entries(d.phase_summaries).filter(([,v])=>v!==null))}));
+      if(d.error)setError(d.error);
+      if(d.status==="completed"){es.close();setTimeout(onDone,1000)}
+      if(d.status==="failed"){es.close();setError(d.error)}
+    }catch{}};
+    es.onerror=()=>{setError("SSE connection lost");es.close()};
+    const t=setInterval(()=>setElapsed(e=>e+1),1000);
+    return()=>{es.close();clearInterval(t)}
+  },[]);
+
+  const ci=PHASES.findIndex(p=>p.id===cp);
+
+  return <div style={S.card}>
+    <div style={{display:"flex",justifyContent:"space-between",marginBottom:24}}>
+      <div><div style={S.title}>Analyzing Match</div><div style={{fontSize:13,color:"#64748B"}}>{jobData.video_meta?.filename} · {status}</div></div>
+      <div style={{fontSize:11,color:"#475569",...S.mono}}>{Math.floor(elapsed/60)}:{(elapsed%60).toString().padStart(2,"0")}</div>
+    </div>
+    {error&&<div style={S.err}>{error}</div>}
+    <div style={{display:"flex",flexDirection:"column",gap:4}}>
+      {PHASES.map((phase,i)=>{
+        const prog=pp[phase.id]||0;const isA=phase.id===cp;const done=prog>=1;
+        const sum=summaries[phase.id];const sumText=SUMMARY_FMT[phase.id]?.(sum);
+        return <div key={phase.id}>
+          <div style={{display:"flex",alignItems:"center",gap:16,padding:"12px 16px",background:isA?"rgba(0,229,255,0.04)":"transparent",borderRadius:10,border:isA?"1px solid rgba(0,229,255,0.15)":"1px solid transparent",opacity:i>ci&&ci>=0?0.35:1}}>
+            <div style={{fontSize:24,width:36,textAlign:"center"}}>{done?"✅":phase.icon}</div>
+            <div style={{flex:1}}>
+              <div style={{display:"flex",alignItems:"center",gap:8}}>
+                <span style={{fontSize:10,fontWeight:700,color:done?"#00E676":isA?"#00E5FF":"#475569",opacity:0.6,...S.mono}}>P{phase.num}</span>
+                <span style={{fontSize:14,fontWeight:600}}>{phase.label}</span>
+              </div>
+              <div style={{fontSize:11,color:"#64748B"}}>{phase.desc}</div>
+              {(isA||done)&&<div style={{marginTop:6,background:"#0F172A",borderRadius:4,height:3,overflow:"hidden"}}><div style={{width:(done?100:prog*100)+"%",height:"100%",background:done?"#00E676":"#00E5FF",transition:"width 0.3s"}}/></div>}
+            </div>
+            <div style={{fontSize:13,fontWeight:600,...S.mono,color:done?"#00E676":isA?"#00E5FF":"#475569",minWidth:40,textAlign:"right"}}>{done?"Done":isA?"...":"—"}</div>
+          </div>
+          {/* Summary line — shown when phase is done and summary available */}
+          {done&&sumText&&<div style={{marginLeft:68,marginTop:-2,marginBottom:4,padding:"4px 12px",fontSize:11,color:"#94A3B8",borderLeft:"2px solid #1E293B",...S.mono}}>{sumText}</div>}
+        </div>
+      })}
+    </div>
+  </div>;
+}
+
+// ━━ STEP 5: RESULTS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// ━━ SHOT TYPE COLORS (from point_action_score) ━━━━━━━━━━━━━━━━━━━━━
+const NC='#378ADD',FC='#D85A30',NL_='#E6F1FB',FL_='#FAECE7';
+const SC_MAP={flick_serve:{bg:'#EEEDFE',t:'#3C3489',bd:'#AFA9EC',l:'Flick srv'},low_serve:{bg:'#EEEDFE',t:'#3C3489',bd:'#AFA9EC',l:'Low srv'},smash:{bg:'#FCEBEB',t:'#791F1F',bd:'#F09595',l:'Smash'},drop:{bg:'#E1F5EE',t:'#085041',bd:'#5DCAA5',l:'Drop'},lift:{bg:'#E6F1FB',t:'#0C447C',bd:'#85B7EB',l:'Lift'},net_shot:{bg:'#FBEAF0',t:'#72243E',bd:'#ED93B1',l:'Net shot'},clear:{bg:'#FAEEDA',t:'#633806',bd:'#FAC775',l:'Clear'},block:{bg:'#F1EFE8',t:'#444441',bd:'#B4B2A9',l:'Block'},drive:{bg:'#FAECE7',t:'#712B13',bd:'#F0997B',l:'Drive'},react:{bg:'transparent',t:'#9b9b9b',bd:'#d4d4d4',l:'React'}};
+
+function ResultsStep({jobData,players}){
+  const[results,setResults]=useState(null);const[loading,setLoading]=useState(true);const[error,setError]=useState(null);
+  const[sel,setSel]=useState(null);
+  const[clipModal,setClipModal]=useState(null);
+  const canvasRef=useRef(null);
+
+  useEffect(()=>{(async()=>{try{const r=await fetch(API+"/api/results/"+jobData.job_id);if(!r.ok)throw new Error(await r.text());setResults(await r.json())}catch(e){setError(e.message)}setLoading(false)})()},[]);
+
+  // Parse rallies from backend JSON — adapt to whatever format the pipeline writes
+  const rallies=useMemo(()=>{
+    if(!results)return[];
+    // Try results.rallies directly
+    let raw=results.rallies||results.match?.rallies||results.points||[];
+    if(!Array.isArray(raw))raw=[];
+    return raw.map((r,i)=>({
+      idx:r.rally_number||r.idx||i+1,
+      dur:r.duration?((typeof r.duration==='number'?r.duration.toFixed(1):r.duration)+'s'):(r.dur||'—'),
+      w:r.winner||r.w||'near',
+      sv:r.server||r.sv||'near',
+      ws:r.win_source||r.ws||'',
+      sh:(r.shots||r.sh||[]).map((s,j)=>({
+        p:s.player||s.p||'near',
+        t:s.classification?.shot_type?.prediction||s.shot_type||s.type||s.t||'react',
+        idx:s.global_idx||s.shot_idx||j+1,
+        ct:s.contact_time_sec
+      }))
+    }));
+  },[results]);
+
+  // Cumulative scores
+  const scores=useMemo(()=>{
+    const s=[{n:0,f:0}];let nn=0,ff=0;
+    rallies.forEach(r=>{if(r.w==='near')nn++;else ff++;s.push({n:nn,f:ff})});
+    return s;
+  },[rallies]);
+
+  // Auto-select last rally
+  useEffect(()=>{if(rallies.length>0&&sel===null)setSel(rallies.length-1)},[rallies]);
+
+  // Draw score chart
+  useEffect(()=>{
+    const cv=canvasRef.current;if(!cv||scores.length<2)return;
+    const ctx=cv.getContext('2d'),W=cv.width,H=cv.height,p={t:16,b:18,l:24,r:10},cW=W-p.l-p.r,cH=H-p.t-p.b;
+    ctx.clearRect(0,0,W,H);
+    const mx=Math.max(scores[scores.length-1].n,scores[scores.length-1].f,1);
+    ctx.strokeStyle='rgba(255,255,255,0.06)';ctx.lineWidth=.5;
+    for(let i=0;i<=mx;i++){const y=p.t+cH-(i/mx)*cH;ctx.beginPath();ctx.moveTo(p.l,y);ctx.lineTo(W-p.r,y);ctx.stroke();ctx.fillStyle='rgba(255,255,255,0.2)';ctx.font="9px 'JetBrains Mono',monospace";ctx.textAlign='right';ctx.fillText(i,p.l-5,y+3)}
+    function draw(col,gv){ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=2.5;scores.forEach((s,i)=>{const x=p.l+(i/(scores.length-1))*cW,y=p.t+cH-(gv(s)/mx)*cH;i===0?ctx.moveTo(x,y):ctx.lineTo(x,y)});ctx.stroke();
+    scores.forEach((s,i)=>{const x=p.l+(i/(scores.length-1))*cW,y=p.t+cH-(gv(s)/mx)*cH;ctx.beginPath();ctx.fillStyle='#0A0E1A';ctx.strokeStyle=col;ctx.lineWidth=2;ctx.arc(x,y,4,0,Math.PI*2);ctx.fill();ctx.stroke();if(i>0){ctx.fillStyle=col;ctx.font="bold 9px 'JetBrains Mono',monospace";ctx.textAlign='center';ctx.fillText(gv(s),x,y-9)}})}
+    draw(NC,s=>s.n);draw(FC,s=>s.f);
+    const lb=['Start',...scores.slice(1).map((_,i)=>'R'+(i+1))];ctx.fillStyle='rgba(255,255,255,0.2)';ctx.font="9px 'JetBrains Mono',monospace";ctx.textAlign='center';lb.forEach((l,i)=>{ctx.fillText(l,p.l+(i/(scores.length-1))*cW,H-3)});
+  },[scores,sel]);
+
+  if(loading)return <div style={S.card}><div style={{textAlign:"center",padding:32}}><div className="spinner"/><div style={{fontSize:16,fontWeight:600}}>Loading results...</div></div></div>;
+  if(error)return <div style={S.card}><div style={S.err}>{error}</div></div>;
+
+  const pN=players?.find(p=>p.court_position==='near')?.name||'P1 Near';
+  const pF=players?.find(p=>p.court_position==='far')?.name||'P2 Far';
+  const finalScore=scores[scores.length-1]||{n:0,f:0};
+  const r=sel!==null?rallies[sel]:null;
+  const sa=sel!==null?scores[sel+1]:{n:0,f:0};
+  const sb=sel!==null?scores[sel]:{n:0,f:0};
+
+  // Shot action blocks
+  const mkAb=(sh,j)=>{const c=SC_MAP[sh.t]||SC_MAP.react;const isAct=sh.t!=='react';
+    return <div key={j} onClick={isAct?()=>setClipModal(sh):undefined} title={isAct?`Shot #${sh.idx} — click to view clip`:undefined}
+    style={{width:"100%",height:30,borderRadius:5,display:"flex",alignItems:"center",justifyContent:"center",fontSize:10,fontWeight:isAct?600:400,background:c.bg,color:c.t,border:isAct?`1.5px solid ${c.bd}`:`1px dashed rgba(255,255,255,0.12)`,cursor:isAct?'pointer':'default',...S.mono}}>{c.l}</div>};
+
+  // Near/far shot lanes
+  const nShots=[],fShots=[];
+  if(r)r.sh.forEach(s=>{if(s.p==='near'){nShots.push(s);fShots.push({t:'react'})}else{fShots.push(s);nShots.push({t:'react'})}});
+
+  return <div>
+    {/* Scoreboard */}
+    <div style={{display:"flex",alignItems:"center",justifyContent:"center",gap:20,padding:"16px 24px",border:"1px solid rgba(0,229,255,0.15)",borderRadius:12,position:"relative",overflow:"hidden",marginBottom:16,background:"rgba(30,41,59,0.4)"}}>
+      <div style={{position:"absolute",top:0,left:0,right:0,height:2,background:`linear-gradient(90deg,${NC} 50%,${FC} 50%)`}}/>
+      <div style={{textAlign:"center",minWidth:90}}>
+        <div style={{fontSize:10,fontWeight:500,letterSpacing:1,textTransform:"uppercase",color:NC,...S.mono}}>{pN}</div>
+        <div style={{fontSize:40,fontWeight:700,lineHeight:1,color:NC,...S.mono}}>{sa.n}</div>
+        {r&&r.sv==='near'&&<div style={{fontSize:9,color:"#64748B",marginTop:2,...S.mono}}>● serving</div>}
+      </div>
+      <div style={{fontSize:24,color:"#475569",...S.mono}}>:</div>
+      <div style={{textAlign:"center",minWidth:90}}>
+        <div style={{fontSize:10,fontWeight:500,letterSpacing:1,textTransform:"uppercase",color:FC,...S.mono}}>{pF}</div>
+        <div style={{fontSize:40,fontWeight:700,lineHeight:1,color:FC,...S.mono}}>{sa.f}</div>
+        {r&&r.sv==='far'&&<div style={{fontSize:9,color:"#64748B",marginTop:2,...S.mono}}>● serving</div>}
+      </div>
+      {sel!==null&&<div style={{position:"absolute",bottom:5,right:14,fontSize:9,color:"#475569",...S.mono}}>after rally {sel+1} of {rallies.length}</div>}
+    </div>
+
+    {/* 3-column grid */}
+    <div style={{display:"grid",gridTemplateColumns:"90px minmax(0,1fr) minmax(0,1fr)",gap:12}}>
+      {/* Column 1: Rally segments */}
+      <div>
+        <div style={{fontSize:9,letterSpacing:1,textTransform:"uppercase",color:"#64748B",textAlign:"center",marginBottom:6,...S.mono}}>Points</div>
+        <div style={{display:"flex",flexDirection:"column",gap:2}}>
+          <div style={{borderRadius:3,textAlign:"center",fontSize:8,padding:"2px 0",background:"rgba(30,41,59,0.6)",color:"#475569",border:"1px solid rgba(255,255,255,0.06)",...S.mono}}>brk</div>
+          {rallies.map((rl,i)=>{const sc=scores[i+1];const isOn=sel===i;const wt=Math.max(rl.sh.length,1);
+            return <div key={i} style={{display:"flex",flexDirection:"column",gap:2,flex:`${wt} 0 0`}}>
+              <div onClick={()=>setSel(i)} style={{flex:1,borderRadius:6,display:"flex",alignItems:"center",justifyContent:"center",position:"relative",cursor:"pointer",transition:"all .15s",background:isOn?"#FFCC00":"rgba(250,238,218,0.1)",border:isOn?"1px solid #BA7517":"1px solid rgba(250,199,117,0.2)",color:isOn?"#0A0E1A":"#FAC775",minHeight:32,fontSize:11,...S.mono}}>
+                R{rl.idx}
+                <span style={{position:"absolute",right:4,fontSize:8,opacity:.7,...S.mono}}>{sc.n}-{sc.f}</span>
+              </div>
+              <div style={{borderRadius:3,textAlign:"center",fontSize:8,padding:"2px 0",background:"rgba(30,41,59,0.6)",color:"#475569",border:"1px solid rgba(255,255,255,0.06)",...S.mono}}>brk</div>
+            </div>})}
+        </div>
+      </div>
+
+      {/* Column 2: Action segments */}
+      <div>
+        <div style={{fontSize:9,letterSpacing:1,textTransform:"uppercase",color:"#64748B",textAlign:"center",marginBottom:6,...S.mono}}>Action segments</div>
+        <div style={{border:"1px solid rgba(255,255,255,0.06)",borderRadius:10,padding:14,background:"rgba(30,41,59,0.3)",display:"flex",flexDirection:"column",minHeight:200}}>
+          {r?<>
+            <div style={{display:"flex",justifyContent:"center",gap:20,marginBottom:6}}>
+              <span style={{fontSize:11,fontWeight:700,padding:"2px 12px",borderRadius:4,border:`2px solid ${NC}`,background:"rgba(55,138,221,0.15)",color:NC,...S.mono}}>{pN}</span>
+              <span style={{fontSize:11,fontWeight:700,padding:"2px 12px",borderRadius:4,border:`2px solid ${FC}`,background:"rgba(216,90,48,0.15)",color:FC,...S.mono}}>{pF}</span>
+            </div>
+            <div style={{textAlign:"center",marginBottom:6,fontSize:10,color:"#64748B",...S.mono}}>Score: {sb.n} - {sb.f}</div>
+            <div style={{flex:1,display:"flex",justifyContent:"center",gap:6,alignItems:"flex-start"}}>
+              <div style={{display:"flex",flexDirection:"column",gap:3,width:84}}>{nShots.map(mkAb)}</div>
+              <div style={{width:1.5,background:"rgba(255,255,255,0.06)",borderRadius:1,alignSelf:"stretch"}}/>
+              <div style={{display:"flex",flexDirection:"column",gap:3,width:84}}>{fShots.map(mkAb)}</div>
+            </div>
+            <div style={{display:"flex",justifyContent:"center",gap:5,marginTop:10,paddingTop:8,borderTop:"1px solid rgba(255,255,255,0.06)"}}>
+              <div style={{fontSize:18,fontWeight:700,width:36,textAlign:"center",padding:3,borderRadius:5,background:"rgba(55,138,221,0.15)",color:NC,...S.mono}}>{sa.n}</div>
+              <span style={{fontSize:14,color:"#475569",alignSelf:"center",...S.mono}}>:</span>
+              <div style={{fontSize:18,fontWeight:700,width:36,textAlign:"center",padding:3,borderRadius:5,background:"rgba(216,90,48,0.15)",color:FC,...S.mono}}>{sa.f}</div>
+            </div>
+            <div style={{textAlign:"center",marginTop:5}}>
+              <span style={{fontSize:9,padding:"2px 10px",borderRadius:4,background:r.w==='near'?"rgba(55,138,221,0.15)":"rgba(216,90,48,0.15)",color:r.w==='near'?NC:FC,border:`1px solid ${r.w==='near'?NC:FC}`,...S.mono}}>
+                {r.w==='near'?`${pN} wins point`:`${pF} wins point`}{r.ws?.includes('unconfirmed')?' ⚠':''}
+              </span>
+            </div>
+          </>:<div style={{flex:1,display:"flex",alignItems:"center",justifyContent:"center",color:"#475569",fontSize:13}}>Select a rally</div>}
+        </div>
+      </div>
+
+      {/* Column 3: Statistics */}
+      <div>
+        <div style={{fontSize:9,letterSpacing:1,textTransform:"uppercase",color:"#64748B",textAlign:"center",marginBottom:6,...S.mono}}>Statistics</div>
+        <div style={{display:"flex",flexDirection:"column",gap:8}}>
+          {/* Score chart */}
+          <div style={{border:"1px solid rgba(255,255,255,0.06)",borderRadius:8,padding:10,background:"rgba(30,41,59,0.3)"}}>
+            <div style={{fontSize:11,fontWeight:500,color:"#94A3B8",marginBottom:6}}>Score progression</div>
+            <canvas ref={canvasRef} width={260} height={90} style={{width:"100%",height:90}}/>
+          </div>
+          {/* Rally stats */}
+          {r&&<div style={{border:"1px solid rgba(255,255,255,0.06)",borderRadius:8,padding:10,background:"rgba(30,41,59,0.3)"}}>
+            <div style={{fontSize:11,fontWeight:500,color:"#94A3B8",marginBottom:6}}>Rally {r.idx} — {r.dur}</div>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:5}}>
+              {[['Total shots',r.sh.length,''],['Winning shot',(SC_MAP[r.sh[r.sh.length-1]?.t]||{}).l||'—',''],['Near shots',r.sh.filter(s=>s.p==='near').length,NC],['Far shots',r.sh.filter(s=>s.p==='far').length,FC]].map(([l,v,c],j)=>
+                <div key={j} style={{background:"rgba(15,23,42,0.5)",borderRadius:5,padding:7}}>
+                  <div style={{fontSize:8,color:"#64748B",textTransform:"uppercase",letterSpacing:.5,...S.mono}}>{l}</div>
+                  <div style={{fontSize:typeof v==='number'?15:11,fontWeight:700,marginTop:1,color:c||"#E2E8F0",...S.mono}}>{v}</div>
+                </div>)}
+            </div>
+          </div>}
+          {/* Score after each rally */}
+          <div style={{border:"1px solid rgba(255,255,255,0.06)",borderRadius:8,padding:10,background:"rgba(30,41,59,0.3)"}}>
+            <div style={{fontSize:11,fontWeight:500,color:"#94A3B8",marginBottom:6}}>Score after each rally</div>
+            {rallies.map((rl,j)=>{const sc=scores[j+1];const tt=Math.max(sc.n+sc.f,1);const np=(sc.n/tt)*100;const wc=rl.w==='near'?NC:FC;
+              return <div key={j} style={{display:"flex",alignItems:"center",gap:5,padding:"2px 0",borderBottom:j<rallies.length-1?"1px solid rgba(255,255,255,0.04)":"none"}}>
+                <span style={{fontSize:9,color:"#64748B",width:22,...S.mono}}>R{rl.idx}</span>
+                <div style={{flex:1,display:"flex",height:5,borderRadius:3,overflow:"hidden",background:"rgba(15,23,42,0.5)"}}>
+                  <div style={{width:np+"%",background:NC,borderRadius:"3px 0 0 3px"}}/>
+                  <div style={{width:(100-np)+"%",background:FC,borderRadius:"0 3px 3px 0"}}/>
+                </div>
+                <span style={{fontSize:9,minWidth:30,textAlign:"right",color:wc,...S.mono}}>{sc.n} - {sc.f}</span>
+              </div>})}
+          </div>
+          {/* Shot type legend */}
+          <div style={{border:"1px solid rgba(255,255,255,0.06)",borderRadius:8,padding:10,background:"rgba(30,41,59,0.3)"}}>
+            <div style={{fontSize:11,fontWeight:500,color:"#94A3B8",marginBottom:6}}>Shot types</div>
+            <div style={{display:"flex",flexWrap:"wrap",gap:4}}>
+              {Object.entries(SC_MAP).filter(([k])=>k!=='react').map(([k,v])=>
+                <div key={k} style={{display:"flex",alignItems:"center",gap:3,fontSize:9,color:"#94A3B8"}}>
+                  <div style={{width:9,height:9,borderRadius:2,background:v.bg,border:`1px solid ${v.bd}`}}/>{v.l}
+                </div>)}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {/* Annotated video */}
+    {results?.annotated_video_url&&<div style={{marginTop:16,...S.card}}>
+      <div style={S.title}>Annotated Video</div>
+      <video controls style={{width:"100%",borderRadius:8,marginTop:12}} src={API+results.annotated_video_url}/>
+    </div>}
+
+    {/* Raw JSON debug */}
+
+    {/* Debug: Phase 1 tracking video */}
+    <details style={{marginTop:10}}>
+      <summary style={{fontSize:12,color:"#475569",cursor:"pointer",padding:"6px 0",...S.mono}}>▶ Debug: Phase 1 player tracking video</summary>
+      <div style={{...S.card,marginTop:6}}>
+        <div style={{...S.title,marginBottom:8}}>Phase 1 — RT-DETR + RTMPose tracking</div>
+        <div style={{fontSize:11,color:"#64748b",marginBottom:8}}>Court overlay · player bboxes · 17-pt skeletons · near/far roles</div>
+        <video controls style={{width:"100%",borderRadius:8}} src={`${API}/api/results/${jobData.job_id}/tracked-video`}/>
+      </div>
+    </details>
+
+    {/* Debug: MS-TCN timeline chart */}
+    <details style={{marginTop:6}}>
+      <summary style={{fontSize:12,color:"#475569",cursor:"pointer",padding:"6px 0",...S.mono}}>▶ Debug: MS-TCN prediction timeline</summary>
+      <div style={{...S.card,marginTop:6}}>
+        <div style={{...S.title,marginBottom:8}}>MS-TCN — S1 rally segmentation + S3 shot timeline</div>
+        <div style={{fontSize:11,color:"#64748b",marginBottom:8}}>Green bands = rally (S1) · markers = shots · blue = near · red = far · bar = confidence</div>
+        <img style={{width:"100%",borderRadius:8,display:"block"}} src={`${API}/api/results/${jobData.job_id}/mstcn-timeline`} alt="MS-TCN timeline"/>
+      </div>
+    </details>
+
+    {/* Shot clip modal */}
+    {clipModal&&<div onClick={()=>setClipModal(null)} style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.82)",display:"flex",alignItems:"center",justifyContent:"center",zIndex:1000}}>
+      <div onClick={e=>e.stopPropagation()} style={{background:"#1e293b",border:"1px solid rgba(255,255,255,0.08)",borderRadius:12,padding:20,width:"min(640px,94vw)"}}>
+        <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:12}}>
+          <div>
+            <span style={{fontWeight:700,fontSize:14,color:"#e2e8f0"}}>{(SC_MAP[clipModal.t]||{}).l||clipModal.t}</span>
+            <span style={{fontSize:12,color:clipModal.p==='near'?NC:FC,marginLeft:10,...S.mono}}>{clipModal.p==='near'?pN:pF}</span>
+          </div>
+          <button onClick={()=>setClipModal(null)} style={{background:"none",border:"none",color:"#64748b",cursor:"pointer",fontSize:20,lineHeight:1,padding:"2px 6px"}}>✕</button>
+        </div>
+        <video controls autoPlay loop style={{width:"100%",borderRadius:8,background:"#000"}} src={`${API}/api/results/${jobData.job_id}/shots/${clipModal.idx}/clip`}/>
+        <div style={{marginTop:8,fontSize:10,color:"#475569",...S.mono}}>
+          Shot #{clipModal.idx} · {clipModal.ct!=null?clipModal.ct.toFixed(2)+'s':'—'} · source: MS-TCN lane 3
+        </div>
+      </div>
+    </div>}
+
+    {/* Raw JSON debug - expanded */}
+    <details style={{marginTop:12}}><summary style={{fontSize:12,color:"#475569",cursor:"pointer",...S.mono}}>Debug: raw results JSON</summary>
+      <pre style={{fontSize:10,color:"#64748B",background:"rgba(15,23,42,0.6)",padding:12,borderRadius:8,maxHeight:300,overflow:"auto",marginTop:8}}>{JSON.stringify(results,null,2)}</pre>
+    </details>
+  </div>;
+}
+
+// ━━ APP ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+function App(){
+  const[step,setStep]=useState(0);const[jobData,setJobData]=useState(null);const[courtData,setCourtData]=useState(null);const[players,setPlayers]=useState([]);
+  return <div><header style={S.header}><div style={S.logo}><div style={S.logoMark}>P</div><div style={S.logoText}>ProLens.ai</div></div><ConnectionBadge/></header>
+    <div style={S.main}><Stepper step={step}/>
+      {step===0&&<UploadStep onDone={d=>{setJobData(d);setStep(1)}}/>}
+      {step===1&&<CourtStep jobData={jobData} onDone={c=>{setCourtData(c);setStep(2)}}/>}
+      {step===2&&<PlayerStep jobData={jobData} onDone={p=>{setPlayers(p);setStep(3)}}/>}
+      {step===3&&<ProcessingStep jobData={jobData} onDone={()=>setStep(4)}/>}
+      {step===4&&<ResultsStep jobData={jobData} players={players}/>}
+    </div>
+    <footer style={{padding:"16px 32px",borderTop:"1px solid rgba(100,116,139,0.08)",textAlign:"center",fontSize:11,color:"#334155"}}>ProLens.ai · Backend: {API} · Dev Mode</footer>
+  </div>;
+}
+
+ReactDOM.createRoot(document.getElementById("app")).render(<App/>);
+</script>
+</body>
+</html>

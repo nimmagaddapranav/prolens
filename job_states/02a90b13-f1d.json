@@ -1,0 +1,109 @@
+{
+  "job_id": "02a90b13-f1d",
+  "status": "completed",
+  "current_phase": "tactical_fusion",
+  "phase_progress": {
+    "court_detection": 1.0,
+    "player_tracking": 1.0,
+    "rally_segmentation": 1.0,
+    "vjepa2_classification": 1.0,
+    "shot_analysis": 1.0,
+    "tactical_fusion": 1.0
+  },
+  "video_path": "/home/ubuntu/vjepa2/prolens/uploads/02a90b13-f1d/source.mp4",
+  "video_meta": {
+    "filename": "source.mp4",
+    "duration_s": 50.99,
+    "fps": 29.99,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "size_mb": 55.5
+  },
+  "court": {
+    "keypoints": [
+      {
+        "x": 1800.0,
+        "y": 941.0,
+        "confidence": 1.0,
+        "group": "corners",
+        "label": "near_center"
+      },
+      {
+        "x": 1777.0,
+        "y": 726.0,
+        "confidence": 1.0,
+        "group": "long_svc_near",
+        "label": "long_near_right"
+      },
+      {
+        "x": 339.0,
+        "y": 792.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_singles_l"
+      },
+      {
+        "x": 216.0,
+        "y": 815.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_left"
+      },
+      {
+        "x": 1504.0,
+        "y": 869.0,
+        "confidence": 1.0,
+        "group": "long_svc_near",
+        "label": "long_near_center"
+      },
+      {
+        "x": 219.0,
+        "y": 686.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_singles_l"
+      },
+      {
+        "x": 578.0,
+        "y": 651.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_center"
+      }
+    ],
+    "homography": [
+      [
+        -0.001746579412811298,
+        0.0011066714882439954,
+        -0.5373979688801583
+      ],
+      [
+        0.0015894383418702607,
+        0.0015112260361338492,
+        -4.27675867939304
+      ],
+      [
+        -0.00003469346996366527,
+        -0.0019280124760650324,
+        1.0
+      ]
+    ],
+    "reprojection_error_m": 0.0494,
+    "bbox": null,
+    "auto_detected": false
+  },
+  "players": [
+    {
+      "track_id": 0,
+      "name": "Aarush",
+      "court_position": "near"
+    },
+    {
+      "track_id": 1,
+      "name": "Pranav",
+      "court_position": "far"
+    }
+  ],
+  "error": null
+}

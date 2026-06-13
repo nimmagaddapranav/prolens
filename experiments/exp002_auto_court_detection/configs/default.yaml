@@ -1,0 +1,42 @@
+# exp002 Auto Court Detection — Default Configuration
+# Override per-method parameters here
+
+classical_cv:
+  # White line extraction
+  white_sat_max: 60          # HSV: max saturation for "white"
+  white_val_min: 180         # HSV: min value (brightness) for "white"
+  use_adaptive: true         # use multi-strategy white extraction
+
+  # Hough line detection
+  hough_threshold: 80        # min votes for line detection
+  hough_min_length: 50       # min line segment length (pixels)
+  hough_max_gap: 15          # max gap between line segments to merge
+
+  # Line merging
+  merge_angle_thresh: 5.0    # max angle diff (degrees) to merge
+  merge_dist_thresh: 20.0    # max perpendicular distance (pixels) to merge
+
+  # RANSAC court fitting
+  ransac_iterations: 2000
+  ransac_reproj_thresh: 15.0
+
+  # Canny edge detection
+  canny_low: 50
+  canny_high: 150
+
+frame_averaging:
+  n_frames: 50              # frames to average
+  strategy: uniform          # uniform or random
+  use_median: true           # median removes players better than mean
+  start_sec: 2.0             # skip first N seconds (camera settling)
+
+# Future methods will have their own sections:
+# yolo_keypoint:
+#   model_path: ...
+#   confidence_threshold: 0.5
+#
+# segmentation:
+#   model_path: ...
+#
+# edge_geometric:
+#   lsd_scale: 0.8

@@ -1,0 +1,17 @@
+V-JEPA 2 MULTI-VIEW ARCHITECTURE:
+
+  Raw video (as-is)          Near player crop        Far player crop
+  ┌────────────────────┐     ┌──────────┐           ┌──────────┐
+  │ adj│ OUR COURT│    │     │          │           │          │
+  │    │          │    │     │  👤 near │           │  👤 far  │
+  │    │ 👤    👤│    │     │  player  │           │  player  │
+  │    │          │    │     │  384×384 │           │  384×384 │
+  └────┴──────────┴────┘     └──────────┘           └──────────┘
+         │                        │                      │
+         ▼                        ▼                      ▼
+  V-JEPA 2 learns:          V-JEPA 2 learns:       V-JEPA 2 learns:
+  • cause & effect           • shot_type             • shot_type
+  • shuttle trajectory       • technique (FH/BH)     • technique
+  • placement (str/cross)    • body angle             • body angle
+  • court_side (even/odd)    • leg stretch            • leg stretch
+  • rally vs break           • wrist action           • wrist action

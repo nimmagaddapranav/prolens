@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "fps": 30,
+    "total_frames": 1529,
+    "duration_sec": 50.989,
+    "tool": "VideoAnnotator",
+    "taxonomy_version": "v3_final",
+    "timestamp": "2026-03-15T07:34:05.731Z"
+  },
+  "segments": [
+    {
+      "type": "break",
+      "idx": 1,
+      "start_frame": 0,
+      "end_frame": 58
+    },
+    {
+      "type": "rally",
+      "idx": 1,
+      "start_frame": 58,
+      "end_frame": 250,
+      "shots": [
+        {
+          "shot_idx": 1,
+          "player": "near",
+          "is_serve": true,
+          "shot_type": "flick_serve",
+          "technique": "backhand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "even",
+          "clip_start_frame": 109,
+          "clip_end_frame": 168
+        },
+        {
+          "shot_idx": 2,
+          "player": "far",
+          "is_serve": false,
+          "shot_type": "smash",
+          "technique": "forehand",
+          "direction": "straight",
+          "width": "wide",
+          "court_side": "even",
+          "clip_start_frame": 168,
+          "clip_end_frame": 194
+        }
+      ]
+    },
+    {
+      "type": "break",
+      "idx": 2,
+      "start_frame": 250,
+      "end_frame": 377
+    },
+    {
+      "type": "rally",
+      "idx": 2,
+      "start_frame": 377,
+      "end_frame": 487,
+      "shots": [
+        {
+          "shot_idx": 1,
+          "player": "near",
+          "is_serve": true,
+          "shot_type": "low_serve",
+          "technique": "backhand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "odd",
+          "clip_start_frame": 386,
+          "clip_end_frame": 451
+        },
+        {
+          "shot_idx": 2,
+          "player": "far",
+          "is_serve": false,
+          "shot_type": "lift",
+          "technique": "forehand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "odd",
+          "clip_start_frame": 451,
+          "clip_end_frame": 487
+        }
+      ]
+    },
+    {
+      "type": "break",
+      "idx": 3,
+      "start_frame": 505,
+      "end_frame": 622
+    },
+    {
+      "type": "rally",
+      "idx": 3,
+      "start_frame": 622,
+      "end_frame": 878,
+      "shots": [
+        {
+          "shot_idx": 1,
+          "player": "near",
+          "is_serve": true,
+          "shot_type": "low_serve",
+          "technique": "backhand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "even",
+          "clip_start_frame": 661,
+          "clip_end_frame": 724
+        },
+        {
+          "shot_idx": 2,
+          "player": "far",
+          "is_serve": false,
+          "shot_type": "net_shot",
+          "technique": "backhand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "even",
+          "clip_start_frame": 724,
+          "clip_end_frame": 751
+        },
+        {
+          "shot_idx": 3,
+          "player": "near",
+          "is_serve": false,
+          "shot_type": "lift",
+          "technique": "backhand",
+          "direction": "cross",
+          "width": "normal",
+          "court_side": "odd",
+          "clip_start_frame": 751,
+          "clip_end_frame": 792
+        },
+        {
+          "shot_idx": 4,
+          "player": "far",
+          "is_serve": false,
+          "shot_type": "drop",
+          "technique": "backhand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "odd",
+          "clip_start_frame": 792,
+          "clip_end_frame": 830
+        },
+        {
+          "shot_idx": 5,
+          "player": "near",
+          "is_serve": false,
+          "shot_type": "smash",
+          "technique": "forehand",
+          "direction": "straight",
+          "width": "wide",
+          "court_side": "even",
+          "clip_start_frame": 830,
+          "clip_end_frame": 849
+        }
+      ]
+    },
+    {
+      "type": "break",
+      "idx": 4,
+      "start_frame": 878,
+      "end_frame": 1119
+    },
+    {
+      "type": "rally",
+      "idx": 4,
+      "start_frame": 1119,
+      "end_frame": 1470,
+      "shots": [
+        {
+          "shot_idx": 1,
+          "player": "near",
+          "is_serve": true,
+          "shot_type": "flick_serve",
+          "technique": "backhand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "odd",
+          "clip_start_frame": 1150,
+          "clip_end_frame": 1228
+        },
+        {
+          "shot_idx": 2,
+          "player": "far",
+          "is_serve": false,
+          "shot_type": "drop",
+          "technique": "forehand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "odd",
+          "clip_start_frame": 1228,
+          "clip_end_frame": 1262
+        },
+        {
+          "shot_idx": 3,
+          "player": "near",
+          "is_serve": false,
+          "shot_type": "net_shot",
+          "technique": "forehand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "even",
+          "clip_start_frame": 1262,
+          "clip_end_frame": 1295
+        },
+        {
+          "shot_idx": 4,
+          "player": "far",
+          "is_serve": false,
+          "shot_type": "lift",
+          "technique": "backhand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "odd",
+          "clip_start_frame": 1295,
+          "clip_end_frame": 1323
+        },
+        {
+          "shot_idx": 5,
+          "player": "near",
+          "is_serve": false,
+          "shot_type": "clear",
+          "technique": "forehand",
+          "direction": "straight",
+          "width": "normal",
+          "court_side": "even",
+          "clip_start_frame": 1323,
+          "clip_end_frame": 1362
+        },
+        {
+          "shot_idx": 6,
+          "player": "far",
+          "is_serve": false,
+          "shot_type": "smash",
+          "technique": "forehand",
+          "direction": "straight",
+          "width": "wide",
+          "court_side": "odd",
+          "clip_start_frame": 1362,
+          "clip_end_frame": 1384
+        },
+        {
+          "shot_idx": 7,
+          "player": "near",
+          "is_serve": false,
+          "shot_type": "block",
+          "technique": "forehand",
+          "direction": "cross",
+          "width": "wide",
+          "court_side": "even",
+          "clip_start_frame": 1384,
+          "clip_end_frame": 1428
+        }
+      ]
+    },
+    {
+      "type": "break",
+      "idx": 5,
+      "start_frame": 1470,
+      "end_frame": 1530
+    }
+  ],
+  "summary": {
+    "total_rallies": 4,
+    "total_breaks": 5,
+    "total_shots": 16,
+    "by_type": {
+      "flick_serve": 2,
+      "smash": 3,
+      "low_serve": 2,
+      "lift": 3,
+      "net_shot": 2,
+      "drop": 2,
+      "clear": 1,
+      "block": 1
+    },
+    "by_technique": {
+      "backhand": 8,
+      "forehand": 8
+    },
+    "by_direction": {
+      "straight": 14,
+      "cross": 2
+    },
+    "by_width": {
+      "normal": 12,
+      "wide": 4
+    },
+    "by_court_side": {
+      "even": 8,
+      "odd": 8
+    },
+    "by_player": {
+      "near": 9,
+      "far": 7
+    }
+  }
+}

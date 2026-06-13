@@ -1,0 +1,289 @@
+{
+  "job_id": "1a2e356f-d0d",
+  "status": "completed",
+  "current_phase": "tactical_fusion",
+  "phase_progress": {
+    "court_detection": 1.0,
+    "player_tracking": 1.0,
+    "rally_segmentation": 1.0,
+    "vjepa2_classification": 1.0,
+    "shot_analysis": 1.0,
+    "tactical_fusion": 1.0
+  },
+  "video_path": "/home/ubuntu/vjepa2/prolens/uploads/1a2e356f-d0d/source.mp4",
+  "video_meta": {
+    "filename": "source.mp4",
+    "duration_s": 549.31,
+    "fps": 29.0,
+    "width": 960,
+    "height": 540,
+    "codec": "h264",
+    "size_mb": 129.9
+  },
+  "court": {
+    "keypoints": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.2202029824256897,
+        "group": "baseline_far",
+        "label": "far_left"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.25125089287757874,
+        "group": "baseline_far",
+        "label": "far_singles_l"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.35758280754089355,
+        "group": "baseline_far",
+        "label": "far_center"
+      },
+      {
+        "x": 572.7837524414062,
+        "y": 252.46884155273438,
+        "confidence": 0.5088169574737549,
+        "group": "baseline_far",
+        "label": "far_singles_r"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.27066609263420105,
+        "group": "baseline_far",
+        "label": "far_right"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.33012956380844116,
+        "group": "service_far_long",
+        "label": "long_far_left"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.32846298813819885,
+        "group": "service_far_long",
+        "label": "long_far_right"
+      },
+      {
+        "x": 289.45068359375,
+        "y": 285.1092529296875,
+        "confidence": 0.8280237913131714,
+        "group": "service_far",
+        "label": "short_far_left"
+      },
+      {
+        "x": 462.98028564453125,
+        "y": 280.4297790527344,
+        "confidence": 0.9369910359382629,
+        "group": "service_far",
+        "label": "short_far_center"
+      },
+      {
+        "x": 630.8544921875,
+        "y": 288.9022521972656,
+        "confidence": 0.8398469686508179,
+        "group": "service_far",
+        "label": "short_far_right"
+      },
+      {
+        "x": 240.3306884765625,
+        "y": 299.23638916015625,
+        "confidence": 0.836513102054596,
+        "group": "net",
+        "label": "net_pole_left"
+      },
+      {
+        "x": 674.9004516601562,
+        "y": 308.6744689941406,
+        "confidence": 0.8219107985496521,
+        "group": "net",
+        "label": "net_pole_right"
+      },
+      {
+        "x": 162.55018615722656,
+        "y": 336.93951416015625,
+        "confidence": 0.8736364245414734,
+        "group": "service_near",
+        "label": "short_near_left"
+      },
+      {
+        "x": 441.90765380859375,
+        "y": 349.53466796875,
+        "confidence": 0.9504996538162231,
+        "group": "service_near",
+        "label": "short_near_center"
+      },
+      {
+        "x": 738.801025390625,
+        "y": 348.1002197265625,
+        "confidence": 0.8917469382286072,
+        "group": "service_near",
+        "label": "short_near_right"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.30137398838996887,
+        "group": "service_near_long",
+        "label": "long_near_left"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.2349051833152771,
+        "group": "service_near_long",
+        "label": "long_near_right"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.10132230073213577,
+        "group": "baseline_near",
+        "label": "near_left"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.1193484365940094,
+        "group": "baseline_near",
+        "label": "near_singles_l"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.12300342321395874,
+        "group": "baseline_near",
+        "label": "near_center"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.08492869883775711,
+        "group": "baseline_near",
+        "label": "near_singles_r"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.05007615685462952,
+        "group": "baseline_near",
+        "label": "near_right"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_near_long",
+        "label": "long_near_center"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_near_long",
+        "label": "long_near_singles_l"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_near_long",
+        "label": "long_near_singles_r"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_near",
+        "label": "short_near_singles_l"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_near",
+        "label": "short_near_singles_r"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_far",
+        "label": "short_far_singles_l"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_far",
+        "label": "short_far_singles_r"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_far_long",
+        "label": "long_far_center"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_far_long",
+        "label": "long_far_singles_l"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "confidence": 0.0,
+        "group": "service_far_long",
+        "label": "long_far_singles_r"
+      }
+    ],
+    "homography": [
+      [
+        -0.008541932637628286,
+        -0.019488497124874417,
+        7.904994891750721
+      ],
+      [
+        -0.00018870512045059243,
+        0.004723299776457311,
+        -5.594222069662326
+      ],
+      [
+        0.0000993177424655038,
+        -0.005520241224605975,
+        1.0
+      ]
+    ],
+    "reprojection_error_m": 0.0688,
+    "bbox": [
+      0.0,
+      227.8,
+      959.0,
+      539.0
+    ],
+    "auto_detected": true
+  },
+  "players": [
+    {
+      "track_id": 0,
+      "name": "Sai",
+      "court_position": "near"
+    },
+    {
+      "track_id": 1,
+      "name": "Dyan",
+      "court_position": "far"
+    }
+  ],
+  "error": null
+}

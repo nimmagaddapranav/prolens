@@ -1,0 +1,24 @@
+{
+  "job_id": "bef1ff8c-5f2",
+  "original_filename": "source.mp4",
+  "players": [
+    {
+      "name": "Pranav",
+      "court_position": "near"
+    },
+    {
+      "name": "Aarush",
+      "court_position": "far"
+    }
+  ],
+  "timestamp": "2026-03-20T19:32:30.325093+00:00",
+  "status": "unlabelled",
+  "annotation_steps": [
+    "1. Open videoPreprocessor/VideoAnnotator.html in Chrome",
+    "2. Upload raw.mp4 from this folder",
+    "3. Label rallies + shots (keyboard shortcuts) \u2192 Export \u2192 ground_truth.json",
+    "4. Save ground_truth.json into this folder",
+    "5. conda run -n vjepa2 python videoPreprocessor/clip_extractor_gt.py --ground-truth /home/ubuntu/vjepa2/prolens/videoPreprocessor/training_bank/bef1ff8c-5f2/ground_truth.json --raw-video /home/ubuntu/vjepa2/prolens/videoPreprocessor/training_bank/bef1ff8c-5f2/raw.mp4 --near-video /home/ubuntu/vjepa2/prolens/videoPreprocessor/training_bank/bef1ff8c-5f2/near.mp4 --far-video /home/ubuntu/vjepa2/prolens/videoPreprocessor/training_bank/bef1ff8c-5f2/far.mp4 --output-dir videoPreprocessor/datasets/bef1ff8c-5f2/clips/",
+    "6. conda run -n vjepa2 python videoPreprocessor/merge_datasets.py --scan-dir videoPreprocessor/datasets/ --output-dir videoPreprocessor/datasets/merged/"
+  ]
+}

@@ -1,0 +1,24 @@
+3 INPUT CLIPS (per shot)
+     │              │              │
+  raw clip      near crop      far crop
+  [B,T,C,H,W]  [B,T,C,H,W]  [B,T,C,H,W]
+     │              │              │
+     ▼              ▼              ▼
+┌──────────────────────────────────────┐
+│  V-JEPA 2 Encoder (FROZEN)           │
+│  vit_large_rope, embed_dim=1024      │
+│  Shared weights for all 3 views      │
+└──────────┬───────────┬───────────┬───┘
+           │           │           │
+    [B,T*N,D]    [B,T*N,D]    [B,T*N,D]
+           │           │           │
+           └─────┬─────┘─────┬─────┘
+                 │ CONCAT     │
+                 ▼            │
+          [B, 3*T*N, D]      │
+                 │
+    ┌────────┬───┼────┬────────┐
+    ▼        ▼   ▼    ▼        ▼
+  Head 1   Head 2  Head 3  Head 4   Head 5
+  Type     Tech   Direction Width  Court
+  12-cls   2-cls  3-cls    2-cls   2-cls

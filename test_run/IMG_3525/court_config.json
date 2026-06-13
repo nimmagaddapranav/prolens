@@ -1,0 +1,141 @@
+{
+  "detection_method": "manual_phase0",
+  "image_width": 1920,
+  "image_height": 1080,
+  "pixel_points": {
+    "short_near_center": [
+      829.0,
+      706.0
+    ],
+    "short_near_left": [
+      214.0,
+      815.0
+    ],
+    "long_near_singles_r": [
+      1753.0,
+      743.0
+    ],
+    "short_far_center": [
+      571.0,
+      649.0
+    ],
+    "short_far_singles_l": [
+      223.0,
+      689.0
+    ],
+    "long_near_center": [
+      1505.0,
+      870.0
+    ],
+    "near_center": [
+      1800.0,
+      937.0
+    ]
+  },
+  "court_points_meters": {
+    "short_near_center": [
+      3.05,
+      4.72
+    ],
+    "short_near_left": [
+      0,
+      4.72
+    ],
+    "long_near_singles_r": [
+      5.64,
+      0.76
+    ],
+    "short_far_center": [
+      3.05,
+      8.68
+    ],
+    "short_far_singles_l": [
+      0.46,
+      8.68
+    ],
+    "long_near_center": [
+      3.05,
+      0.76
+    ],
+    "near_center": [
+      3.05,
+      0
+    ]
+  },
+  "homography_pixel_to_court": [
+    [
+      -0.0018395616849331453,
+      0.0012160325494505475,
+      -0.5784284624655648
+    ],
+    [
+      0.001591801707851064,
+      0.0015132207147765598,
+      -4.289382337787337
+    ],
+    [
+      -5.2833337636775825e-05,
+      -0.0019195737838657361,
+      1.0
+    ]
+  ],
+  "homography_court_to_pixel": [
+    [
+      -540.9348710536384,
+      -8.507452439952464,
+      -349.38384199306245
+    ],
+    [
+      -109.88258906004977,
+      -150.52516754125136,
+      -709.2192120856633
+    ],
+    [
+      -0.23950713194484613,
+      -0.2893936425313726,
+      -0.3798577210224064
+    ]
+  ],
+  "court_dimensions": {
+    "length": 13.4,
+    "width_doubles": 6.1,
+    "width_singles": 5.18,
+    "singles_offset": 0.46,
+    "net_y": 6.7,
+    "short_svc_near_y": 4.72,
+    "short_svc_far_y": 8.68,
+    "long_svc_near_y": 0.76,
+    "long_svc_far_y": 12.64,
+    "cx": 3.05,
+    "net": 6.7,
+    "short_svc_near": 4.72,
+    "short_svc_far": 8.68,
+    "long_svc_near": 0.76,
+    "long_svc_far": 12.64,
+    "center_x": 3.05
+  },
+  "num_points": 7,
+  "court_corners": [
+    [
+      920,
+      1867
+    ],
+    [
+      1982,
+      749
+    ],
+    [
+      658,
+      594
+    ],
+    [
+      109,
+      640
+    ]
+  ],
+  "reprojection_error_m": 0.0379,
+  "frame_size": {
+    "width": 1920,
+    "height": 1080
+  }
+}

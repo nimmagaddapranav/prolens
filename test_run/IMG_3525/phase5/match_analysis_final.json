@@ -1,0 +1,1992 @@
+{
+  "metadata": {
+    "fps": 29.97,
+    "total_frames": 1529,
+    "duration_sec": 51.02,
+    "sources": [
+      "phase4a_vjepa2",
+      "phase3a_rule",
+      "phase2_rule",
+      "mstcn_track"
+    ],
+    "taxonomy_version": "v3_final",
+    "pipeline": "ProLens Phase 5 Fusion",
+    "scoring_method": "bwf_rally_point",
+    "winner_detection": "serve_based (Rally N winner = Rally N+1 server)"
+  },
+  "final_score": {
+    "near": 5,
+    "far": 1
+  },
+  "rallies": [
+    {
+      "start_frame": 56,
+      "end_frame": 225,
+      "confidence": "confirmed",
+      "sources": [
+        "phase4a_vjepa2",
+        "mstcn_track"
+      ],
+      "n_sources_agree": 2,
+      "idx": 1,
+      "start_sec": 1.87,
+      "end_sec": 7.51,
+      "duration_sec": 5.64,
+      "shots": [
+        {
+          "contact_frame": 92,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.4,
+          "is_serve": true,
+          "global_idx": 1,
+          "contact_sec": 3.07,
+          "shot_idx": 1,
+          "rally_idx": 1,
+          "classification": {
+            "shot_type": {
+              "prediction": "lift",
+              "confidence": 0.4
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 105,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.367,
+          "is_serve": false,
+          "global_idx": 2,
+          "contact_sec": 3.5,
+          "shot_idx": 2,
+          "rally_idx": 1,
+          "classification": {
+            "shot_type": {
+              "prediction": "lift",
+              "confidence": 0.4
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 181,
+          "player": "far",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.55,
+          "is_serve": false,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 3,
+          "contact_sec": 6.04,
+          "shot_idx": 3,
+          "rally_idx": 1,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        }
+      ],
+      "num_shots": 3,
+      "sequence": [
+        "near",
+        "near",
+        "far"
+      ],
+      "server": "near",
+      "winner": null,
+      "winner_source": "unknown",
+      "score_before": {
+        "near": 0,
+        "far": 0
+      },
+      "score_after": {
+        "near": 0,
+        "far": 0
+      },
+      "winning_shot": null
+    },
+    {
+      "start_frame": 121,
+      "end_frame": 148,
+      "confidence": "probable_mstcn_track",
+      "sources": [
+        "mstcn_track"
+      ],
+      "n_sources_agree": 1,
+      "idx": 2,
+      "start_sec": 4.04,
+      "end_sec": 4.94,
+      "duration_sec": 0.9,
+      "shots": [],
+      "num_shots": 0,
+      "sequence": [],
+      "server": null,
+      "winner": "near",
+      "winner_source": "serve_logic",
+      "score_before": {
+        "near": 0,
+        "far": 0
+      },
+      "score_after": {
+        "near": 1,
+        "far": 0
+      },
+      "winning_shot": null
+    },
+    {
+      "start_frame": 172,
+      "end_frame": 335,
+      "confidence": "probable_phase2_rule",
+      "sources": [
+        "phase2_rule"
+      ],
+      "n_sources_agree": 1,
+      "idx": 3,
+      "start_sec": 5.74,
+      "end_sec": 11.18,
+      "duration_sec": 5.44,
+      "shots": [
+        {
+          "contact_frame": 233,
+          "player": "near",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.5,
+          "is_serve": true,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 4,
+          "contact_sec": 7.77,
+          "shot_idx": 1,
+          "rally_idx": 3,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        },
+        {
+          "contact_frame": 267,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.567,
+          "is_serve": true,
+          "global_idx": 5,
+          "contact_sec": 8.91,
+          "shot_idx": 2,
+          "rally_idx": 3,
+          "classification": {
+            "shot_type": {
+              "prediction": "flick_serve",
+              "confidence": 0.567
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 287,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 3,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 286,
+          "ai_contact": 289,
+          "ai_confidence": 0.733,
+          "rule_confidence": 0.5,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 6,
+          "contact_sec": 9.58,
+          "shot_idx": 3,
+          "rally_idx": 3,
+          "classification": {
+            "shot_type": {
+              "prediction": "drop",
+              "confidence": 0.733
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 326,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 3,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 325,
+          "ai_contact": 328,
+          "ai_confidence": 0.733,
+          "rule_confidence": 0.5,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 7,
+          "contact_sec": 10.88,
+          "shot_idx": 4,
+          "rally_idx": 3,
+          "classification": {
+            "shot_type": {
+              "prediction": "lift",
+              "confidence": 0.733
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        }
+      ],
+      "num_shots": 4,
+      "sequence": [
+        "near",
+        "near",
+        "near",
+        "near"
+      ],
+      "server": "near",
+      "winner": "near",
+      "winner_source": "serve_logic",
+      "score_before": {
+        "near": 1,
+        "far": 0
+      },
+      "score_after": {
+        "near": 2,
+        "far": 0
+      },
+      "winning_shot": null
+    },
+    {
+      "start_frame": 248,
+      "end_frame": 525,
+      "confidence": "confirmed",
+      "sources": [
+        "phase4a_vjepa2",
+        "mstcn_track"
+      ],
+      "n_sources_agree": 2,
+      "idx": 4,
+      "start_sec": 8.27,
+      "end_sec": 17.52,
+      "duration_sec": 9.24,
+      "shots": [
+        {
+          "contact_frame": 361,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.9,
+          "is_serve": true,
+          "global_idx": 8,
+          "contact_sec": 12.05,
+          "shot_idx": 1,
+          "rally_idx": 4,
+          "classification": {
+            "shot_type": {
+              "prediction": "lift",
+              "confidence": 0.9
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 397,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": true,
+          "global_idx": 9,
+          "contact_sec": 13.25,
+          "shot_idx": 2,
+          "rally_idx": 4,
+          "classification": {
+            "shot_type": {
+              "prediction": "low_serve",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 424,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.3,
+          "is_serve": true,
+          "global_idx": 10,
+          "contact_sec": 14.15,
+          "shot_idx": 3,
+          "rally_idx": 4,
+          "classification": {
+            "shot_type": {
+              "prediction": "low_serve",
+              "confidence": 0.3
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 454,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 3,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 456,
+          "ai_contact": 453,
+          "ai_confidence": 1.0,
+          "rule_confidence": 0.55,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 11,
+          "contact_sec": 15.15,
+          "shot_idx": 4,
+          "rally_idx": 4,
+          "classification": {
+            "shot_type": {
+              "prediction": "lift",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 486,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": false,
+          "global_idx": 12,
+          "contact_sec": 16.22,
+          "shot_idx": 5,
+          "rally_idx": 4,
+          "classification": {
+            "shot_type": {
+              "prediction": "smash",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 516,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.567,
+          "is_serve": false,
+          "global_idx": 13,
+          "contact_sec": 17.22,
+          "shot_idx": 6,
+          "rally_idx": 4,
+          "classification": {
+            "shot_type": {
+              "prediction": "drop",
+              "confidence": 0.567
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        }
+      ],
+      "num_shots": 6,
+      "sequence": [
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near"
+      ],
+      "server": "near",
+      "winner": "near",
+      "winner_source": "last_shot_fallback",
+      "score_before": {
+        "near": 2,
+        "far": 0
+      },
+      "score_after": {
+        "near": 3,
+        "far": 0
+      },
+      "winning_shot": null
+    },
+    {
+      "start_frame": 454,
+      "end_frame": 496,
+      "confidence": "probable_phase2_rule",
+      "sources": [
+        "phase2_rule"
+      ],
+      "n_sources_agree": 1,
+      "idx": 5,
+      "start_sec": 15.15,
+      "end_sec": 16.55,
+      "duration_sec": 1.4,
+      "shots": [],
+      "num_shots": 0,
+      "sequence": [],
+      "server": null,
+      "winner": "far",
+      "winner_source": "serve_logic",
+      "score_before": {
+        "near": 3,
+        "far": 0
+      },
+      "score_after": {
+        "near": 3,
+        "far": 1
+      },
+      "winning_shot": null
+    },
+    {
+      "start_frame": 534,
+      "end_frame": 637,
+      "confidence": "confirmed",
+      "sources": [
+        "phase2_rule",
+        "mstcn_track"
+      ],
+      "n_sources_agree": 2,
+      "idx": 6,
+      "start_sec": 17.82,
+      "end_sec": 21.25,
+      "duration_sec": 3.44,
+      "shots": [
+        {
+          "contact_frame": 536,
+          "player": "far",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.55,
+          "is_serve": true,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 14,
+          "contact_sec": 17.88,
+          "shot_idx": 1,
+          "rally_idx": 6,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        },
+        {
+          "contact_frame": 561,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.7,
+          "is_serve": false,
+          "global_idx": 15,
+          "contact_sec": 18.72,
+          "shot_idx": 2,
+          "rally_idx": 6,
+          "classification": {
+            "shot_type": {
+              "prediction": "drop",
+              "confidence": 0.7
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 578,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.167,
+          "is_serve": false,
+          "global_idx": 16,
+          "contact_sec": 19.29,
+          "shot_idx": 3,
+          "rally_idx": 6,
+          "classification": {
+            "shot_type": {
+              "prediction": "drop",
+              "confidence": 0.167
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 586,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 5,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 589,
+          "ai_contact": 584,
+          "ai_confidence": 0.233,
+          "rule_confidence": 0.5,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 17,
+          "contact_sec": 19.55,
+          "shot_idx": 4,
+          "rally_idx": 6,
+          "classification": {
+            "shot_type": {
+              "prediction": "drop",
+              "confidence": 0.167
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 612,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": true,
+          "global_idx": 18,
+          "contact_sec": 20.42,
+          "shot_idx": 5,
+          "rally_idx": 6,
+          "classification": {
+            "shot_type": {
+              "prediction": "high_serve",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        }
+      ],
+      "num_shots": 5,
+      "sequence": [
+        "far",
+        "near",
+        "near",
+        "near",
+        "near"
+      ],
+      "server": "far",
+      "winner": "near",
+      "winner_source": "serve_logic",
+      "score_before": {
+        "near": 3,
+        "far": 1
+      },
+      "score_after": {
+        "near": 4,
+        "far": 1
+      },
+      "winning_shot": null
+    },
+    {
+      "start_frame": 621,
+      "end_frame": 1528,
+      "confidence": "all_confirmed",
+      "sources": [
+        "phase4a_vjepa2",
+        "phase2_rule",
+        "mstcn_track"
+      ],
+      "n_sources_agree": 3,
+      "idx": 7,
+      "start_sec": 20.72,
+      "end_sec": 50.98,
+      "duration_sec": 30.26,
+      "shots": [
+        {
+          "contact_frame": 660,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.6,
+          "is_serve": true,
+          "global_idx": 19,
+          "contact_sec": 22.02,
+          "shot_idx": 1,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "high_serve",
+              "confidence": 0.6
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 692,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": true,
+          "global_idx": 20,
+          "contact_sec": 23.09,
+          "shot_idx": 2,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "low_serve",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 721,
+          "player": "far",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.55,
+          "is_serve": false,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 21,
+          "contact_sec": 24.06,
+          "shot_idx": 3,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        },
+        {
+          "contact_frame": 767,
+          "player": "far",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.5,
+          "is_serve": false,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 22,
+          "contact_sec": 25.59,
+          "shot_idx": 4,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        },
+        {
+          "contact_frame": 832,
+          "player": "near",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.5,
+          "is_serve": false,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 23,
+          "contact_sec": 27.76,
+          "shot_idx": 5,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        },
+        {
+          "contact_frame": 882,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 7,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 879,
+          "ai_contact": 886,
+          "ai_confidence": 0.4,
+          "rule_confidence": 0.5,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 24,
+          "contact_sec": 29.43,
+          "shot_idx": 6,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "low_serve",
+              "confidence": 0.4
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 901,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 4,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 903,
+          "ai_contact": 899,
+          "ai_confidence": 0.5,
+          "rule_confidence": 0.5,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 25,
+          "contact_sec": 30.06,
+          "shot_idx": 7,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "low_serve",
+              "confidence": 0.4
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 928,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.8,
+          "is_serve": true,
+          "global_idx": 26,
+          "contact_sec": 30.96,
+          "shot_idx": 8,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "high_serve",
+              "confidence": 0.8
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 973,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": false,
+          "global_idx": 27,
+          "contact_sec": 32.47,
+          "shot_idx": 9,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "clear",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1023,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 1,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 1024,
+          "ai_contact": 1023,
+          "ai_confidence": 0.833,
+          "rule_confidence": 0.55,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 28,
+          "contact_sec": 34.13,
+          "shot_idx": 10,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "drop",
+              "confidence": 0.833
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1041,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.333,
+          "is_serve": false,
+          "global_idx": 29,
+          "contact_sec": 34.73,
+          "shot_idx": 11,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "net_shot",
+              "confidence": 0.333
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1065,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": false,
+          "global_idx": 30,
+          "contact_sec": 35.54,
+          "shot_idx": 12,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "clear",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1110,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": false,
+          "global_idx": 31,
+          "contact_sec": 37.04,
+          "shot_idx": 13,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "clear",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1155,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": false,
+          "global_idx": 32,
+          "contact_sec": 38.54,
+          "shot_idx": 14,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "net_shot",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1190,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.433,
+          "is_serve": false,
+          "global_idx": 33,
+          "contact_sec": 39.71,
+          "shot_idx": 15,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "net_shot",
+              "confidence": 0.433
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1212,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 0.167,
+          "is_serve": false,
+          "global_idx": 34,
+          "contact_sec": 40.44,
+          "shot_idx": 16,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "net_shot",
+              "confidence": 0.167
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1226,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 8,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 1222,
+          "ai_contact": 1230,
+          "ai_confidence": 0.867,
+          "rule_confidence": 0.55,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 35,
+          "contact_sec": 40.91,
+          "shot_idx": 17,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "net_shot",
+              "confidence": 0.167
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1243,
+          "player": "far",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.5,
+          "is_serve": false,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 36,
+          "contact_sec": 41.47,
+          "shot_idx": 18,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "smash",
+              "confidence": 0.867
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1259,
+          "player": "near",
+          "confidence": "ai_only",
+          "sources": [
+            "vjepa2"
+          ],
+          "ai_confidence": 1.0,
+          "is_serve": false,
+          "global_idx": 37,
+          "contact_sec": 42.01,
+          "shot_idx": 19,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "block",
+              "confidence": 1.0
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1288,
+          "player": "near",
+          "confidence": "confirmed",
+          "fusion_distance": 4,
+          "sources": [
+            "rule_based",
+            "vjepa2"
+          ],
+          "rule_contact": 1290,
+          "ai_contact": 1286,
+          "ai_confidence": 0.667,
+          "rule_confidence": 0.5,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "is_serve": false,
+          "global_idx": 38,
+          "contact_sec": 42.98,
+          "shot_idx": 20,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": "drive",
+              "confidence": 0.667
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "mstcn_s3_lane3"
+          }
+        },
+        {
+          "contact_frame": 1367,
+          "player": "far",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.5,
+          "is_serve": false,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 39,
+          "contact_sec": 45.61,
+          "shot_idx": 21,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        },
+        {
+          "contact_frame": 1391,
+          "player": "near",
+          "confidence": "rule_only",
+          "sources": [
+            "rule_based"
+          ],
+          "rule_confidence": 0.5,
+          "is_serve": false,
+          "shot_type": "lift",
+          "shot_type_confidence": 0.303,
+          "shot_type_source": "mstcn_s3",
+          "global_idx": 40,
+          "contact_sec": 46.41,
+          "shot_idx": 22,
+          "rally_idx": 7,
+          "classification": {
+            "shot_type": {
+              "prediction": null,
+              "confidence": null
+            },
+            "technique": {
+              "prediction": null,
+              "confidence": null
+            },
+            "direction": {
+              "prediction": null,
+              "confidence": null
+            },
+            "width": {
+              "prediction": null,
+              "confidence": null
+            },
+            "court_side": {
+              "prediction": null,
+              "confidence": null
+            },
+            "source": "unclassified"
+          }
+        }
+      ],
+      "num_shots": 22,
+      "sequence": [
+        "near",
+        "near",
+        "far",
+        "far",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "near",
+        "far",
+        "near",
+        "near",
+        "far",
+        "near"
+      ],
+      "server": "near",
+      "winner": "near",
+      "winner_source": "last_shot_fallback",
+      "score_before": {
+        "near": 4,
+        "far": 1
+      },
+      "score_after": {
+        "near": 5,
+        "far": 1
+      },
+      "winning_shot": null
+    },
+    {
+      "start_frame": 1006,
+      "end_frame": 1045,
+      "confidence": "probable_phase2_rule",
+      "sources": [
+        "phase2_rule"
+      ],
+      "n_sources_agree": 1,
+      "idx": 8,
+      "start_sec": 33.57,
+      "end_sec": 34.87,
+      "duration_sec": 1.3,
+      "shots": [],
+      "num_shots": 0,
+      "sequence": [],
+      "server": null,
+      "winner": null,
+      "winner_source": "last_rally_unconfirmed",
+      "score_before": {
+        "near": 5,
+        "far": 1
+      },
+      "score_after": {
+        "near": 5,
+        "far": 1
+      },
+      "winning_shot": null
+    }
+  ],
+  "breaks": [
+    {
+      "idx": 1,
+      "start_frame": 0,
+      "end_frame": 56,
+      "start_sec": 0.0,
+      "end_sec": 1.87,
+      "duration_sec": 1.87
+    },
+    {
+      "idx": 2,
+      "start_frame": 148,
+      "end_frame": 172,
+      "start_sec": 4.94,
+      "end_sec": 5.74,
+      "duration_sec": 0.8
+    },
+    {
+      "idx": 3,
+      "start_frame": 225,
+      "end_frame": 248,
+      "start_sec": 7.51,
+      "end_sec": 8.27,
+      "duration_sec": 0.77
+    },
+    {
+      "idx": 4,
+      "start_frame": 335,
+      "end_frame": 454,
+      "start_sec": 11.18,
+      "end_sec": 15.15,
+      "duration_sec": 3.97
+    },
+    {
+      "idx": 5,
+      "start_frame": 525,
+      "end_frame": 534,
+      "start_sec": 17.52,
+      "end_sec": 17.82,
+      "duration_sec": 0.3
+    },
+    {
+      "idx": 6,
+      "start_frame": 637,
+      "end_frame": 1006,
+      "start_sec": 21.25,
+      "end_sec": 33.57,
+      "duration_sec": 12.31
+    }
+  ],
+  "summary": {
+    "total_rallies": 8,
+    "total_breaks": 6,
+    "total_shots": 40,
+    "final_score": {
+      "near": 5,
+      "far": 1
+    },
+    "by_type": {
+      "lift": 5,
+      "flick_serve": 1,
+      "drop": 6,
+      "low_serve": 5,
+      "smash": 2,
+      "high_serve": 3,
+      "clear": 3,
+      "net_shot": 5,
+      "block": 1,
+      "drive": 1
+    },
+    "by_technique": {},
+    "by_direction": {},
+    "by_player": {
+      "near": 34,
+      "far": 6
+    },
+    "confidence_breakdown": {
+      "confirmed": 9,
+      "rule_only": 9,
+      "ai_only": 22,
+      "single_source": 0
+    },
+    "rally_stats": {
+      "avg_duration_sec": 7.2,
+      "avg_shots_per_rally": 5.0
+    }
+  },
+  "ground_truth_comparison": {
+    "rally_detection": {
+      "gt_rallies": 4,
+      "fused_rallies": 8,
+      "confirmed": 3,
+      "frame_precision": 0.6213,
+      "frame_recall": 1.0,
+      "frame_f1": 0.7664
+    },
+    "shot_detection": {
+      "gt_shots": 16,
+      "fused_shots": 40,
+      "confirmed": 9,
+      "rule_only": 9,
+      "ai_only": 22,
+      "true_positives": 11,
+      "false_positives": 29,
+      "false_negatives": 5,
+      "precision": 0.275,
+      "recall": 0.6875,
+      "f1": 0.3929,
+      "player_accuracy": 0.8182
+    }
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "total_rallies": 6,
+    "total_shots_detected": 18,
+    "fps": 29,
+    "detection_config": {
+      "fusion_window": 3,
+      "min_shot_gap": 20,
+      "serve_window": 20,
+      "reversal_min_speed": 3.0,
+      "wrist_spike_thresh": 20.0,
+      "wrist_serve_thresh": 15.0,
+      "proximity_expand": 60
+    }
+  },
+  "shots": [
+    {
+      "shot_idx": 1,
+      "rally_idx": 1,
+      "contact_frame": 181,
+      "contact_time_sec": 6.241,
+      "player": "far",
+      "is_serve": true,
+      "confidence": 0.55,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        165,
+        197
+      ],
+      "context": {
+        "body_angle": 139.8,
+        "leg_stretch": 0.0,
+        "trunk_flexion": 0.0,
+        "arm_height": "below_hip",
+        "foot_point": [
+          380.2483215332031,
+          626.03564453125
+        ]
+      }
+    },
+    {
+      "shot_idx": 2,
+      "rally_idx": 1,
+      "contact_frame": 233,
+      "contact_time_sec": 8.034,
+      "player": "near",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        217,
+        249
+      ],
+      "context": {
+        "body_angle": -0.6,
+        "leg_stretch": 35.6,
+        "trunk_flexion": 175.9,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          913.8499755859375,
+          915.1380615234375
+        ]
+      }
+    },
+    {
+      "shot_idx": 3,
+      "rally_idx": 1,
+      "contact_frame": 286,
+      "contact_time_sec": 9.862,
+      "player": "far",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        270,
+        302
+      ],
+      "context": {
+        "body_angle": 1.5,
+        "leg_stretch": 20.2,
+        "trunk_flexion": 171.2,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          477.9720458984375,
+          633.3317260742188
+        ]
+      }
+    },
+    {
+      "shot_idx": 4,
+      "rally_idx": 1,
+      "contact_frame": 325,
+      "contact_time_sec": 11.207,
+      "player": "near",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        309,
+        341
+      ],
+      "context": {
+        "body_angle": 4.3,
+        "leg_stretch": 18.4,
+        "trunk_flexion": 179.5,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          894.4949951171875,
+          896.670654296875
+        ]
+      }
+    },
+    {
+      "shot_idx": 5,
+      "rally_idx": 2,
+      "contact_frame": 456,
+      "contact_time_sec": 15.724,
+      "player": "far",
+      "is_serve": true,
+      "confidence": 0.55,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        440,
+        472
+      ],
+      "context": {
+        "body_angle": 12.2,
+        "leg_stretch": 31.0,
+        "trunk_flexion": 169.1,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          646.0900268554688,
+          647.30224609375
+        ]
+      }
+    },
+    {
+      "shot_idx": 6,
+      "rally_idx": 3,
+      "contact_frame": 536,
+      "contact_time_sec": 18.483,
+      "player": "far",
+      "is_serve": true,
+      "confidence": 0.55,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        520,
+        552
+      ],
+      "context": {
+        "body_angle": 4.5,
+        "leg_stretch": 11.7,
+        "trunk_flexion": 178.3,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          557.9309692382812,
+          639.2435302734375
+        ]
+      }
+    },
+    {
+      "shot_idx": 7,
+      "rally_idx": 3,
+      "contact_frame": 589,
+      "contact_time_sec": 20.31,
+      "player": "far",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        573,
+        605
+      ],
+      "context": {
+        "body_angle": 1.0,
+        "leg_stretch": 26.8,
+        "trunk_flexion": 172.5,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          447.9945373535156,
+          644.4647216796875
+        ]
+      }
+    },
+    {
+      "shot_idx": 8,
+      "rally_idx": 4,
+      "contact_frame": 721,
+      "contact_time_sec": 24.862,
+      "player": "far",
+      "is_serve": true,
+      "confidence": 0.55,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        705,
+        737
+      ],
+      "context": {
+        "body_angle": -28.1,
+        "leg_stretch": 11.1,
+        "trunk_flexion": 136.5,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          440.5389404296875,
+          657.9070434570312
+        ]
+      }
+    },
+    {
+      "shot_idx": 9,
+      "rally_idx": 4,
+      "contact_frame": 767,
+      "contact_time_sec": 26.448,
+      "player": "far",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        751,
+        783
+      ],
+      "context": {
+        "body_angle": -12.2,
+        "leg_stretch": 6.5,
+        "trunk_flexion": 137.6,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          535.8670654296875,
+          661.4413452148438
+        ]
+      }
+    },
+    {
+      "shot_idx": 10,
+      "rally_idx": 4,
+      "contact_frame": 832,
+      "contact_time_sec": 28.69,
+      "player": "near",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        816,
+        848
+      ],
+      "context": {
+        "body_angle": -0.1,
+        "leg_stretch": 36.3,
+        "trunk_flexion": 171.1,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          1064.0439453125,
+          663.783447265625
+        ]
+      }
+    },
+    {
+      "shot_idx": 11,
+      "rally_idx": 4,
+      "contact_frame": 879,
+      "contact_time_sec": 30.31,
+      "player": "far",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        863,
+        895
+      ],
+      "context": {
+        "body_angle": 0.4,
+        "leg_stretch": 5.4,
+        "trunk_flexion": 169.3,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          540.6429443359375,
+          622.8779907226562
+        ]
+      }
+    },
+    {
+      "shot_idx": 12,
+      "rally_idx": 4,
+      "contact_frame": 903,
+      "contact_time_sec": 31.138,
+      "player": "near",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        887,
+        919
+      ],
+      "context": {
+        "body_angle": 0.5,
+        "leg_stretch": 48.5,
+        "trunk_flexion": 177.6,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          962.895751953125,
+          774.5938110351562
+        ]
+      }
+    },
+    {
+      "shot_idx": 13,
+      "rally_idx": 5,
+      "contact_frame": 1024,
+      "contact_time_sec": 35.31,
+      "player": "far",
+      "is_serve": true,
+      "confidence": 0.55,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        1008,
+        1040
+      ],
+      "context": {
+        "body_angle": 2.9,
+        "leg_stretch": 20.1,
+        "trunk_flexion": 175.2,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          506.54656982421875,
+          617.8178100585938
+        ]
+      }
+    },
+    {
+      "shot_idx": 14,
+      "rally_idx": 6,
+      "contact_frame": 1222,
+      "contact_time_sec": 42.138,
+      "player": "far",
+      "is_serve": true,
+      "confidence": 0.55,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        1206,
+        1238
+      ],
+      "context": {
+        "body_angle": 17.9,
+        "leg_stretch": 24.9,
+        "trunk_flexion": 140.2,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          606.1226806640625,
+          627.1595458984375
+        ]
+      }
+    },
+    {
+      "shot_idx": 15,
+      "rally_idx": 6,
+      "contact_frame": 1243,
+      "contact_time_sec": 42.862,
+      "player": "far",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        1227,
+        1259
+      ],
+      "context": {
+        "body_angle": -18.9,
+        "leg_stretch": 41.5,
+        "trunk_flexion": 172.7,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          566.4656982421875,
+          616.7210693359375
+        ]
+      }
+    },
+    {
+      "shot_idx": 16,
+      "rally_idx": 6,
+      "contact_frame": 1290,
+      "contact_time_sec": 44.483,
+      "player": "near",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        1274,
+        1306
+      ],
+      "context": {
+        "body_angle": 24.3,
+        "leg_stretch": 19.0,
+        "trunk_flexion": 131.0,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          1060.3917236328125,
+          710.7970581054688
+        ]
+      }
+    },
+    {
+      "shot_idx": 17,
+      "rally_idx": 6,
+      "contact_frame": 1367,
+      "contact_time_sec": 47.138,
+      "player": "far",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        1351,
+        1383
+      ],
+      "context": {
+        "body_angle": -14.2,
+        "leg_stretch": 55.4,
+        "trunk_flexion": 154.7,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          585.6353759765625,
+          612.4415893554688
+        ]
+      }
+    },
+    {
+      "shot_idx": 18,
+      "rally_idx": 6,
+      "contact_frame": 1391,
+      "contact_time_sec": 47.966,
+      "player": "near",
+      "is_serve": false,
+      "confidence": 0.5,
+      "detection_signals": {
+        "shuttle_reversal": false,
+        "wrist_spike": true,
+        "shuttle_proximity": false
+      },
+      "clip_range": [
+        1375,
+        1407
+      ],
+      "context": {
+        "body_angle": -29.6,
+        "leg_stretch": 0.0,
+        "trunk_flexion": 0.0,
+        "arm_height": "hip_to_shoulder",
+        "foot_point": [
+          1302.23291015625,
+          745.6869506835938
+        ]
+      }
+    }
+  ]
+}

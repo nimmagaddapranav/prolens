@@ -1,0 +1,146 @@
+[
+  {
+    "contact_frame": 128,
+    "shot_type": "flick_serve",
+    "player": "near",
+    "clip_start": 109,
+    "clip_end": 168,
+    "shot_idx": 1,
+    "is_serve": true
+  },
+  {
+    "contact_frame": 176,
+    "shot_type": "smash",
+    "player": "far",
+    "clip_start": 168,
+    "clip_end": 194,
+    "shot_idx": 2,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 407,
+    "shot_type": "low_serve",
+    "player": "near",
+    "clip_start": 386,
+    "clip_end": 451,
+    "shot_idx": 1,
+    "is_serve": true
+  },
+  {
+    "contact_frame": 463,
+    "shot_type": "lift",
+    "player": "far",
+    "clip_start": 451,
+    "clip_end": 487,
+    "shot_idx": 2,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 682,
+    "shot_type": "low_serve",
+    "player": "near",
+    "clip_start": 661,
+    "clip_end": 724,
+    "shot_idx": 1,
+    "is_serve": true
+  },
+  {
+    "contact_frame": 733,
+    "shot_type": "net_shot",
+    "player": "far",
+    "clip_start": 724,
+    "clip_end": 751,
+    "shot_idx": 2,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 764,
+    "shot_type": "lift",
+    "player": "near",
+    "clip_start": 751,
+    "clip_end": 792,
+    "shot_idx": 3,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 804,
+    "shot_type": "drop",
+    "player": "far",
+    "clip_start": 792,
+    "clip_end": 830,
+    "shot_idx": 4,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 836,
+    "shot_type": "smash",
+    "player": "near",
+    "clip_start": 830,
+    "clip_end": 849,
+    "shot_idx": 5,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 1176,
+    "shot_type": "flick_serve",
+    "player": "near",
+    "clip_start": 1150,
+    "clip_end": 1228,
+    "shot_idx": 1,
+    "is_serve": true
+  },
+  {
+    "contact_frame": 1239,
+    "shot_type": "drop",
+    "player": "far",
+    "clip_start": 1228,
+    "clip_end": 1262,
+    "shot_idx": 2,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 1273,
+    "shot_type": "net_shot",
+    "player": "near",
+    "clip_start": 1262,
+    "clip_end": 1295,
+    "shot_idx": 3,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 1304,
+    "shot_type": "lift",
+    "player": "far",
+    "clip_start": 1295,
+    "clip_end": 1323,
+    "shot_idx": 4,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 1336,
+    "shot_type": "clear",
+    "player": "near",
+    "clip_start": 1323,
+    "clip_end": 1362,
+    "shot_idx": 5,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 1369,
+    "shot_type": "smash",
+    "player": "far",
+    "clip_start": 1362,
+    "clip_end": 1384,
+    "shot_idx": 6,
+    "is_serve": false
+  },
+  {
+    "contact_frame": 1398,
+    "shot_type": "block",
+    "player": "near",
+    "clip_start": 1384,
+    "clip_end": 1428,
+    "shot_idx": 7,
+    "is_serve": false
+  }
+]

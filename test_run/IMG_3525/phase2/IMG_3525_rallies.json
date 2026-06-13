@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "source_tracks": "IMG_3525_tracks_players.json",
+    "fps": 29,
+    "total_frames": 1529,
+    "total_duration_sec": 52.69,
+    "detection_params": {
+      "break_threshold": 0.2,
+      "rally_threshold": 0.05,
+      "min_break_sec": 1.0,
+      "min_rally_sec": 1.0,
+      "merge_gap_sec": 1.0,
+      "smoothing_window": 5
+    },
+    "signals_used": [
+      "court_space_displacement (meters via homography)",
+      "ready_position_detection (base proximity)",
+      "inter_player_distance",
+      "net_approach_detection",
+      "service_box_diagonal",
+      "walking_vs_explosive_classifier",
+      "body_angle_deviation_from_upright",
+      "joint_angular_velocity",
+      "arm_raised_pre_serve",
+      "torso_dynamics",
+      "bbox_area_change",
+      "frame_differencing (court-masked)"
+    ]
+  },
+  "summary": {
+    "total_rallies": 6,
+    "total_rally_time_sec": 29.45,
+    "avg_rally_duration_sec": 4.91,
+    "near_serves": 2,
+    "far_serves": 4
+  },
+  "rallies": [
+    {
+      "rally_idx": 1,
+      "start_frame": 172,
+      "end_frame": 335,
+      "start_sec": 5.931,
+      "end_sec": 11.552,
+      "duration_sec": 5.62,
+      "server": "far",
+      "server_confidence": 0.3,
+      "avg_break_score": 0.089,
+      "peak_energy": 0.709
+    },
+    {
+      "rally_idx": 2,
+      "start_frame": 454,
+      "end_frame": 496,
+      "start_sec": 15.655,
+      "end_sec": 17.103,
+      "duration_sec": 1.45,
+      "server": "far",
+      "server_confidence": 0.3,
+      "avg_break_score": 0.075,
+      "peak_energy": 0.582
+    },
+    {
+      "rally_idx": 3,
+      "start_frame": 534,
+      "end_frame": 606,
+      "start_sec": 18.414,
+      "end_sec": 20.897,
+      "duration_sec": 2.48,
+      "server": "near",
+      "server_confidence": 0.3,
+      "avg_break_score": 0.083,
+      "peak_energy": 0.62
+    },
+    {
+      "rally_idx": 4,
+      "start_frame": 719,
+      "end_frame": 947,
+      "start_sec": 24.793,
+      "end_sec": 32.655,
+      "duration_sec": 7.86,
+      "server": "near",
+      "server_confidence": 0.3,
+      "avg_break_score": 0.078,
+      "peak_energy": 0.641
+    },
+    {
+      "rally_idx": 5,
+      "start_frame": 1006,
+      "end_frame": 1045,
+      "start_sec": 34.69,
+      "end_sec": 36.034,
+      "duration_sec": 1.34,
+      "server": "far",
+      "server_confidence": 0.3,
+      "avg_break_score": 0.108,
+      "peak_energy": 0.493
+    },
+    {
+      "rally_idx": 6,
+      "start_frame": 1218,
+      "end_frame": 1528,
+      "start_sec": 42.0,
+      "end_sec": 52.69,
+      "duration_sec": 10.69,
+      "server": "far",
+      "server_confidence": 0.3,
+      "avg_break_score": 0.067,
+      "peak_energy": 0.753
+    }
+  ]
+}

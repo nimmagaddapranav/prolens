@@ -1,0 +1,95 @@
+{
+  "job_id": "c1a1bf19-e5d",
+  "status": "failed",
+  "current_phase": "rally_segmentation",
+  "phase_progress": {
+    "court_detection": 1.0,
+    "player_tracking": 1.0,
+    "rally_segmentation": 0.14166666666666666,
+    "vjepa2_classification": 0.0,
+    "shot_analysis": 0.0,
+    "tactical_fusion": 0.0
+  },
+  "video_path": "/home/ubuntu/vjepa2/prolens/uploads/c1a1bf19-e5d/source.mp4",
+  "video_meta": {
+    "filename": "source.mp4",
+    "duration_s": 531.55,
+    "fps": 29.97,
+    "width": 640,
+    "height": 360,
+    "codec": "h264",
+    "size_mb": 49.1
+  },
+  "court": {
+    "keypoints": [
+      {
+        "x": 308.0,
+        "y": 338.0,
+        "confidence": 1.0,
+        "group": "long_svc_near",
+        "label": "long_near_center"
+      },
+      {
+        "x": 489.0,
+        "y": 233.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_right"
+      },
+      {
+        "x": 120.0,
+        "y": 226.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_left"
+      },
+      {
+        "x": 426.0,
+        "y": 198.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_right"
+      },
+      {
+        "x": 183.0,
+        "y": 191.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_left"
+      }
+    ],
+    "homography": [
+      [
+        -0.013857164585785411,
+        -0.02633421074845034,
+        7.576050441021438
+      ],
+      [
+        0.0004097700627131606,
+        0.02627993492173036,
+        -10.43114615338517
+      ],
+      [
+        0.00037816107708786887,
+        -0.008809663375335607,
+        1.0
+      ]
+    ],
+    "reprojection_error_m": 0.0401,
+    "bbox": null,
+    "auto_detected": false
+  },
+  "players": [
+    {
+      "track_id": 0,
+      "name": "sai",
+      "court_position": "near"
+    },
+    {
+      "track_id": 1,
+      "name": "dyan",
+      "court_position": "far"
+    }
+  ],
+  "error": "RuntimeError: Command failed (1): es/torch/nn/modules/conv.py\", line 375, in forward\n    return self._conv_forward(input, self.weight, self.bias)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/miniconda3/envs/vjepa2/lib/python3.12/site-packages/torch/nn/modules/conv.py\", line 370, in _conv_forward\n    return F.conv1d(\n           ^^^^^^^^^\nRuntimeError: Given groups=1, weight of size [64, 266, 1], expected input[1, 261, 15930] to have 266 channels, but got 261 channels instead\n\nERROR conda.cli.main_run:execute(127): `conda run python /home/ubuntu/vjepa2/prolens/experiments/exp007_rtmpose/mstcn_inference.py --tracks /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/phase1/source_tracks_players.json --court /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/court_config.json --output /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/mstcn_track/source_mstcn_shots.json --shuttle /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/phase2/source_shuttle_filtered.csv` failed. (See above for error)\n\nin_run:execute(127): `conda run python /home/ubuntu/vjepa2/prolens/experiments/exp007_rtmpose/mstcn_inference.py --tracks /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/phase1/source_tracks_players.json --court /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/court_config.json --output /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/mstcn_track/source_mstcn_shots.json --shuttle /home/ubuntu/vjepa2/prolens/results/c1a1bf19-e5d/phase2/source_shuttle_filtered.csv` failed. (See above for error)\n\n"
+}

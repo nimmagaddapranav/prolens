@@ -1,0 +1,34 @@
+Within each rally, slide a window:
+
+Rally: ═══════════════════════════════════════════════
+Shots:      ▲         ▲              ▲         ▲
+         shot 1    shot 2         shot 3    shot 4
+
+Windows: [w1][w2][w3][w4][w5][w6][w7][w8][w9]...
+Labels:   no  no SHOT  no  no  SHOT  no SHOT  no
+
+V-JEPA 2 classifies: "shot_happening" vs "no_shot"
+Post-process: find PEAKS in shot probability → shot moments
+Each peak = one detected shot + assign player (near/far)
+
+
+
+************************************************************************
+RALLY DETECTION (4A):              SHOT DETECTION (4B):
+─────────────────────              ──────────────────────
+Long events (3-12 seconds)         Short events (~1-2 seconds)
+Binary: rally or break             Sparse: most frames are NOT shots
+Clear visual difference            Subtle: shot vs mid-rally movement
+~50% of frames are rallies         ~15% of frames contain shots
+
+************************************************************************
+
+PHASE 4A (rally):                   PHASE 4B (shot):
+──────────────────                   ──────────────────
+Binary: rally / break                3-class: no_shot / near_shot / far_shot
+Large stride (8 frames)              Fine stride (4 for training, 2 for inference)
+Windows over ENTIRE video            Windows only WITHIN rallies
+Smooth + threshold → segments        Peak detection → shot moments
+                                     3:1 negative sampling (balance sparse events)
+                                     Min 0.5s between shots (prevents duplicates)
+

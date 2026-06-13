@@ -1,0 +1,232 @@
+{
+  "shot_idx": 18,
+  "rally_idx": 6,
+  "contact_frame": 1391,
+  "contact_time_sec": 47.966,
+  "player": "near",
+  "is_serve": false,
+  "confidence": 0.5,
+  "clip_frames": [
+    1375,
+    1407
+  ],
+  "clip_duration_sec": 1.138,
+  "frames_written": 33,
+  "detection_signals": {
+    "shuttle_reversal": false,
+    "wrist_spike": true,
+    "shuttle_proximity": false
+  },
+  "context": {
+    "body_angle": -29.6,
+    "leg_stretch": 0.0,
+    "trunk_flexion": 0.0,
+    "arm_height": "hip_to_shoulder",
+    "foot_point": [
+      1302.23291015625,
+      745.6869506835938
+    ]
+  },
+  "video_source": "IMG_3525.mp4",
+  "clip_path": "shot_018.mp4",
+  "pose_timeline": [
+    {
+      "frame": 1375,
+      "body_angle": 8.3,
+      "leg_spread": 131.9,
+      "trunk_flexion": 144.6
+    },
+    {
+      "frame": 1376,
+      "body_angle": 3.4,
+      "leg_spread": 138.9,
+      "trunk_flexion": 151.7
+    },
+    {
+      "frame": 1377,
+      "body_angle": -4.1,
+      "leg_spread": 151.4,
+      "trunk_flexion": 163.2
+    },
+    {
+      "frame": 1378,
+      "body_angle": -7.4,
+      "leg_spread": 151.3,
+      "trunk_flexion": 166.0
+    },
+    {
+      "frame": 1379,
+      "body_angle": -8.3,
+      "leg_spread": 149.6,
+      "trunk_flexion": 168.8
+    },
+    {
+      "frame": 1380,
+      "body_angle": -10.4,
+      "leg_spread": 148.0,
+      "trunk_flexion": 174.0
+    },
+    {
+      "frame": 1381,
+      "body_angle": -15.5,
+      "leg_spread": 140.9,
+      "trunk_flexion": 172.2
+    },
+    {
+      "frame": 1382,
+      "body_angle": -20.4,
+      "leg_spread": 135.7,
+      "trunk_flexion": 158.3
+    },
+    {
+      "frame": 1383,
+      "body_angle": -24.9,
+      "leg_spread": 127.3,
+      "trunk_flexion": 160.7
+    },
+    {
+      "frame": 1384,
+      "body_angle": -27.8,
+      "leg_spread": 116.7,
+      "trunk_flexion": 157.6
+    },
+    {
+      "frame": 1385,
+      "body_angle": -31.5,
+      "leg_spread": 100.1,
+      "trunk_flexion": 149.8
+    },
+    {
+      "frame": 1386,
+      "body_angle": -35.6,
+      "leg_spread": 79.8,
+      "trunk_flexion": 142.2
+    },
+    {
+      "frame": 1387,
+      "body_angle": -36.6,
+      "leg_spread": 59.8,
+      "trunk_flexion": 136.8
+    },
+    {
+      "frame": 1388,
+      "body_angle": -34.4,
+      "leg_spread": 41.4,
+      "trunk_flexion": 132.1
+    },
+    {
+      "frame": 1389,
+      "body_angle": -30.5,
+      "leg_spread": 25.2,
+      "trunk_flexion": 128.2
+    },
+    {
+      "frame": 1390,
+      "body_angle": -29.1,
+      "leg_spread": 0,
+      "trunk_flexion": 0
+    },
+    {
+      "frame": 1391,
+      "body_angle": -29.6,
+      "leg_spread": 0,
+      "trunk_flexion": 0
+    },
+    {
+      "frame": 1392,
+      "body_angle": -31.0,
+      "leg_spread": 0,
+      "trunk_flexion": 0
+    },
+    {
+      "frame": 1393,
+      "body_angle": -30.7,
+      "leg_spread": 0,
+      "trunk_flexion": 0
+    },
+    {
+      "frame": 1394,
+      "body_angle": -32.0,
+      "leg_spread": 27.3,
+      "trunk_flexion": 111.9
+    },
+    {
+      "frame": 1395,
+      "body_angle": -32.3,
+      "leg_spread": 34.6,
+      "trunk_flexion": 117.2
+    },
+    {
+      "frame": 1396,
+      "body_angle": -29.0,
+      "leg_spread": 35.9,
+      "trunk_flexion": 118.3
+    },
+    {
+      "frame": 1397,
+      "body_angle": -27.0,
+      "leg_spread": 38.0,
+      "trunk_flexion": 118.5
+    },
+    {
+      "frame": 1398,
+      "body_angle": -22.1,
+      "leg_spread": 40.9,
+      "trunk_flexion": 127.6
+    },
+    {
+      "frame": 1399,
+      "body_angle": -15.8,
+      "leg_spread": 37.8,
+      "trunk_flexion": 139.2
+    },
+    {
+      "frame": 1400,
+      "body_angle": -11.4,
+      "leg_spread": 49.6,
+      "trunk_flexion": 140.9
+    },
+    {
+      "frame": 1401,
+      "body_angle": -14.1,
+      "leg_spread": 52.0,
+      "trunk_flexion": 133.6
+    },
+    {
+      "frame": 1402,
+      "body_angle": -15.7,
+      "leg_spread": 52.7,
+      "trunk_flexion": 127.8
+    },
+    {
+      "frame": 1403,
+      "body_angle": -11.5,
+      "leg_spread": 59.1,
+      "trunk_flexion": 138.8
+    },
+    {
+      "frame": 1404,
+      "body_angle": -8.9,
+      "leg_spread": 70.7,
+      "trunk_flexion": 146.9
+    },
+    {
+      "frame": 1405,
+      "body_angle": -1.1,
+      "leg_spread": 89.5,
+      "trunk_flexion": 164.7
+    },
+    {
+      "frame": 1406,
+      "body_angle": 3.4,
+      "leg_spread": 101.3,
+      "trunk_flexion": 177.1
+    },
+    {
+      "frame": 1407,
+      "body_angle": 7.7,
+      "leg_spread": 98.7,
+      "trunk_flexion": 172.8
+    }
+  ]
+}

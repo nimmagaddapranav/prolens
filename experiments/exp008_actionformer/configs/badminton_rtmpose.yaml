@@ -1,0 +1,59 @@
+dataset_name: badminton
+train_split: ['training']
+val_split: ['validation']
+dataset: {
+  json_file: ./data/badminton/annotations/badminton_anno.json,
+  feat_folder: ./data/badminton/features,
+  file_prefix: "",
+  file_ext: .npy,
+  num_classes: 12,
+  input_dim: 277,
+  feat_stride: 1,
+  num_frames: 1,
+  trunc_thresh: 0.5,
+  crop_ratio: [0.9, 1.0],
+  # must be divisible by largest combined stride: fpn_stride=32 * (win//2)*2 = 32*8 = 256
+  max_seq_len: 16128,
+}
+model: {
+  fpn_type: identity,
+  # backbone_arch[-1]=5 gives 6 FPN levels (strides 1,2,4,8,16,32) matching 6 regression ranges
+  backbone_arch: [2, 2, 5],
+  scale_factor: 2,
+  # regression ranges in frames (stride=1, shot durations 15-300f, breaks 60-600f)
+  regression_range: [[0, 30], [30, 60], [60, 120], [120, 300], [300, 600], [600, 16000]],
+  # reduced model size for tiny dataset (54 training segments)
+  embd_dim: 128,
+  fpn_dim: 128,
+  head_dim: 128,
+  n_head: 4,
+  head_num_layers: 3,
+  n_mha_win_size: 9,
+  max_buffer_len_factor: 6.0,
+}
+opt: {
+  learning_rate: 0.0001,
+  epochs: 100,
+  warmup_epochs: 5,
+  weight_decay: 0.05,
+}
+loader: {
+  batch_size: 1,
+}
+train_cfg: {
+  # fix 2: fewer segments → smaller normalization (was 100)
+  init_loss_norm: 10,
+  clip_grad_l2norm: 1.0,
+  cls_prior_prob: 0.01,
+  center_sample: radius,
+  # fix 1: 30 frames ≈ 1s window for positive sampling (was 1.5 → only 3 frames at stride=1)
+  center_sample_radius: 30,
+}
+test_cfg: {
+  voting_thresh: 0.7,
+  pre_nms_topk: 2000,
+  max_seg_num: 200,
+  min_score: 0.001,
+  multiclass_nms: True,
+}
+output_folder: ./ckpt/

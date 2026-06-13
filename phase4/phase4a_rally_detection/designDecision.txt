@@ -1,0 +1,11 @@
+APPROACH: Sliding Window Classification
+
+Video: ═══════════════════════════════════════════════════
+       break  rally  break  rally  break  rally  break  rally  break
+       
+Sliding window (16 frames = 0.53s, stride 8 frames):
+       [win1][win2][win3][win4][win5]...
+        brk   brk  rally rally rally ...
+
+V-JEPA 2 classifies each window → "rally" or "break"
+Post-process: smooth predictions → find boundaries

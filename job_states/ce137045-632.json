@@ -1,0 +1,102 @@
+{
+  "job_id": "ce137045-632",
+  "status": "completed",
+  "current_phase": "tactical_fusion",
+  "phase_progress": {
+    "court_detection": 1.0,
+    "player_tracking": 1.0,
+    "rally_segmentation": 1.0,
+    "vjepa2_classification": 1.0,
+    "shot_analysis": 1.0,
+    "tactical_fusion": 1.0
+  },
+  "video_path": "/home/ubuntu/vjepa2/prolens/uploads/ce137045-632/source.mp4",
+  "video_meta": {
+    "filename": "source.mp4",
+    "duration_s": 531.55,
+    "fps": 29.97,
+    "width": 640,
+    "height": 360,
+    "codec": "h264",
+    "size_mb": 49.1
+  },
+  "court": {
+    "keypoints": [
+      {
+        "x": 488.0,
+        "y": 232.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_right"
+      },
+      {
+        "x": 121.0,
+        "y": 223.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_left"
+      },
+      {
+        "x": 306.0,
+        "y": 228.0,
+        "confidence": 1.0,
+        "group": "short_svc_near",
+        "label": "short_near_center"
+      },
+      {
+        "x": 308.0,
+        "y": 337.0,
+        "confidence": 1.0,
+        "group": "long_svc_near",
+        "label": "long_near_center"
+      },
+      {
+        "x": 409.0,
+        "y": 196.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_singles_r"
+      },
+      {
+        "x": 306.0,
+        "y": 193.0,
+        "confidence": 1.0,
+        "group": "short_svc_far",
+        "label": "short_far_center"
+      }
+    ],
+    "homography": [
+      [
+        -0.002673121625934424,
+        -0.016484250026603066,
+        3.999435472670549
+      ],
+      [
+        0.0006648372564256199,
+        -0.02551005176507302,
+        4.719999790193489
+      ],
+      [
+        0.00014085535719873829,
+        -0.0054046722243665316,
+        0.9999999999999999
+      ]
+    ],
+    "reprojection_error_m": 2.3001,
+    "bbox": null,
+    "auto_detected": false
+  },
+  "players": [
+    {
+      "track_id": 0,
+      "name": "sai",
+      "court_position": "near"
+    },
+    {
+      "track_id": 1,
+      "name": "dyan",
+      "court_position": "far"
+    }
+  ],
+  "error": null
+}

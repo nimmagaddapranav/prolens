@@ -1,0 +1,5259 @@
+{
+  "1.png": {
+    "image_size": [
+      3228,
+      1812
+    ],
+    "pixel_points": {
+      "short_near_center": [
+        1251,
+        1460
+      ],
+      "long_near_singles_r": [
+        3035,
+        1621
+      ],
+      "long_near_right": [
+        3096,
+        1584
+      ],
+      "short_near_singles_l": [
+        242,
+        1636
+      ],
+      "short_near_right": [
+        1925,
+        1335
+      ],
+      "short_near_singles_r": [
+        1852,
+        1352
+      ],
+      "short_far_center": [
+        768,
+        1286
+      ],
+      "short_far_right": [
+        1359,
+        1221
+      ],
+      "short_far_singles_r": [
+        1293,
+        1231
+      ],
+      "short_far_singles_l": [
+        47,
+        1360
+      ],
+      "long_far_right": [
+        1018,
+        1155
+      ],
+      "long_far_center": [
+        524,
+        1196
+      ]
+    },
+    "court_points_meters": {
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ]
+    },
+    "num_points": 12
+  },
+  "10.png": {
+    "image_size": [
+      984,
+      548
+    ],
+    "pixel_points": {
+      "short_near_singles_r": [
+        922,
+        420
+      ],
+      "short_near_center": [
+        548,
+        381
+      ],
+      "long_near_center": [
+        30,
+        513
+      ],
+      "short_far_center": [
+        767,
+        330
+      ],
+      "short_near_singles_l": [
+        315,
+        358
+      ],
+      "long_far_center": [
+        879,
+        300
+      ]
+    },
+    "court_points_meters": {
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ]
+    },
+    "num_points": 6
+  },
+  "11.png": {
+    "image_size": [
+      998,
+      1597
+    ],
+    "pixel_points": {
+      "short_near_center": [
+        154,
+        1046
+      ],
+      "short_far_center": [
+        580,
+        879
+      ],
+      "long_far_left": [
+        208,
+        774
+      ],
+      "far_center": [
+        811,
+        787
+      ]
+    },
+    "court_points_meters": {
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ]
+    },
+    "num_points": 4
+  },
+  "12.png": {
+    "image_size": [
+      988,
+      1627
+    ],
+    "pixel_points": {
+      "short_near_singles_l": [
+        394,
+        939
+      ],
+      "short_near_center": [
+        874,
+        872
+      ],
+      "short_near_left": [
+        297,
+        956
+      ],
+      "short_far_left": [
+        41,
+        845
+      ],
+      "short_far_center": [
+        473,
+        799
+      ],
+      "net_pole_left": [
+        121,
+        876
+      ],
+      "short_far_right": [
+        811,
+        765
+      ],
+      "far_center": [
+        241,
+        757
+      ]
+    },
+    "court_points_meters": {
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ]
+    },
+    "num_points": 8
+  },
+  "13.png": {
+    "image_size": [
+      2719,
+      1526
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2120,
+        1028
+      ],
+      "short_near_singles_r": [
+        2005,
+        1031
+      ],
+      "short_far_right": [
+        1803,
+        911
+      ],
+      "short_far_singles_r": [
+        1740,
+        911
+      ],
+      "net_pole_right": [
+        1915,
+        951
+      ],
+      "short_near_singles_l": [
+        731,
+        1040
+      ],
+      "short_near_left": [
+        615,
+        1040
+      ],
+      "net_pole_left": [
+        806,
+        962
+      ],
+      "short_far_singles_l": [
+        981,
+        920
+      ],
+      "short_far_left": [
+        919,
+        918
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ]
+    },
+    "num_points": 10
+  },
+  "14.png": {
+    "image_size": [
+      2728,
+      1511
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2148,
+        1019
+      ],
+      "short_near_singles_r": [
+        2038,
+        1020
+      ],
+      "short_near_center": [
+        1396,
+        1026
+      ],
+      "short_near_singles_l": [
+        755,
+        1030
+      ],
+      "short_near_left": [
+        647,
+        1030
+      ],
+      "short_far_left": [
+        948,
+        908
+      ],
+      "net_pole_left": [
+        838,
+        954
+      ],
+      "short_far_center": [
+        1389,
+        903
+      ],
+      "short_far_right": [
+        1833,
+        901
+      ],
+      "short_far_singles_r": [
+        1769,
+        903
+      ],
+      "net_pole_right": [
+        1943,
+        940
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ]
+    },
+    "num_points": 11
+  },
+  "15.png": {
+    "image_size": [
+      2708,
+      1518
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2519,
+        1152
+      ],
+      "net_pole_right": [
+        2496,
+        1021
+      ],
+      "short_far_right": [
+        2486,
+        959
+      ],
+      "far_right": [
+        2468,
+        855
+      ],
+      "long_far_singles_r": [
+        2375,
+        865
+      ],
+      "far_center": [
+        1892,
+        836
+      ],
+      "long_far_left": [
+        1368,
+        821
+      ],
+      "short_far_singles_r": [
+        2354,
+        953
+      ],
+      "short_far_center": [
+        1687,
+        916
+      ],
+      "net_pole_left": [
+        800,
+        922
+      ],
+      "short_near_left": [
+        448,
+        990
+      ],
+      "short_near_center": [
+        1322,
+        1060
+      ],
+      "short_far_left": [
+        1052,
+        879
+      ],
+      "short_near_singles_r": [
+        2313,
+        1138
+      ],
+      "long_near_center": [
+        269,
+        1476
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "far_right": [
+        6.1,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ]
+    },
+    "num_points": 15
+  },
+  "16.png": {
+    "image_size": [
+      2732,
+      1530
+    ],
+    "pixel_points": {
+      "long_near_center": [
+        2188,
+        1407
+      ],
+      "short_near_center": [
+        1144,
+        1003
+      ],
+      "short_near_singles_l": [
+        69,
+        1112
+      ],
+      "short_far_singles_l": [
+        73,
+        915
+      ],
+      "short_far_center": [
+        792,
+        861
+      ],
+      "short_far_right": [
+        1451,
+        815
+      ],
+      "short_far_singles_r": [
+        1372,
+        822
+      ],
+      "short_near_right": [
+        2048,
+        911
+      ],
+      "short_near_singles_r": [
+        1929,
+        923
+      ],
+      "far_singles_r": [
+        1037,
+        762
+      ],
+      "long_far_singles_l": [
+        79,
+        825
+      ]
+    },
+    "court_points_meters": {
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ],
+      "long_far_singles_l": [
+        0.46,
+        12.64
+      ]
+    },
+    "num_points": 11
+  },
+  "17.png": {
+    "image_size": [
+      2729,
+      1510
+    ],
+    "pixel_points": {
+      "net_pole_left": [
+        564,
+        990
+      ],
+      "short_near_singles_l": [
+        537,
+        1096
+      ],
+      "short_near_left": [
+        352,
+        1092
+      ],
+      "short_near_center": [
+        1560,
+        1104
+      ],
+      "short_far_singles_l": [
+        804,
+        936
+      ],
+      "short_far_left": [
+        692,
+        933
+      ],
+      "short_far_center": [
+        1448,
+        936
+      ],
+      "long_far_center": [
+        1398,
+        867
+      ],
+      "far_right": [
+        1912,
+        863
+      ],
+      "short_far_right": [
+        2188,
+        947
+      ],
+      "short_far_singles_r": [
+        2080,
+        947
+      ],
+      "long_far_left": [
+        852,
+        860
+      ]
+    },
+    "court_points_meters": {
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ],
+      "far_right": [
+        6.1,
+        13.4
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ]
+    },
+    "num_points": 12
+  },
+  "18.png": {
+    "image_size": [
+      2685,
+      1071
+    ],
+    "pixel_points": {
+      "short_near_center": [
+        1546,
+        708
+      ],
+      "net_pole_right": [
+        2400,
+        625
+      ],
+      "short_far_right": [
+        2186,
+        557
+      ],
+      "short_far_singles_r": [
+        2079,
+        557
+      ],
+      "short_far_center": [
+        1453,
+        545
+      ],
+      "net_pole_left": [
+        562,
+        599
+      ],
+      "short_near_singles_l": [
+        537,
+        695
+      ],
+      "short_near_left": [
+        354,
+        693
+      ],
+      "long_far_center": [
+        1405,
+        471
+      ],
+      "short_far_singles_l": [
+        812,
+        537
+      ],
+      "short_far_left": [
+        695,
+        536
+      ],
+      "far_right": [
+        1918,
+        468
+      ],
+      "long_far_singles_r": [
+        1865,
+        480
+      ]
+    },
+    "court_points_meters": {
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "far_right": [
+        6.1,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ]
+    },
+    "num_points": 13
+  },
+  "19.png": {
+    "image_size": [
+      2689,
+      1485
+    ],
+    "pixel_points": {
+      "short_near_center": [
+        1464,
+        1370
+      ],
+      "short_far_center": [
+        1515,
+        1203
+      ],
+      "short_far_right": [
+        2131,
+        1178
+      ],
+      "short_far_singles_r": [
+        2041,
+        1188
+      ],
+      "long_far_singles_r": [
+        1937,
+        1101
+      ],
+      "short_far_singles_l": [
+        1005,
+        1220
+      ],
+      "short_near_singles_l": [
+        747,
+        1389
+      ],
+      "short_near_left": [
+        628,
+        1391
+      ],
+      "net_pole_right": [
+        2225,
+        1243
+      ],
+      "short_near_right": [
+        2367,
+        1346
+      ],
+      "short_near_singles_r": [
+        2229,
+        1350
+      ]
+    },
+    "court_points_meters": {
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ]
+    },
+    "num_points": 11
+  },
+  "2.png": {
+    "image_size": [
+      3740,
+      2103
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        3660,
+        1826
+      ],
+      "long_near_singles_r": [
+        3583,
+        1874
+      ],
+      "short_near_singles_l": [
+        277,
+        1891
+      ],
+      "short_far_singles_l": [
+        41,
+        1563
+      ],
+      "far_center": [
+        567,
+        1353
+      ],
+      "short_far_center": [
+        901,
+        1473
+      ],
+      "net_pole_right": [
+        1900,
+        1457
+      ],
+      "short_near_right": [
+        2275,
+        1536
+      ],
+      "long_far_right": [
+        1200,
+        1324
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ]
+    },
+    "num_points": 9
+  },
+  "20.png": {
+    "image_size": [
+      2726,
+      1525
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2320,
+        1032
+      ],
+      "short_near_singles_r": [
+        2189,
+        1038
+      ],
+      "short_near_center": [
+        1461,
+        1062
+      ],
+      "short_near_singles_l": [
+        777,
+        1082
+      ],
+      "short_near_left": [
+        660,
+        1085
+      ],
+      "short_far_singles_l": [
+        1049,
+        936
+      ],
+      "short_far_left": [
+        977,
+        939
+      ],
+      "net_pole_left": [
+        853,
+        991
+      ],
+      "net_pole_right": [
+        2086,
+        943
+      ],
+      "short_far_right": [
+        1968,
+        899
+      ],
+      "short_far_singles_r": [
+        1893,
+        902
+      ],
+      "far_singles_l": [
+        1175,
+        865
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ]
+    },
+    "num_points": 12
+  },
+  "21.png": {
+    "image_size": [
+      2734,
+      1522
+    ],
+    "pixel_points": {
+      "long_near_center": [
+        263,
+        1371
+      ],
+      "short_near_singles_l": [
+        553,
+        869
+      ],
+      "short_near_left": [
+        436,
+        863
+      ],
+      "short_near_center": [
+        1348,
+        896
+      ],
+      "short_near_right": [
+        2599,
+        945
+      ],
+      "short_near_singles_r": [
+        2382,
+        938
+      ],
+      "short_far_right": [
+        2524,
+        754
+      ],
+      "long_far_right": [
+        2497,
+        669
+      ],
+      "far_singles_r": [
+        2398,
+        658
+      ],
+      "short_far_singles_r": [
+        2392,
+        753
+      ],
+      "net_pole_right": [
+        2550,
+        816
+      ],
+      "far_center": [
+        1906,
+        658
+      ],
+      "far_singles_l": [
+        1477,
+        656
+      ],
+      "far_left": [
+        1408,
+        655
+      ],
+      "long_far_left": [
+        1368,
+        666
+      ],
+      "short_far_singles_l": [
+        1138,
+        732
+      ],
+      "short_far_left": [
+        1058,
+        730
+      ],
+      "net_pole_left": [
+        785,
+        784
+      ]
+    },
+    "court_points_meters": {
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "far_left": [
+        0,
+        13.4
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ]
+    },
+    "num_points": 18
+  },
+  "22.png": {
+    "image_size": [
+      2718,
+      1531
+    ],
+    "pixel_points": {
+      "long_near_center": [
+        2400,
+        1380
+      ],
+      "short_near_right": [
+        1979,
+        954
+      ],
+      "short_near_singles_r": [
+        1888,
+        964
+      ],
+      "short_near_center": [
+        1191,
+        1018
+      ],
+      "short_far_right": [
+        1354,
+        854
+      ],
+      "short_far_singles_r": [
+        1277,
+        861
+      ],
+      "short_near_singles_l": [
+        173,
+        1111
+      ],
+      "short_far_center": [
+        716,
+        887
+      ],
+      "far_singles_r": [
+        892,
+        791
+      ]
+    },
+    "court_points_meters": {
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ]
+    },
+    "num_points": 9
+  },
+  "23.png": {
+    "image_size": [
+      2740,
+      1531
+    ],
+    "pixel_points": {
+      "long_near_center": [
+        2401,
+        1148
+      ],
+      "long_near_singles_l": [
+        1172,
+        1407
+      ],
+      "long_near_left": [
+        818,
+        1491
+      ],
+      "short_near_singles_l": [
+        247,
+        925
+      ],
+      "short_near_left": [
+        30,
+        940
+      ],
+      "short_near_right": [
+        1880,
+        817
+      ],
+      "short_near_singles_r": [
+        1794,
+        825
+      ],
+      "short_near_center": [
+        1188,
+        861
+      ],
+      "short_far_right": [
+        1244,
+        723
+      ],
+      "short_far_center": [
+        643,
+        741
+      ],
+      "far_center": [
+        305,
+        665
+      ],
+      "net_pole_right": [
+        1543,
+        763
+      ]
+    },
+    "court_points_meters": {
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "long_near_singles_l": [
+        0.46,
+        0.76
+      ],
+      "long_near_left": [
+        0,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ]
+    },
+    "num_points": 12
+  },
+  "24.png": {
+    "image_size": [
+      2721,
+      1522
+    ],
+    "pixel_points": {
+      "long_near_singles_l": [
+        2193,
+        1382
+      ],
+      "long_near_left": [
+        2033,
+        1426
+      ],
+      "near_singles_l": [
+        2615,
+        1480
+      ],
+      "short_near_center": [
+        1693,
+        1036
+      ],
+      "short_near_singles_l": [
+        1051,
+        1106
+      ],
+      "short_near_left": [
+        916,
+        1125
+      ],
+      "short_far_left": [
+        444,
+        1000
+      ],
+      "short_far_center": [
+        1081,
+        952
+      ],
+      "far_left": [
+        149,
+        923
+      ],
+      "short_near_right": [
+        2207,
+        982
+      ],
+      "short_near_singles_r": [
+        2145,
+        990
+      ],
+      "net_pole_right": [
+        1841,
+        937
+      ]
+    },
+    "court_points_meters": {
+      "long_near_singles_l": [
+        0.46,
+        0.76
+      ],
+      "long_near_left": [
+        0,
+        0.76
+      ],
+      "near_singles_l": [
+        0.46,
+        0
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_left": [
+        0,
+        13.4
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ]
+    },
+    "num_points": 12
+  },
+  "25.png": {
+    "image_size": [
+      2727,
+      1522
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2532,
+        1280
+      ],
+      "short_far_right": [
+        2481,
+        1097
+      ],
+      "far_right": [
+        2449,
+        993
+      ],
+      "long_far_singles_r": [
+        2366,
+        1004
+      ],
+      "far_center": [
+        1927,
+        971
+      ],
+      "far_singles_l": [
+        1537,
+        957
+      ],
+      "long_far_left": [
+        1446,
+        960
+      ],
+      "short_far_center": [
+        1779,
+        1063
+      ],
+      "short_far_singles_r": [
+        2363,
+        1094
+      ],
+      "short_near_singles_r": [
+        2363,
+        1270
+      ],
+      "short_near_center": [
+        1535,
+        1207
+      ],
+      "short_near_singles_l": [
+        860,
+        1159
+      ],
+      "short_near_left": [
+        754,
+        1150
+      ],
+      "short_far_singles_l": [
+        1278,
+        1031
+      ],
+      "short_far_left": [
+        1198,
+        1024
+      ],
+      "net_pole_left": [
+        1014,
+        1071
+      ],
+      "net_pole_right": [
+        2499,
+        1174
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "far_right": [
+        6.1,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ]
+    },
+    "num_points": 17
+  },
+  "26.png": {
+    "image_size": [
+      2730,
+      1537
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2578,
+        1115
+      ],
+      "far_right": [
+        2693,
+        843
+      ],
+      "long_far_singles_r": [
+        2584,
+        849
+      ],
+      "short_far_singles_r": [
+        2515,
+        928
+      ],
+      "far_center": [
+        2094,
+        814
+      ],
+      "far_singles_l": [
+        1670,
+        789
+      ],
+      "short_far_center": [
+        1842,
+        880
+      ],
+      "short_near_singles_r": [
+        2369,
+        1092
+      ],
+      "short_near_center": [
+        1406,
+        1001
+      ],
+      "short_near_singles_l": [
+        707,
+        938
+      ],
+      "short_near_left": [
+        600,
+        926
+      ],
+      "long_near_center": [
+        254,
+        1319
+      ],
+      "net_pole_left": [
+        964,
+        870
+      ],
+      "far_left": [
+        1599,
+        786
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "far_right": [
+        6.1,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "far_left": [
+        0,
+        13.4
+      ]
+    },
+    "num_points": 14
+  },
+  "27.png": {
+    "image_size": [
+      2717,
+      1515
+    ],
+    "pixel_points": {
+      "short_near_left": [
+        224,
+        1156
+      ],
+      "short_near_right": [
+        2326,
+        1247
+      ],
+      "short_near_singles_r": [
+        2118,
+        1236
+      ],
+      "short_far_singles_r": [
+        2192,
+        1059
+      ],
+      "short_far_center": [
+        1545,
+        1042
+      ],
+      "far_singles_r": [
+        2229,
+        965
+      ],
+      "far_center": [
+        1759,
+        959
+      ],
+      "far_singles_l": [
+        1334,
+        955
+      ]
+    },
+    "court_points_meters": {
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ]
+    },
+    "num_points": 8
+  },
+  "28.png": {
+    "image_size": [
+      2737,
+      1533
+    ],
+    "pixel_points": {
+      "short_near_singles_r": [
+        2527,
+        1069
+      ],
+      "short_near_center": [
+        1338,
+        1034
+      ],
+      "short_near_singles_l": [
+        162,
+        1012
+      ],
+      "net_pole_right": [
+        2381,
+        999
+      ],
+      "short_far_center": [
+        1355,
+        944
+      ],
+      "short_far_right": [
+        2168,
+        963
+      ],
+      "short_far_singles_r": [
+        2059,
+        963
+      ],
+      "long_near_center": [
+        1246,
+        1516
+      ],
+      "net_pole_left": [
+        318,
+        943
+      ]
+    },
+    "court_points_meters": {
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ]
+    },
+    "num_points": 9
+  },
+  "29.png": {
+    "image_size": [
+      2737,
+      1540
+    ],
+    "pixel_points": {
+      "short_near_singles_r": [
+        2519,
+        1071
+      ],
+      "short_near_center": [
+        1336,
+        1038
+      ],
+      "short_near_singles_l": [
+        147,
+        1013
+      ],
+      "short_far_center": [
+        1353,
+        944
+      ],
+      "net_pole_right": [
+        2382,
+        1003
+      ],
+      "net_pole_left": [
+        309,
+        946
+      ],
+      "short_far_left": [
+        539,
+        926
+      ],
+      "long_near_center": [
+        1246,
+        1521
+      ],
+      "short_far_right": [
+        2165,
+        965
+      ]
+    },
+    "court_points_meters": {
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ]
+    },
+    "num_points": 9
+  },
+  "3.png": {
+    "image_size": [
+      2748,
+      1529
+    ],
+    "pixel_points": {
+      "long_near_singles_r": [
+        2676,
+        1390
+      ],
+      "long_near_right": [
+        2736,
+        1359
+      ],
+      "short_near_right": [
+        1705,
+        1143
+      ],
+      "short_near_singles_r": [
+        1637,
+        1156
+      ],
+      "net_pole_right": [
+        1435,
+        1085
+      ],
+      "short_near_center": [
+        1134,
+        1244
+      ],
+      "short_near_singles_l": [
+        297,
+        1394
+      ],
+      "short_near_left": [
+        97,
+        1431
+      ],
+      "short_far_right": [
+        1219,
+        1045
+      ],
+      "short_far_singles_r": [
+        1154,
+        1054
+      ],
+      "short_far_center": [
+        728,
+        1100
+      ],
+      "far_center": [
+        498,
+        1015
+      ],
+      "long_far_right": [
+        939,
+        990
+      ],
+      "short_far_singles_l": [
+        134,
+        1163
+      ],
+      "long_far_singles_l": [
+        62,
+        1058
+      ],
+      "net_pole_left": [
+        35,
+        1266
+      ]
+    },
+    "court_points_meters": {
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "long_far_singles_l": [
+        0.46,
+        12.64
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ]
+    },
+    "num_points": 16
+  },
+  "30.png": {
+    "image_size": [
+      2737,
+      1527
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        1866,
+        1439
+      ],
+      "long_near_singles_r": [
+        1467,
+        1386
+      ],
+      "short_near_center": [
+        1136,
+        795
+      ],
+      "short_near_singles_l": [
+        438,
+        761
+      ],
+      "short_near_left": [
+        329,
+        753
+      ],
+      "short_near_right": [
+        2257,
+        854
+      ],
+      "short_near_singles_r": [
+        2060,
+        848
+      ],
+      "short_far_right": [
+        2368,
+        682
+      ],
+      "short_far_singles_r": [
+        2240,
+        680
+      ],
+      "short_far_center": [
+        1596,
+        661
+      ],
+      "short_far_singles_l": [
+        1070,
+        647
+      ],
+      "far_center": [
+        1858,
+        582
+      ],
+      "far_singles_l": [
+        1441,
+        578
+      ],
+      "net_pole_left": [
+        723,
+        687
+      ],
+      "far_left": [
+        1376,
+        575
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "far_left": [
+        0,
+        13.4
+      ]
+    },
+    "num_points": 15
+  },
+  "31.png": {
+    "image_size": [
+      2722,
+      1517
+    ],
+    "pixel_points": {
+      "short_near_singles_r": [
+        2566,
+        1182
+      ],
+      "net_pole_right": [
+        2666,
+        1031
+      ],
+      "short_far_right": [
+        2576,
+        941
+      ],
+      "long_far_right": [
+        2471,
+        839
+      ],
+      "far_singles_r": [
+        2365,
+        826
+      ],
+      "long_far_singles_r": [
+        2373,
+        839
+      ],
+      "short_far_singles_r": [
+        2431,
+        938
+      ],
+      "short_near_center": [
+        1339,
+        1124
+      ],
+      "short_far_center": [
+        1678,
+        926
+      ],
+      "far_left": [
+        1313,
+        821
+      ],
+      "short_far_left": [
+        947,
+        912
+      ],
+      "short_near_singles_l": [
+        397,
+        1091
+      ],
+      "short_near_left": [
+        261,
+        1081
+      ],
+      "net_pole_left": [
+        702,
+        972
+      ],
+      "long_far_center": [
+        1826,
+        836
+      ],
+      "long_far_left": [
+        1269,
+        831
+      ]
+    },
+    "court_points_meters": {
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_left": [
+        0,
+        13.4
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ]
+    },
+    "num_points": 16
+  },
+  "32.png": {
+    "image_size": [
+      2730,
+      1522
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        1862,
+        1435
+      ],
+      "long_near_singles_r": [
+        1462,
+        1381
+      ],
+      "short_near_right": [
+        2256,
+        855
+      ],
+      "short_near_singles_r": [
+        2056,
+        843
+      ],
+      "short_far_singles_r": [
+        2231,
+        678
+      ],
+      "short_near_center": [
+        1136,
+        792
+      ],
+      "short_far_center": [
+        1598,
+        658
+      ],
+      "short_near_singles_l": [
+        431,
+        757
+      ],
+      "short_near_left": [
+        327,
+        750
+      ],
+      "short_far_left": [
+        989,
+        644
+      ],
+      "far_singles_l": [
+        1440,
+        578
+      ],
+      "far_singles_r": [
+        2333,
+        584
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ]
+    },
+    "num_points": 12
+  },
+  "33.png": {
+    "image_size": [
+      2733,
+      1526
+    ],
+    "pixel_points": {
+      "long_near_center": [
+        2435,
+        1279
+      ],
+      "short_near_singles_l": [
+        197,
+        1117
+      ],
+      "short_far_right": [
+        1389,
+        812
+      ],
+      "short_near_right": [
+        2024,
+        880
+      ],
+      "short_near_singles_r": [
+        1922,
+        893
+      ],
+      "short_near_center": [
+        1224,
+        979
+      ],
+      "short_far_center": [
+        745,
+        876
+      ],
+      "net_pole_right": [
+        1676,
+        841
+      ],
+      "short_far_singles_r": [
+        1310,
+        823
+      ],
+      "far_center": [
+        486,
+        811
+      ]
+    },
+    "court_points_meters": {
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ]
+    },
+    "num_points": 10
+  },
+  "34.png": {
+    "image_size": [
+      2736,
+      1533
+    ],
+    "pixel_points": {
+      "short_near_singles_r": [
+        2492,
+        1207
+      ],
+      "near_singles_r": [
+        822,
+        1520
+      ],
+      "near_center": [
+        402,
+        1310
+      ],
+      "near_left": [
+        152,
+        1190
+      ],
+      "long_near_center": [
+        704,
+        1273
+      ],
+      "long_near_singles_r": [
+        1206,
+        1447
+      ],
+      "long_near_left": [
+        389,
+        1167
+      ],
+      "short_far_center": [
+        2509,
+        1043
+      ],
+      "short_near_left": [
+        1334,
+        1070
+      ]
+    },
+    "court_points_meters": {
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "near_singles_r": [
+        5.64,
+        0
+      ],
+      "near_center": [
+        3.05,
+        0
+      ],
+      "near_left": [
+        0,
+        0
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "long_near_left": [
+        0,
+        0.76
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ]
+    },
+    "num_points": 9
+  },
+  "35.png": {
+    "image_size": [
+      2730,
+      1530
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        1019,
+        1520
+      ],
+      "long_near_singles_r": [
+        880,
+        1477
+      ],
+      "short_near_singles_r": [
+        2117,
+        1213
+      ],
+      "short_near_center": [
+        1463,
+        1141
+      ],
+      "net_pole_left": [
+        1326,
+        1055
+      ],
+      "short_far_center": [
+        2112,
+        1055
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ]
+    },
+    "num_points": 6
+  },
+  "36.png": {
+    "image_size": [
+      2725,
+      1519
+    ],
+    "pixel_points": {
+      "long_near_center": [
+        1086,
+        1431
+      ],
+      "long_near_right": [
+        2476,
+        1452
+      ],
+      "long_near_singles_r": [
+        2270,
+        1450
+      ],
+      "short_near_right": [
+        1855,
+        1070
+      ],
+      "short_near_singles_r": [
+        1762,
+        1072
+      ],
+      "short_near_center": [
+        1236,
+        1065
+      ],
+      "short_near_singles_l": [
+        705,
+        1053
+      ],
+      "short_near_left": [
+        612,
+        1052
+      ],
+      "net_pole_left": [
+        772,
+        985
+      ],
+      "net_pole_right": [
+        1745,
+        1006
+      ],
+      "short_far_center": [
+        1277,
+        956
+      ],
+      "short_far_left": [
+        881,
+        947
+      ]
+    },
+    "court_points_meters": {
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ]
+    },
+    "num_points": 12
+  },
+  "37.png": {
+    "image_size": [
+      2737,
+      1536
+    ],
+    "pixel_points": {
+      "long_near_singles_r": [
+        1675,
+        1498
+      ],
+      "short_near_right": [
+        2165,
+        923
+      ],
+      "short_near_singles_r": [
+        1967,
+        914
+      ],
+      "short_near_center": [
+        997,
+        863
+      ],
+      "short_far_singles_r": [
+        2049,
+        756
+      ],
+      "short_far_center": [
+        1409,
+        736
+      ],
+      "net_pole_left": [
+        467,
+        758
+      ],
+      "net_pole_right": [
+        2174,
+        817
+      ],
+      "far_singles_r": [
+        2092,
+        669
+      ]
+    },
+    "court_points_meters": {
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ]
+    },
+    "num_points": 9
+  },
+  "38.png": {
+    "image_size": [
+      3828,
+      2118
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        3446,
+        1150
+      ],
+      "short_near_singles_r": [
+        3281,
+        1170
+      ],
+      "short_near_center": [
+        2182,
+        1299
+      ],
+      "short_near_singles_l": [
+        685,
+        1484
+      ],
+      "short_near_left": [
+        352,
+        1514
+      ],
+      "short_far_center": [
+        1485,
+        1058
+      ],
+      "short_far_right": [
+        2397,
+        977
+      ],
+      "far_singles_r": [
+        1714,
+        881
+      ],
+      "short_far_singles_l": [
+        474,
+        1138
+      ],
+      "far_singles_l": [
+        382,
+        963
+      ],
+      "net_pole_left": [
+        315,
+        1263
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ]
+    },
+    "num_points": 11
+  },
+  "39.png": {
+    "image_size": [
+      2736,
+      1536
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        1962,
+        1520
+      ],
+      "long_near_singles_r": [
+        1541,
+        1463
+      ],
+      "short_near_right": [
+        2186,
+        937
+      ],
+      "short_near_singles_r": [
+        1986,
+        928
+      ],
+      "short_near_center": [
+        1059,
+        869
+      ],
+      "short_far_singles_r": [
+        2120,
+        770
+      ],
+      "short_far_center": [
+        1485,
+        740
+      ],
+      "short_near_left": [
+        205,
+        813
+      ],
+      "short_far_left": [
+        860,
+        716
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ]
+    },
+    "num_points": 9
+  },
+  "4.png": {
+    "image_size": [
+      2747,
+      1400
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        2633,
+        1212
+      ],
+      "long_near_singles_r": [
+        2578,
+        1241
+      ],
+      "short_near_center": [
+        1056,
+        1105
+      ],
+      "short_far_center": [
+        645,
+        958
+      ],
+      "short_far_right": [
+        1146,
+        903
+      ],
+      "short_far_singles_l": [
+        32,
+        1021
+      ],
+      "short_near_singles_l": [
+        200,
+        1258
+      ],
+      "net_pole_right": [
+        1354,
+        942
+      ],
+      "short_near_right": [
+        1637,
+        1001
+      ],
+      "long_far_right": [
+        864,
+        848
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ]
+    },
+    "num_points": 10
+  },
+  "40.png": {
+    "image_size": [
+      2734,
+      1524
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2186,
+        1108
+      ],
+      "short_near_singles_r": [
+        2047,
+        1106
+      ],
+      "net_pole_right": [
+        1962,
+        998
+      ],
+      "short_far_right": [
+        1836,
+        933
+      ],
+      "short_far_singles_r": [
+        1748,
+        932
+      ],
+      "short_far_center": [
+        1262,
+        925
+      ],
+      "long_far_center": [
+        1264,
+        853
+      ],
+      "long_far_right": [
+        1678,
+        859
+      ],
+      "short_far_left": [
+        667,
+        919
+      ],
+      "net_pole_left": [
+        514,
+        984
+      ],
+      "short_near_singles_l": [
+        429,
+        1093
+      ],
+      "short_near_left": [
+        270,
+        1091
+      ],
+      "short_near_center": [
+        1259,
+        1100
+      ],
+      "far_singles_l": [
+        920,
+        837
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ]
+    },
+    "num_points": 14
+  },
+  "41.png": {
+    "image_size": [
+      2748,
+      1394
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2200,
+        976
+      ],
+      "net_pole_right": [
+        1983,
+        866
+      ],
+      "short_near_singles_r": [
+        2066,
+        974
+      ],
+      "short_near_center": [
+        1268,
+        964
+      ],
+      "short_near_singles_l": [
+        436,
+        963
+      ],
+      "short_near_left": [
+        287,
+        961
+      ],
+      "short_far_center": [
+        1277,
+        794
+      ],
+      "short_far_right": [
+        1848,
+        803
+      ],
+      "short_far_singles_r": [
+        1761,
+        803
+      ],
+      "short_far_singles_l": [
+        772,
+        791
+      ],
+      "short_far_left": [
+        678,
+        788
+      ],
+      "net_pole_left": [
+        524,
+        853
+      ],
+      "long_far_center": [
+        1277,
+        723
+      ],
+      "long_far_right": [
+        1688,
+        726
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ]
+    },
+    "num_points": 14
+  },
+  "42.png": {
+    "image_size": [
+      2733,
+      1521
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2326,
+        1323
+      ],
+      "short_far_singles_r": [
+        2242,
+        1097
+      ],
+      "net_pole_right": [
+        2333,
+        1184
+      ],
+      "short_near_singles_r": [
+        2149,
+        1297
+      ],
+      "short_near_center": [
+        1399,
+        1204
+      ],
+      "short_near_singles_l": [
+        879,
+        1145
+      ],
+      "short_near_left": [
+        808,
+        1135
+      ],
+      "net_pole_left": [
+        1087,
+        1068
+      ],
+      "short_far_center": [
+        1730,
+        1056
+      ],
+      "long_far_singles_r": [
+        2285,
+        1008
+      ],
+      "short_far_singles_l": [
+        1334,
+        1026
+      ],
+      "short_far_left": [
+        1278,
+        1022
+      ],
+      "long_far_left": [
+        1522,
+        966
+      ],
+      "far_center": [
+        1914,
+        975
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ]
+    },
+    "num_points": 14
+  },
+  "43.png": {
+    "image_size": [
+      2730,
+      1515
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2324,
+        1322
+      ],
+      "short_near_singles_r": [
+        2151,
+        1297
+      ],
+      "short_near_center": [
+        1397,
+        1203
+      ],
+      "short_near_singles_l": [
+        877,
+        1143
+      ],
+      "net_pole_left": [
+        1088,
+        1065
+      ],
+      "net_pole_right": [
+        2320,
+        1183
+      ],
+      "short_far_singles_r": [
+        2243,
+        1095
+      ],
+      "short_far_center": [
+        1733,
+        1054
+      ],
+      "long_far_singles_r": [
+        2283,
+        1006
+      ],
+      "far_center": [
+        1912,
+        976
+      ],
+      "long_far_center": [
+        1886,
+        988
+      ],
+      "far_singles_l": [
+        1598,
+        961
+      ],
+      "long_far_left": [
+        1516,
+        966
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ]
+    },
+    "num_points": 13
+  },
+  "44.png": {
+    "image_size": [
+      2746,
+      1529
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        2634,
+        1341
+      ],
+      "long_near_singles_r": [
+        2577,
+        1371
+      ],
+      "short_near_right": [
+        1635,
+        1131
+      ],
+      "short_near_center": [
+        1062,
+        1232
+      ],
+      "short_near_singles_l": [
+        196,
+        1387
+      ],
+      "short_far_center": [
+        649,
+        1084
+      ],
+      "short_far_right": [
+        1146,
+        1034
+      ],
+      "short_far_singles_l": [
+        30,
+        1151
+      ],
+      "short_near_singles_r": [
+        1565,
+        1142
+      ],
+      "long_far_right": [
+        862,
+        978
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ]
+    },
+    "num_points": 10
+  },
+  "45.png": {
+    "image_size": [
+      2735,
+      1531
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        1632,
+        1135
+      ],
+      "long_near_right": [
+        2629,
+        1344
+      ],
+      "long_near_singles_r": [
+        2574,
+        1376
+      ],
+      "net_pole_right": [
+        1355,
+        1076
+      ],
+      "short_far_right": [
+        1143,
+        1033
+      ],
+      "short_far_center": [
+        643,
+        1090
+      ],
+      "short_near_singles_l": [
+        194,
+        1389
+      ],
+      "short_near_center": [
+        1054,
+        1237
+      ],
+      "short_far_singles_l": [
+        30,
+        1155
+      ],
+      "long_far_right": [
+        863,
+        980
+      ],
+      "far_center": [
+        406,
+        1003
+      ],
+      "short_far_singles_r": [
+        1081,
+        1046
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ]
+    },
+    "num_points": 12
+  },
+  "46.png": {
+    "image_size": [
+      2726,
+      1540
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2500,
+        1208
+      ],
+      "short_near_singles_r": [
+        2305,
+        1192
+      ],
+      "net_pole_right": [
+        2556,
+        1087
+      ],
+      "short_far_singles_r": [
+        2471,
+        1014
+      ],
+      "short_near_center": [
+        1470,
+        1137
+      ],
+      "short_near_left": [
+        847,
+        1098
+      ],
+      "long_near_center": [
+        356,
+        1504
+      ],
+      "net_pole_left": [
+        1149,
+        1034
+      ],
+      "short_far_center": [
+        1886,
+        1005
+      ],
+      "far_center": [
+        2116,
+        928
+      ],
+      "short_far_singles_l": [
+        1438,
+        995
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ]
+    },
+    "num_points": 11
+  },
+  "47.png": {
+    "image_size": [
+      2740,
+      1531
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2508,
+        1206
+      ],
+      "net_pole_right": [
+        2562,
+        1086
+      ],
+      "short_far_singles_r": [
+        2470,
+        1017
+      ],
+      "short_far_center": [
+        1890,
+        1010
+      ],
+      "short_far_left": [
+        1379,
+        994
+      ],
+      "short_near_singles_l": [
+        916,
+        1105
+      ],
+      "short_near_left": [
+        840,
+        1099
+      ],
+      "long_near_center": [
+        350,
+        1512
+      ],
+      "short_near_center": [
+        1469,
+        1143
+      ],
+      "short_near_singles_r": [
+        2307,
+        1194
+      ],
+      "net_pole_left": [
+        1143,
+        1036
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ]
+    },
+    "num_points": 11
+  },
+  "48.png": {
+    "image_size": [
+      2749,
+      1518
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2204,
+        1104
+      ],
+      "short_near_singles_r": [
+        2071,
+        1106
+      ],
+      "net_pole_right": [
+        1990,
+        993
+      ],
+      "short_far_right": [
+        1851,
+        931
+      ],
+      "short_far_singles_r": [
+        1765,
+        930
+      ],
+      "short_far_center": [
+        1280,
+        925
+      ],
+      "short_near_center": [
+        1273,
+        1094
+      ],
+      "short_near_singles_l": [
+        437,
+        1090
+      ],
+      "short_near_left": [
+        284,
+        1089
+      ],
+      "short_far_singles_l": [
+        773,
+        917
+      ],
+      "net_pole_left": [
+        527,
+        985
+      ],
+      "short_far_left": [
+        684,
+        915
+      ],
+      "far_singles_l": [
+        937,
+        832
+      ],
+      "long_far_left": [
+        851,
+        843
+      ],
+      "long_far_center": [
+        1281,
+        852
+      ],
+      "long_far_right": [
+        1693,
+        853
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ],
+      "long_far_center": [
+        3.05,
+        12.64
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ]
+    },
+    "num_points": 16
+  },
+  "49.png": {
+    "image_size": [
+      2739,
+      1528
+    ],
+    "pixel_points": {
+      "far_singles_l": [
+        925,
+        836
+      ],
+      "short_far_singles_l": [
+        763,
+        918
+      ],
+      "short_near_left": [
+        283,
+        1089
+      ],
+      "short_near_center": [
+        1264,
+        1092
+      ],
+      "short_far_center": [
+        1270,
+        922
+      ],
+      "far_center": [
+        1271,
+        840
+      ],
+      "long_far_right": [
+        1682,
+        853
+      ],
+      "short_far_right": [
+        1838,
+        932
+      ],
+      "short_far_singles_r": [
+        1757,
+        929
+      ],
+      "far_left": [
+        867,
+        832
+      ],
+      "short_near_right": [
+        2191,
+        1103
+      ],
+      "short_near_singles_r": [
+        2055,
+        1105
+      ],
+      "net_pole_right": [
+        1977,
+        995
+      ],
+      "far_singles_r": [
+        1605,
+        843
+      ],
+      "long_far_singles_r": [
+        1623,
+        857
+      ],
+      "short_far_left": [
+        674,
+        916
+      ]
+    },
+    "court_points_meters": {
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "far_left": [
+        0,
+        13.4
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ]
+    },
+    "num_points": 16
+  },
+  "5.png": {
+    "image_size": [
+      2754,
+      1405
+    ],
+    "pixel_points": {
+      "long_near_right": [
+        2638,
+        1219
+      ],
+      "long_near_singles_r": [
+        2585,
+        1251
+      ],
+      "short_near_right": [
+        1642,
+        1007
+      ],
+      "short_near_singles_r": [
+        1573,
+        1021
+      ],
+      "net_pole_right": [
+        1366,
+        947
+      ],
+      "short_far_right": [
+        1152,
+        911
+      ],
+      "short_far_center": [
+        649,
+        963
+      ],
+      "short_near_center": [
+        1063,
+        1111
+      ],
+      "short_near_singles_l": [
+        208,
+        1264
+      ],
+      "short_far_singles_l": [
+        39,
+        1028
+      ],
+      "long_far_right": [
+        869,
+        853
+      ],
+      "short_far_singles_r": [
+        1097,
+        918
+      ],
+      "far_singles_r": [
+        773,
+        851
+      ]
+    },
+    "court_points_meters": {
+      "long_near_right": [
+        6.1,
+        0.76
+      ],
+      "long_near_singles_r": [
+        5.64,
+        0.76
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ]
+    },
+    "num_points": 13
+  },
+  "50.png": {
+    "image_size": [
+      2741,
+      1527
+    ],
+    "pixel_points": {
+      "short_near_right": [
+        2389,
+        1134
+      ],
+      "short_near_singles_r": [
+        2203,
+        1114
+      ],
+      "net_pole_right": [
+        2419,
+        1019
+      ],
+      "short_far_right": [
+        2452,
+        953
+      ],
+      "short_far_singles_r": [
+        2337,
+        947
+      ],
+      "short_far_center": [
+        1801,
+        921
+      ],
+      "short_near_center": [
+        1433,
+        1036
+      ],
+      "long_near_center": [
+        374,
+        1382
+      ],
+      "short_near_singles_l": [
+        930,
+        990
+      ],
+      "short_near_left": [
+        855,
+        985
+      ],
+      "net_pole_left": [
+        1145,
+        930
+      ],
+      "short_far_left": [
+        1344,
+        894
+      ],
+      "far_center": [
+        2004,
+        857
+      ],
+      "far_singles_l": [
+        1679,
+        847
+      ],
+      "long_far_singles_r": [
+        2393,
+        878
+      ]
+    },
+    "court_points_meters": {
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ]
+    },
+    "num_points": 15
+  },
+  "51.png": {
+    "image_size": [
+      2727,
+      1535
+    ],
+    "pixel_points": {
+      "long_far_right": [
+        2475,
+        885
+      ],
+      "short_far_right": [
+        2451,
+        962
+      ],
+      "short_far_singles_r": [
+        2332,
+        955
+      ],
+      "far_center": [
+        2000,
+        862
+      ],
+      "long_far_singles_r": [
+        2389,
+        885
+      ],
+      "short_far_singles_l": [
+        1400,
+        905
+      ],
+      "short_far_left": [
+        1343,
+        901
+      ],
+      "net_pole_left": [
+        1144,
+        935
+      ],
+      "short_far_center": [
+        1797,
+        928
+      ],
+      "far_singles_l": [
+        1673,
+        854
+      ],
+      "far_left": [
+        1638,
+        851
+      ],
+      "short_near_singles_l": [
+        926,
+        997
+      ],
+      "short_near_left": [
+        862,
+        988
+      ],
+      "short_near_center": [
+        1426,
+        1043
+      ],
+      "short_near_right": [
+        2385,
+        1140
+      ],
+      "net_pole_right": [
+        2421,
+        1024
+      ],
+      "short_near_singles_r": [
+        2202,
+        1123
+      ],
+      "long_near_center": [
+        374,
+        1389
+      ]
+    },
+    "court_points_meters": {
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "short_far_singles_r": [
+        5.64,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ],
+      "long_far_singles_r": [
+        5.64,
+        12.64
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "net_pole_left": [
+        0,
+        6.7
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "far_singles_l": [
+        0.46,
+        13.4
+      ],
+      "far_left": [
+        0,
+        13.4
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "long_near_center": [
+        3.05,
+        0.76
+      ]
+    },
+    "num_points": 18
+  },
+  "6.png": {
+    "image_size": [
+      2730,
+      1499
+    ],
+    "pixel_points": {
+      "short_near_center": [
+        1197,
+        1012
+      ],
+      "short_near_singles_l": [
+        401,
+        995
+      ],
+      "short_near_left": [
+        241,
+        992
+      ],
+      "short_far_singles_l": [
+        489,
+        880
+      ],
+      "short_far_left": [
+        387,
+        880
+      ],
+      "short_far_right": [
+        1558,
+        916
+      ],
+      "long_far_right": [
+        1341,
+        859
+      ],
+      "net_pole_right": [
+        1718,
+        961
+      ],
+      "short_near_right": [
+        1945,
+        1024
+      ],
+      "short_near_singles_r": [
+        1847,
+        1022
+      ],
+      "short_far_center": [
+        1019,
+        900
+      ],
+      "long_far_left": [
+        454,
+        827
+      ]
+    },
+    "court_points_meters": {
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_singles_l": [
+        0.46,
+        8.68
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_near_right": [
+        6.1,
+        4.72
+      ],
+      "short_near_singles_r": [
+        5.64,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "long_far_left": [
+        0,
+        12.64
+      ]
+    },
+    "num_points": 12
+  },
+  "7.png": {
+    "image_size": [
+      973,
+      1743
+    ],
+    "pixel_points": {
+      "long_near_singles_l": [
+        411,
+        1591
+      ],
+      "long_near_left": [
+        129,
+        1643
+      ],
+      "short_near_singles_l": [
+        69,
+        1154
+      ],
+      "short_far_center": [
+        393,
+        1007
+      ],
+      "short_far_right": [
+        787,
+        986
+      ],
+      "long_far_right": [
+        563,
+        947
+      ],
+      "far_singles_r": [
+        498,
+        944
+      ]
+    },
+    "court_points_meters": {
+      "long_near_singles_l": [
+        0.46,
+        0.76
+      ],
+      "long_near_left": [
+        0,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "long_far_right": [
+        6.1,
+        12.64
+      ],
+      "far_singles_r": [
+        5.64,
+        13.4
+      ]
+    },
+    "num_points": 7
+  },
+  "8.png": {
+    "image_size": [
+      968,
+      1675
+    ],
+    "pixel_points": {
+      "long_near_left": [
+        875,
+        1349
+      ],
+      "short_near_singles_l": [
+        256,
+        1033
+      ],
+      "short_near_left": [
+        157,
+        1051
+      ],
+      "short_near_center": [
+        725,
+        960
+      ],
+      "short_far_center": [
+        338,
+        888
+      ],
+      "net_pole_right": [
+        859,
+        870
+      ],
+      "short_far_right": [
+        669,
+        853
+      ],
+      "far_center": [
+        102,
+        845
+      ]
+    },
+    "court_points_meters": {
+      "long_near_left": [
+        0,
+        0.76
+      ],
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_near_center": [
+        3.05,
+        4.72
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "net_pole_right": [
+        6.1,
+        6.7
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "far_center": [
+        3.05,
+        13.4
+      ]
+    },
+    "num_points": 8
+  },
+  "9.png": {
+    "image_size": [
+      987,
+      1581
+    ],
+    "pixel_points": {
+      "short_near_singles_l": [
+        507,
+        969
+      ],
+      "short_near_left": [
+        407,
+        984
+      ],
+      "short_far_left": [
+        156,
+        864
+      ],
+      "short_far_center": [
+        585,
+        827
+      ],
+      "short_far_right": [
+        930,
+        795
+      ],
+      "far_left": [
+        14,
+        800
+      ]
+    },
+    "court_points_meters": {
+      "short_near_singles_l": [
+        0.46,
+        4.72
+      ],
+      "short_near_left": [
+        0,
+        4.72
+      ],
+      "short_far_left": [
+        0,
+        8.68
+      ],
+      "short_far_center": [
+        3.05,
+        8.68
+      ],
+      "short_far_right": [
+        6.1,
+        8.68
+      ],
+      "far_left": [
+        0,
+        13.4
+      ]
+    },
+    "num_points": 6
+  }
+}

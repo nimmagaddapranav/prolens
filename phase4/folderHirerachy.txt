@@ -1,0 +1,89 @@
+phase4/
+├── phase4a_rally_detection/     ← V-JEPA 2 rally vs break
+│   ├── train_rally_probe.py
+│   ├── inference_rally.py
+│   └── runs/
+│
+├── phase4b_shot_detection/      ← V-JEPA 2 shot moment detection
+│   ├── train_shot_detector.py
+│   ├── inference_shots.py
+│   └── runs/
+│
+└── phase4c_shot_classification/ ← ALREADY BUILT (in videoPreprocessor/)
+    ├── (references videoPreprocessor/train_shot_probe.py)
+    ├── (references videoPreprocessor/inference.py)
+    └── README.md pointing to videoPreprocessor/
+
+
+
+
+
+------------------------------------------------------------------------
+STEP  WHAT                              STATUS
+────  ──────────────────────────────    ──────
+ 1    Phase 4C: Shot classification     ✅ DONE (in videoPreprocessor/)
+ 2    Phase 4A: Rally/Break detection   ❌ BUILD NEXT
+ 3    Phase 4B: Shot moment detection   ❌ BUILD AFTER 4A
+ 4    Phase 5: Fusion + analytics       ❌ BUILD LAST
+
+
+-----------------------------------------------------------------------
+Full PipeLine
+
+RULE-BASED PATH              AI PATH
+                    ───────────────              ───────────
+
+Phase 0 (court)     court_config.json ──────────────────────────┐
+Phase 1 (tracking)  tracks_players.json ────────────────────────┤
+                         │                                      │
+                         ├──────────────────────┐               │
+                         │                      │               │
+                         ▼                      ▼               ▼
+Phase 2              Rally/Break             Phase 4A         Preprocessor
+(rule-based)         detection               Rally/Break      (player crops)
+                     → rallies.json          detection         → _near.mp4
+                         │                   (V-JEPA 2)        → _far.mp4
+                         │                   → rallies_ai.json     │
+                         │                      │                  │
+                         ▼                      ▼                  │
+Phase 3              Shot moment             Phase 4B              │
+(rule-based)         detection               Shot moment           │
+                     → shots.json            detection              │
+                         │                   (V-JEPA 2)            │
+                         │                   → shots_ai.json       │
+                         │                      │                  │
+                         │                      ▼                  │
+                         │                   Phase 4C              │
+                         │                   Shot classification ◄─┘
+                         │                   (V-JEPA 2, BUILT)
+                         │                   → predictions.json
+                         │                      │
+                         ▼                      ▼
+                    ┌────────────────────────────────┐
+                    │         Phase 5: FUSION         │
+                    │                                  │
+                    │  Rule rallies + AI rallies       │
+                    │  → fused rally boundaries        │
+                    │                                  │
+                    │  Rule shots + AI shots            │
+                    │  → fused shot moments            │
+                    │                                  │
+                    │  V-JEPA 2 classification          │
+                    │  → final shot attributes         │
+                    │                                  │
+                    │  → match_analysis_final.json     │
+                    │  → coaching insights              │
+                    └──────────────────────────────────┘
+
+***************************************************************************
+
+EXISTING :
+  phase0/              ← court detection (DONE)
+  phase1/              ← player tracking (DONE)
+  phase2/              ← rally segmentation — RULE-BASED (DONE)
+  phase3/              ← shot detection — RULE-BASED (DONE)
+  videoPreprocessor/   ← player crops + V-JEPA 2 classification (DONE)
+
+NEW TO BUILD:
+  phase4/              ← V-JEPA 2 independent detection
+  phase5/              ← fusion + analytics

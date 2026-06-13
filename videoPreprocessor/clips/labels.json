@@ -1,0 +1,462 @@
+{
+  "metadata": {
+    "source_video": "IMG_3525.mp4",
+    "ground_truth": "ground_truth.json",
+    "fps": 30,
+    "total_clips": 16,
+    "pad_frames": 5,
+    "taxonomy_version": "v3_final",
+    "views": [
+      "raw",
+      "near",
+      "far"
+    ],
+    "label_heads": [
+      "shot_type",
+      "technique",
+      "direction",
+      "width",
+      "court_side"
+    ]
+  },
+  "clips": [
+    {
+      "global_idx": 1,
+      "rally_idx": 1,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "shot_type": "flick_serve",
+      "technique": "backhand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "even",
+      "clip_start_frame": 104,
+      "clip_end_frame": 173,
+      "original_start_frame": 109,
+      "original_end_frame": 168,
+      "num_frames": 69,
+      "duration_sec": 2.3,
+      "rally_start_frame": 58,
+      "rally_end_frame": 250,
+      "clips": {
+        "raw": "raw/r1_s1_flick_serve_near.mp4",
+        "near": "near/r1_s1_flick_serve_near.mp4",
+        "far": "far/r1_s1_flick_serve_near.mp4"
+      }
+    },
+    {
+      "global_idx": 2,
+      "rally_idx": 1,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "shot_type": "smash",
+      "technique": "forehand",
+      "direction": "straight",
+      "width": "wide",
+      "court_side": "even",
+      "clip_start_frame": 163,
+      "clip_end_frame": 199,
+      "original_start_frame": 168,
+      "original_end_frame": 194,
+      "num_frames": 36,
+      "duration_sec": 1.2,
+      "rally_start_frame": 58,
+      "rally_end_frame": 250,
+      "clips": {
+        "raw": "raw/r1_s2_smash_far.mp4",
+        "near": "near/r1_s2_smash_far.mp4",
+        "far": "far/r1_s2_smash_far.mp4"
+      }
+    },
+    {
+      "global_idx": 3,
+      "rally_idx": 2,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "shot_type": "low_serve",
+      "technique": "backhand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "odd",
+      "clip_start_frame": 381,
+      "clip_end_frame": 456,
+      "original_start_frame": 386,
+      "original_end_frame": 451,
+      "num_frames": 75,
+      "duration_sec": 2.5,
+      "rally_start_frame": 377,
+      "rally_end_frame": 487,
+      "clips": {
+        "raw": "raw/r2_s1_low_serve_near.mp4",
+        "near": "near/r2_s1_low_serve_near.mp4",
+        "far": "far/r2_s1_low_serve_near.mp4"
+      }
+    },
+    {
+      "global_idx": 4,
+      "rally_idx": 2,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "shot_type": "lift",
+      "technique": "forehand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "odd",
+      "clip_start_frame": 446,
+      "clip_end_frame": 492,
+      "original_start_frame": 451,
+      "original_end_frame": 487,
+      "num_frames": 46,
+      "duration_sec": 1.533,
+      "rally_start_frame": 377,
+      "rally_end_frame": 487,
+      "clips": {
+        "raw": "raw/r2_s2_lift_far.mp4",
+        "near": "near/r2_s2_lift_far.mp4",
+        "far": "far/r2_s2_lift_far.mp4"
+      }
+    },
+    {
+      "global_idx": 5,
+      "rally_idx": 3,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "shot_type": "low_serve",
+      "technique": "backhand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "even",
+      "clip_start_frame": 656,
+      "clip_end_frame": 729,
+      "original_start_frame": 661,
+      "original_end_frame": 724,
+      "num_frames": 73,
+      "duration_sec": 2.433,
+      "rally_start_frame": 622,
+      "rally_end_frame": 878,
+      "clips": {
+        "raw": "raw/r3_s1_low_serve_near.mp4",
+        "near": "near/r3_s1_low_serve_near.mp4",
+        "far": "far/r3_s1_low_serve_near.mp4"
+      }
+    },
+    {
+      "global_idx": 6,
+      "rally_idx": 3,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "shot_type": "net_shot",
+      "technique": "backhand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "even",
+      "clip_start_frame": 719,
+      "clip_end_frame": 756,
+      "original_start_frame": 724,
+      "original_end_frame": 751,
+      "num_frames": 37,
+      "duration_sec": 1.233,
+      "rally_start_frame": 622,
+      "rally_end_frame": 878,
+      "clips": {
+        "raw": "raw/r3_s2_net_shot_far.mp4",
+        "near": "near/r3_s2_net_shot_far.mp4",
+        "far": "far/r3_s2_net_shot_far.mp4"
+      }
+    },
+    {
+      "global_idx": 7,
+      "rally_idx": 3,
+      "shot_idx": 3,
+      "player": "near",
+      "is_serve": false,
+      "shot_type": "lift",
+      "technique": "backhand",
+      "direction": "cross",
+      "width": "normal",
+      "court_side": "odd",
+      "clip_start_frame": 746,
+      "clip_end_frame": 797,
+      "original_start_frame": 751,
+      "original_end_frame": 792,
+      "num_frames": 51,
+      "duration_sec": 1.7,
+      "rally_start_frame": 622,
+      "rally_end_frame": 878,
+      "clips": {
+        "raw": "raw/r3_s3_lift_near.mp4",
+        "near": "near/r3_s3_lift_near.mp4",
+        "far": "far/r3_s3_lift_near.mp4"
+      }
+    },
+    {
+      "global_idx": 8,
+      "rally_idx": 3,
+      "shot_idx": 4,
+      "player": "far",
+      "is_serve": false,
+      "shot_type": "drop",
+      "technique": "backhand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "odd",
+      "clip_start_frame": 787,
+      "clip_end_frame": 835,
+      "original_start_frame": 792,
+      "original_end_frame": 830,
+      "num_frames": 48,
+      "duration_sec": 1.6,
+      "rally_start_frame": 622,
+      "rally_end_frame": 878,
+      "clips": {
+        "raw": "raw/r3_s4_drop_far.mp4",
+        "near": "near/r3_s4_drop_far.mp4",
+        "far": "far/r3_s4_drop_far.mp4"
+      }
+    },
+    {
+      "global_idx": 9,
+      "rally_idx": 3,
+      "shot_idx": 5,
+      "player": "near",
+      "is_serve": false,
+      "shot_type": "smash",
+      "technique": "forehand",
+      "direction": "straight",
+      "width": "wide",
+      "court_side": "even",
+      "clip_start_frame": 825,
+      "clip_end_frame": 854,
+      "original_start_frame": 830,
+      "original_end_frame": 849,
+      "num_frames": 29,
+      "duration_sec": 0.967,
+      "rally_start_frame": 622,
+      "rally_end_frame": 878,
+      "clips": {
+        "raw": "raw/r3_s5_smash_near.mp4",
+        "near": "near/r3_s5_smash_near.mp4",
+        "far": "far/r3_s5_smash_near.mp4"
+      }
+    },
+    {
+      "global_idx": 10,
+      "rally_idx": 4,
+      "shot_idx": 1,
+      "player": "near",
+      "is_serve": true,
+      "shot_type": "flick_serve",
+      "technique": "backhand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "odd",
+      "clip_start_frame": 1145,
+      "clip_end_frame": 1233,
+      "original_start_frame": 1150,
+      "original_end_frame": 1228,
+      "num_frames": 88,
+      "duration_sec": 2.933,
+      "rally_start_frame": 1119,
+      "rally_end_frame": 1470,
+      "clips": {
+        "raw": "raw/r4_s1_flick_serve_near.mp4",
+        "near": "near/r4_s1_flick_serve_near.mp4",
+        "far": "far/r4_s1_flick_serve_near.mp4"
+      }
+    },
+    {
+      "global_idx": 11,
+      "rally_idx": 4,
+      "shot_idx": 2,
+      "player": "far",
+      "is_serve": false,
+      "shot_type": "drop",
+      "technique": "forehand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "odd",
+      "clip_start_frame": 1223,
+      "clip_end_frame": 1267,
+      "original_start_frame": 1228,
+      "original_end_frame": 1262,
+      "num_frames": 44,
+      "duration_sec": 1.467,
+      "rally_start_frame": 1119,
+      "rally_end_frame": 1470,
+      "clips": {
+        "raw": "raw/r4_s2_drop_far.mp4",
+        "near": "near/r4_s2_drop_far.mp4",
+        "far": "far/r4_s2_drop_far.mp4"
+      }
+    },
+    {
+      "global_idx": 12,
+      "rally_idx": 4,
+      "shot_idx": 3,
+      "player": "near",
+      "is_serve": false,
+      "shot_type": "net_shot",
+      "technique": "forehand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "even",
+      "clip_start_frame": 1257,
+      "clip_end_frame": 1300,
+      "original_start_frame": 1262,
+      "original_end_frame": 1295,
+      "num_frames": 43,
+      "duration_sec": 1.433,
+      "rally_start_frame": 1119,
+      "rally_end_frame": 1470,
+      "clips": {
+        "raw": "raw/r4_s3_net_shot_near.mp4",
+        "near": "near/r4_s3_net_shot_near.mp4",
+        "far": "far/r4_s3_net_shot_near.mp4"
+      }
+    },
+    {
+      "global_idx": 13,
+      "rally_idx": 4,
+      "shot_idx": 4,
+      "player": "far",
+      "is_serve": false,
+      "shot_type": "lift",
+      "technique": "backhand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "odd",
+      "clip_start_frame": 1290,
+      "clip_end_frame": 1328,
+      "original_start_frame": 1295,
+      "original_end_frame": 1323,
+      "num_frames": 38,
+      "duration_sec": 1.267,
+      "rally_start_frame": 1119,
+      "rally_end_frame": 1470,
+      "clips": {
+        "raw": "raw/r4_s4_lift_far.mp4",
+        "near": "near/r4_s4_lift_far.mp4",
+        "far": "far/r4_s4_lift_far.mp4"
+      }
+    },
+    {
+      "global_idx": 14,
+      "rally_idx": 4,
+      "shot_idx": 5,
+      "player": "near",
+      "is_serve": false,
+      "shot_type": "clear",
+      "technique": "forehand",
+      "direction": "straight",
+      "width": "normal",
+      "court_side": "even",
+      "clip_start_frame": 1318,
+      "clip_end_frame": 1367,
+      "original_start_frame": 1323,
+      "original_end_frame": 1362,
+      "num_frames": 49,
+      "duration_sec": 1.633,
+      "rally_start_frame": 1119,
+      "rally_end_frame": 1470,
+      "clips": {
+        "raw": "raw/r4_s5_clear_near.mp4",
+        "near": "near/r4_s5_clear_near.mp4",
+        "far": "far/r4_s5_clear_near.mp4"
+      }
+    },
+    {
+      "global_idx": 15,
+      "rally_idx": 4,
+      "shot_idx": 6,
+      "player": "far",
+      "is_serve": false,
+      "shot_type": "smash",
+      "technique": "forehand",
+      "direction": "straight",
+      "width": "wide",
+      "court_side": "odd",
+      "clip_start_frame": 1357,
+      "clip_end_frame": 1389,
+      "original_start_frame": 1362,
+      "original_end_frame": 1384,
+      "num_frames": 32,
+      "duration_sec": 1.067,
+      "rally_start_frame": 1119,
+      "rally_end_frame": 1470,
+      "clips": {
+        "raw": "raw/r4_s6_smash_far.mp4",
+        "near": "near/r4_s6_smash_far.mp4",
+        "far": "far/r4_s6_smash_far.mp4"
+      }
+    },
+    {
+      "global_idx": 16,
+      "rally_idx": 4,
+      "shot_idx": 7,
+      "player": "near",
+      "is_serve": false,
+      "shot_type": "block",
+      "technique": "forehand",
+      "direction": "cross",
+      "width": "wide",
+      "court_side": "even",
+      "clip_start_frame": 1379,
+      "clip_end_frame": 1433,
+      "original_start_frame": 1384,
+      "original_end_frame": 1428,
+      "num_frames": 54,
+      "duration_sec": 1.8,
+      "rally_start_frame": 1119,
+      "rally_end_frame": 1470,
+      "clips": {
+        "raw": "raw/r4_s7_block_near.mp4",
+        "near": "near/r4_s7_block_near.mp4",
+        "far": "far/r4_s7_block_near.mp4"
+      }
+    }
+  ],
+  "summary": {
+    "total_clips": 16,
+    "by_type": {
+      "flick_serve": 2,
+      "smash": 3,
+      "low_serve": 2,
+      "lift": 3,
+      "net_shot": 2,
+      "drop": 2,
+      "clear": 1,
+      "block": 1
+    },
+    "by_technique": {
+      "backhand": 8,
+      "forehand": 8
+    },
+    "by_direction": {
+      "straight": 14,
+      "cross": 2
+    },
+    "by_width": {
+      "normal": 12,
+      "wide": 4
+    },
+    "by_court_side": {
+      "even": 8,
+      "odd": 8
+    },
+    "by_player": {
+      "near": 9,
+      "far": 7
+    },
+    "frame_stats": {
+      "min_frames": 29,
+      "max_frames": 88,
+      "mean_frames": 50.8
+    }
+  }
+}

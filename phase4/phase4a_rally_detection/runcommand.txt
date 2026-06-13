@@ -1,0 +1,26 @@
+
+cd ~/vjepa2/prolens/phase4/phase4a_rally_detection
+python prepare_rally_data.py \
+    --ground-truth ../../videoPreprocessor/ground_truth.json \
+    --raw-video ../../IMG_3525.mp4 \
+    --near-video ../../videoPreprocessor/output/IMG_3525_near.mp4 \
+    --far-video ../../videoPreprocessor/output/IMG_3525_far.mp4 \
+    --output-dir datasets/IMG_3525/
+
+
+
+
+python train_rally_probe.py \
+    --data datasets/IMG_3525/rally_windows.json \
+    --output-dir runs/rally_v1/ \
+    --epochs 30 \
+    --batch-size 8
+
+
+python inference_rally.py \
+    --raw-video ../../IMG_3525.mp4 \
+    --near-video ../../videoPreprocessor/output/IMG_3525_near.mp4 \
+    --far-video ../../videoPreprocessor/output/IMG_3525_far.mp4 \
+    --model runs/rally_v1/best.pt \
+    --ground-truth ../../videoPreprocessor/ground_truth.json \
+    --output rallies_ai.json
